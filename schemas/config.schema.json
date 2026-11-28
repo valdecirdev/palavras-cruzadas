@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "schema": {
+      "type": "number",
+      "const": 1
+    },
+    "minVersaoApp": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 9007199254740991
+    },
+    "ajudas": {
+      "type": "object",
+      "properties": {
+        "porCruzadinha": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "custoRevelarLetra": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "custoRevelarPalavra": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "conferirGratis": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "porCruzadinha",
+        "custoRevelarLetra",
+        "custoRevelarPalavra",
+        "conferirGratis"
+      ],
+      "additionalProperties": false
+    },
+    "flags": {
+      "type": "object",
+      "properties": {
+        "anuncios": {
+          "type": "boolean"
+        },
+        "assinatura": {
+          "type": "boolean"
+        },
+        "iaSobDemanda": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "anuncios",
+        "assinatura",
+        "iaSobDemanda"
+      ],
+      "additionalProperties": false
+    },
+    "anuncios": {
+      "type": "object",
+      "properties": {
+        "ajudasPorAnuncio": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "limiteDiario": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        }
+      },
+      "required": [
+        "ajudasPorAnuncio",
+        "limiteDiario"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "schema",
+    "minVersaoApp",
+    "ajudas",
+    "flags",
+    "anuncios"
+  ],
+  "additionalProperties": false
+}

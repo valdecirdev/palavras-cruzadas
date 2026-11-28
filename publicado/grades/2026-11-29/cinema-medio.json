@@ -1,0 +1,149 @@
+{
+  "schema": 2,
+  "id": "2026-11-29-cinema-medio",
+  "origem": "diaria",
+  "data": "2026-11-29",
+  "tema": "cinema",
+  "nivel": "medio",
+  "linhas": 13,
+  "colunas": 10,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 5,
+      "resposta": "FESTA",
+      "exibir": "Festa",
+      "dica": "Cena de comemoração animada"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 6,
+      "resposta": "EXPLOSAO",
+      "exibir": "Explosão",
+      "dica": "Cena de impacto no cinema de ação"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 1,
+      "col": 0,
+      "resposta": "RISO",
+      "exibir": "Riso",
+      "dica": "O que a comédia busca"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 2,
+      "resposta": "SHREK",
+      "exibir": "Shrek",
+      "dica": "Ogro verde de animação"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 2,
+      "col": 4,
+      "resposta": "TAPETE",
+      "exibir": "Tapete",
+      "dica": "Passarela vermelha de estreias"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 4,
+      "col": 1,
+      "resposta": "SESSAO",
+      "exibir": "Sessão",
+      "dica": "Horário de exibição na sala"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 4,
+      "col": 8,
+      "resposta": "CENA",
+      "exibir": "Cena",
+      "dica": "Trecho filmado de uma vez"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 6,
+      "col": 4,
+      "resposta": "DIRECAO",
+      "exibir": "Direção",
+      "dica": "Comando artístico da obra"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 7,
+      "col": 3,
+      "resposta": "PIPOCA",
+      "exibir": "Pipoca",
+      "dica": "Petisco clássico das sessões"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 7,
+      "col": 7,
+      "resposta": "CURTA",
+      "exibir": "Curta",
+      "dica": "Filme de poucos minutos"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 8,
+      "col": 2,
+      "resposta": "FINAL",
+      "exibir": "Final",
+      "dica": "Última parte de uma história"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 8,
+      "col": 9,
+      "resposta": "GALA",
+      "exibir": "Galã",
+      "dica": "Ator de beleza e charme"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 9,
+      "col": 1,
+      "resposta": "DIRETOR",
+      "exibir": "Diretor",
+      "dica": "Quem comanda as filmagens"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 11,
+      "col": 6,
+      "resposta": "FADA",
+      "exibir": "Fada",
+      "dica": "Ser mágico de varinha e asas"
+    },
+    {
+      "num": 15,
+      "dir": "H",
+      "lin": 12,
+      "col": 0,
+      "resposta": "VILAO",
+      "exibir": "Vilão",
+      "dica": "Personagem que atrapalha o herói"
+    }
+  ],
+  "versaoGerador": "1.1.0",
+  "geradoEm": "2026-11-28T23:46:18.637Z"
+}

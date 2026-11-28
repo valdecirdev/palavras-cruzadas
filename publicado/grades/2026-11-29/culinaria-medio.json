@@ -1,0 +1,149 @@
+{
+  "schema": 2,
+  "id": "2026-11-29-culinaria-medio",
+  "origem": "diaria",
+  "data": "2026-11-29",
+  "tema": "culinaria",
+  "nivel": "medio",
+  "linhas": 12,
+  "colunas": 10,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 9,
+      "resposta": "FOGAO",
+      "exibir": "Fogão",
+      "dica": "Onde as panelas esquentam"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 1,
+      "col": 0,
+      "resposta": "PEPINO",
+      "exibir": "Pepino",
+      "dica": "Hortaliça verde e fresca de conserva"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 1,
+      "col": 2,
+      "resposta": "CARDAPIO",
+      "exibir": "Cardápio",
+      "dica": "Lista de pratos do restaurante"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 2,
+      "resposta": "CERVEJA",
+      "exibir": "Cerveja",
+      "dica": "Bebida de malte e lúpulo"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 7,
+      "resposta": "PASTEL",
+      "exibir": "Pastel",
+      "dica": "Massa frita recheada, de feira"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 3,
+      "col": 0,
+      "resposta": "PERU",
+      "exibir": "Peru",
+      "dica": "Ave tradicional da ceia natalina"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 3,
+      "col": 5,
+      "resposta": "MASSA",
+      "exibir": "Massa",
+      "dica": "Macarrão, em geral"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 5,
+      "col": 5,
+      "resposta": "CHEF",
+      "exibir": "Chef",
+      "dica": "Comanda a cozinha de um restaurante"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 5,
+      "col": 5,
+      "resposta": "CANJICA",
+      "exibir": "Canjica",
+      "dica": "Doce de milho branco e leite de coco"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 7,
+      "col": 1,
+      "resposta": "BACON",
+      "exibir": "Bacon",
+      "dica": "Fatias crocantes de porco defumado"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 7,
+      "col": 9,
+      "resposta": "SALSA",
+      "exibir": "Salsa",
+      "dica": "Erva verde picadinha"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 8,
+      "col": 5,
+      "resposta": "JARRA",
+      "exibir": "Jarra",
+      "dica": "Recipiente com alça para sucos"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 9,
+      "col": 1,
+      "resposta": "NOZ",
+      "exibir": "Noz",
+      "dica": "Fruto seco de casca dura"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 10,
+      "col": 0,
+      "resposta": "MOQUECA",
+      "exibir": "Moqueca",
+      "dica": "Ensopado de peixe com dendê"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 11,
+      "col": 7,
+      "resposta": "UVA",
+      "exibir": "Uva",
+      "dica": "Fruta dos cachos e do vinho"
+    }
+  ],
+  "versaoGerador": "1.1.0",
+  "geradoEm": "2026-11-28T23:46:18.750Z"
+}

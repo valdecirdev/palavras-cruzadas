@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "schema": {
+      "type": "number",
+      "const": 1
+    },
+    "tema": {
+      "type": "string",
+      "minLength": 1
+    },
+    "palavras": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "resposta": {
+            "type": "string",
+            "pattern": "^[A-Z]{3,11}$"
+          },
+          "exibir": {
+            "type": "string",
+            "minLength": 1
+          },
+          "dica": {
+            "type": "string",
+            "minLength": 3,
+            "maxLength": 60
+          },
+          "nivel": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 3
+          },
+          "ativa": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "resposta",
+          "exibir",
+          "dica",
+          "nivel",
+          "ativa"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "schema",
+    "tema",
+    "palavras"
+  ],
+  "additionalProperties": false
+}

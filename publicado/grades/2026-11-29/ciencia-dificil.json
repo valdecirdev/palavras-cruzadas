@@ -1,0 +1,176 @@
+{
+  "schema": 2,
+  "id": "2026-11-29-ciencia-dificil",
+  "origem": "diaria",
+  "data": "2026-11-29",
+  "tema": "ciencia",
+  "nivel": "dificil",
+  "linhas": 13,
+  "colunas": 13,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 4,
+      "resposta": "ROCHA",
+      "exibir": "Rocha",
+      "dica": "Material duro formado na natureza"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 1,
+      "col": 1,
+      "resposta": "LUPA",
+      "exibir": "Lupa",
+      "dica": "Lente que aumenta detalhes"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 1,
+      "col": 6,
+      "resposta": "SOM",
+      "exibir": "Som",
+      "dica": "Vibração que o ouvido capta"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 6,
+      "resposta": "SOL",
+      "exibir": "Sol",
+      "dica": "Estrela do nosso sistema"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 12,
+      "resposta": "OXIGENIO",
+      "exibir": "Oxigênio",
+      "dica": "Gás que respiramos"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 2,
+      "col": 0,
+      "resposta": "MUTACAO",
+      "exibir": "Mutação",
+      "dica": "Alteração no material genético"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 3,
+      "col": 6,
+      "resposta": "LUZ",
+      "exibir": "Luz",
+      "dica": "O que permite enxergar"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 4,
+      "col": 0,
+      "resposta": "GAS",
+      "exibir": "Gás",
+      "dica": "Estado da matéria sem forma fixa"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 4,
+      "col": 2,
+      "resposta": "SATELITE",
+      "exibir": "Satélite",
+      "dica": "Corpo que orbita um planeta"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 4,
+      "col": 10,
+      "resposta": "GRAVIDADE",
+      "exibir": "Gravidade",
+      "dica": "Força que puxa tudo para a Terra"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 5,
+      "col": 5,
+      "resposta": "RAIO",
+      "exibir": "Raio",
+      "dica": "Descarga elétrica do temporal"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 5,
+      "col": 7,
+      "resposta": "SOLO",
+      "exibir": "Solo",
+      "dica": "Camada onde as plantas crescem"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 6,
+      "col": 0,
+      "resposta": "ESTOMAGO",
+      "exibir": "Estômago",
+      "dica": "Órgão que digere o alimento"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 6,
+      "col": 0,
+      "resposta": "ENERGIA",
+      "exibir": "Energia",
+      "dica": "Capacidade de realizar trabalho"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 8,
+      "col": 7,
+      "resposta": "OUVIDO",
+      "exibir": "Ouvido",
+      "dica": "Órgão da audição"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 10,
+      "col": 8,
+      "resposta": "LUA",
+      "exibir": "Lua",
+      "dica": "Satélite natural da Terra"
+    },
+    {
+      "num": 15,
+      "dir": "H",
+      "lin": 11,
+      "col": 2,
+      "resposta": "EDISON",
+      "exibir": "Edison",
+      "dica": "Inventor da lâmpada comercial"
+    },
+    {
+      "num": 16,
+      "dir": "H",
+      "lin": 12,
+      "col": 8,
+      "resposta": "PRESA",
+      "exibir": "Presa",
+      "dica": "Alvo do predador"
+    }
+  ],
+  "versaoGerador": "1.1.0",
+  "geradoEm": "2026-11-28T23:46:19.810Z"
+}

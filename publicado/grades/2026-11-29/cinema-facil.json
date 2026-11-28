@@ -1,0 +1,113 @@
+{
+  "schema": 2,
+  "id": "2026-11-29-cinema-facil",
+  "origem": "diaria",
+  "data": "2026-11-29",
+  "tema": "cinema",
+  "nivel": "facil",
+  "linhas": 10,
+  "colunas": 10,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 1,
+      "resposta": "FILME",
+      "exibir": "Filme",
+      "dica": "Obra gravada em imagens em movimento"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 3,
+      "resposta": "MAGIA",
+      "exibir": "Magia",
+      "dica": "Poder dos bruxos e fadas"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 5,
+      "resposta": "CINEMA",
+      "exibir": "Cinema",
+      "dica": "Sala onde se assiste a filmes"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 7,
+      "resposta": "LAGRIMA",
+      "exibir": "Lágrima",
+      "dica": "Cai nos dramas emocionantes"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 2,
+      "col": 1,
+      "resposta": "LEGENDA",
+      "exibir": "Legenda",
+      "dica": "Texto que traduz a fala na tela"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 4,
+      "col": 0,
+      "resposta": "TELA",
+      "exibir": "Tela",
+      "dica": "Onde a imagem é projetada"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 4,
+      "col": 0,
+      "resposta": "TERROR",
+      "exibir": "Terror",
+      "dica": "Gênero feito para assustar"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 4,
+      "col": 9,
+      "resposta": "ROBO",
+      "exibir": "Robô",
+      "dica": "Máquina humanoide da ficção"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 5,
+      "col": 4,
+      "resposta": "MAGICO",
+      "exibir": "Mágico",
+      "dica": "Faz truques de ilusão"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 7,
+      "col": 3,
+      "resposta": "PALHACO",
+      "exibir": "Palhaço",
+      "dica": "Artista de nariz vermelho"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 9,
+      "col": 0,
+      "resposta": "RISO",
+      "exibir": "Riso",
+      "dica": "O que a comédia busca"
+    }
+  ],
+  "versaoGerador": "1.1.0",
+  "geradoEm": "2026-11-28T23:46:18.282Z"
+}

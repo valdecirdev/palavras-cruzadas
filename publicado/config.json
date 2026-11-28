@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "minVersaoApp": 1,
+  "ajudas": {
+    "porCruzadinha": 3,
+    "custoRevelarLetra": 1,
+    "custoRevelarPalavra": 2,
+    "conferirGratis": true
+  },
+  "flags": {
+    "anuncios": false,
+    "assinatura": false,
+    "iaSobDemanda": false
+  },
+  "anuncios": {
+    "ajudasPorAnuncio": 1,
+    "limiteDiario": 5
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "schema": 2,
+  "id": "2026-11-29-ciencia-medio",
+  "origem": "diaria",
+  "data": "2026-11-29",
+  "tema": "ciencia",
+  "nivel": "medio",
+  "linhas": 11,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 3,
+      "resposta": "POLIA",
+      "exibir": "Polia",
+      "dica": "Roldana que ajuda a levantar peso"
+    },
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 3,
+      "resposta": "PELE",
+      "exibir": "Pele",
+      "dica": "Maior órgão do corpo"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 2,
+      "col": 6,
+      "resposta": "FISICA",
+      "exibir": "Física",
+      "dica": "Ciência da matéria e da energia"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 3,
+      "col": 1,
+      "resposta": "CIENTISTA",
+      "exibir": "Cientista",
+      "dica": "Pessoa que pesquisa e descobre"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 3,
+      "col": 1,
+      "resposta": "CORACAO",
+      "exibir": "Coração",
+      "dica": "Músculo que bombeia o sangue"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 3,
+      "col": 9,
+      "resposta": "ACIDO",
+      "exibir": "Ácido",
+      "dica": "Substância de pH baixo"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 5,
+      "col": 0,
+      "resposta": "URANO",
+      "exibir": "Urano",
+      "dica": "Planeta que gira deitado"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 5,
+      "col": 8,
+      "resposta": "RIM",
+      "exibir": "Rim",
+      "dica": "Órgão que filtra a urina"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 6,
+      "col": 5,
+      "resposta": "ECO",
+      "exibir": "Eco",
+      "dica": "Som que volta ao bater num obstáculo"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 7,
+      "col": 3,
+      "resposta": "SOM",
+      "exibir": "Som",
+      "dica": "Vibração que o ouvido capta"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 7,
+      "col": 8,
+      "resposta": "SOL",
+      "exibir": "Sol",
+      "dica": "Estrela do nosso sistema"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 7,
+      "col": 8,
+      "resposta": "SOLO",
+      "exibir": "Solo",
+      "dica": "Camada onde as plantas crescem"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 7,
+      "col": 10,
+      "resposta": "LUPA",
+      "exibir": "Lupa",
+      "dica": "Lente que aumenta detalhes"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 8,
+      "col": 0,
+      "resposta": "VAPOR",
+      "exibir": "Vapor",
+      "dica": "Água em estado gasoso"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 10,
+      "col": 4,
+      "resposta": "VIDRO",
+      "exibir": "Vidro",
+      "dica": "Material transparente e frágil"
+    }
+  ],
+  "versaoGerador": "1.1.0",
+  "geradoEm": "2026-11-28T23:46:18.992Z"
+}

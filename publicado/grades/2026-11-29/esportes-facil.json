@@ -1,0 +1,113 @@
+{
+  "schema": 2,
+  "id": "2026-11-29-esportes-facil",
+  "origem": "diaria",
+  "data": "2026-11-29",
+  "tema": "esportes",
+  "nivel": "facil",
+  "linhas": 10,
+  "colunas": 10,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 9,
+      "resposta": "JOGADA",
+      "exibir": "Jogada",
+      "dica": "Sequência de ações com a bola"
+    },
+    {
+      "num": 2,
+      "dir": "H",
+      "lin": 1,
+      "col": 2,
+      "resposta": "CICLISMO",
+      "exibir": "Ciclismo",
+      "dica": "Esporte sobre duas rodas"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 1,
+      "col": 2,
+      "resposta": "CHUTE",
+      "exibir": "Chute",
+      "dica": "Pancada na bola com o pé"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 4,
+      "resposta": "CHEGADA",
+      "exibir": "Chegada",
+      "dica": "Fim da corrida"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 7,
+      "resposta": "SKATE",
+      "exibir": "Skate",
+      "dica": "Esporte sobre prancha com rodas"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 3,
+      "col": 0,
+      "resposta": "CHUTEIRA",
+      "exibir": "Chuteira",
+      "dica": "Calçado do jogador de futebol"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 5,
+      "col": 4,
+      "resposta": "ATLETA",
+      "exibir": "Atleta",
+      "dica": "Praticante de esporte"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 5,
+      "col": 6,
+      "resposta": "LUTA",
+      "exibir": "Luta",
+      "dica": "Combate corpo a corpo"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 6,
+      "col": 1,
+      "resposta": "TIME",
+      "exibir": "Time",
+      "dica": "Grupo que joga junto"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 7,
+      "col": 0,
+      "resposta": "PISTA",
+      "exibir": "Pista",
+      "dica": "Circuito das corridas"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 9,
+      "col": 0,
+      "resposta": "TENIS",
+      "exibir": "Tênis",
+      "dica": "Esporte de raquete e saibro"
+    }
+  ],
+  "versaoGerador": "1.1.0",
+  "geradoEm": "2026-11-28T23:46:18.409Z"
+}

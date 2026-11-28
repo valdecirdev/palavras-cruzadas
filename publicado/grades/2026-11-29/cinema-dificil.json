@@ -1,0 +1,176 @@
+{
+  "schema": 2,
+  "id": "2026-11-29-cinema-dificil",
+  "origem": "diaria",
+  "data": "2026-11-29",
+  "tema": "cinema",
+  "nivel": "dificil",
+  "linhas": 13,
+  "colunas": 13,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 0,
+      "resposta": "LUCAS",
+      "exibir": "Lucas",
+      "dica": "Criador de Guerra nas Estrelas"
+    },
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 0,
+      "resposta": "LANCAMENTO",
+      "exibir": "Lançamento",
+      "dica": "Chegada do filme aos cinemas"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 2,
+      "resposta": "CARTAZ",
+      "exibir": "Cartaz",
+      "dica": "Imagem que anuncia o filme"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 12,
+      "resposta": "ZOOM",
+      "exibir": "Zoom",
+      "dica": "Aproximação rápida da imagem"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 1,
+      "col": 5,
+      "resposta": "CLASSICO",
+      "exibir": "Clássico",
+      "dica": "Filme que atravessa gerações"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 1,
+      "col": 6,
+      "resposta": "LONGA",
+      "exibir": "Longa",
+      "dica": "Filme de duração completa"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 3,
+      "col": 2,
+      "resposta": "TITANIC",
+      "exibir": "Titanic",
+      "dica": "Navio de grande romance no cinema"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 4,
+      "col": 10,
+      "resposta": "PREMIO",
+      "exibir": "Prêmio",
+      "dica": "Troféu dado aos melhores"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 5,
+      "col": 5,
+      "resposta": "MASCARA",
+      "exibir": "Máscara",
+      "dica": "Esconde o rosto do herói"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 5,
+      "col": 8,
+      "resposta": "CAPA",
+      "exibir": "Capa",
+      "dica": "Peça voadora do super-herói"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 7,
+      "col": 2,
+      "resposta": "MAGICO",
+      "exibir": "Mágico",
+      "dica": "Faz truques de ilusão"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 8,
+      "col": 4,
+      "resposta": "DRAMA",
+      "exibir": "Drama",
+      "dica": "Gênero de enredo sério e emotivo"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 8,
+      "col": 4,
+      "resposta": "DUBLE",
+      "exibir": "Dublê",
+      "dica": "Faz as cenas perigosas no lugar do ator"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 8,
+      "col": 7,
+      "resposta": "MAPA",
+      "exibir": "Mapa",
+      "dica": "Guia das buscas por tesouro"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 9,
+      "col": 9,
+      "resposta": "BOND",
+      "exibir": "Bond",
+      "dica": "Espião 007 dos cinemas"
+    },
+    {
+      "num": 14,
+      "dir": "V",
+      "lin": 9,
+      "col": 12,
+      "resposta": "DIVA",
+      "exibir": "Diva",
+      "dica": "Grande estrela feminina"
+    },
+    {
+      "num": 15,
+      "dir": "H",
+      "lin": 11,
+      "col": 2,
+      "resposta": "CULT",
+      "exibir": "Cult",
+      "dica": "Filme adorado por nicho fiel"
+    },
+    {
+      "num": 16,
+      "dir": "H",
+      "lin": 11,
+      "col": 7,
+      "resposta": "ACAO",
+      "exibir": "Ação",
+      "dica": "Gênero de lutas e perseguições"
+    }
+  ],
+  "versaoGerador": "1.1.0",
+  "geradoEm": "2026-11-28T23:46:19.286Z"
+}

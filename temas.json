@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "temas": [
+    {
+      "id": "natureza",
+      "nome": "Natureza",
+      "descricao": "Bichos, plantas e paisagens dos biomas brasileiros.",
+      "cor": {
+        "forte": "#0F7A45",
+        "clara": "#D3F2DF",
+        "destaque": "#2BB36A"
+      },
+      "icone": "folha",
+      "nivel": "medio",
+      "ordem": 1,
+      "ativo": true
+    },
+    {
+      "id": "cinema",
+      "nome": "Cinema",
+      "descricao": "Filmes, astros e bastidores da sétima arte.",
+      "cor": {
+        "forte": "#B8322A",
+        "clara": "#FDE0DC",
+        "destaque": "#E85D52"
+      },
+      "icone": "filme",
+      "nivel": "facil",
+      "ordem": 2,
+      "ativo": true
+    },
+    {
+      "id": "culinaria",
+      "nome": "Culinária",
+      "descricao": "Ingredientes, panelas e sabores do dia a dia.",
+      "cor": {
+        "forte": "#A8510A",
+        "clara": "#FFE6CC",
+        "destaque": "#E8892B"
+      },
+      "icone": "panela",
+      "nivel": "medio",
+      "ordem": 3,
+      "ativo": true
+    },
+    {
+      "id": "esportes",
+      "nome": "Esportes",
+      "descricao": "Jogos, atletas e campeonatos de todo o mundo.",
+      "cor": {
+        "forte": "#1F55C2",
+        "clara": "#DCE7FF",
+        "destaque": "#4B82F0"
+      },
+      "icone": "bola",
+      "nivel": "dificil",
+      "ordem": 4,
+      "ativo": true
+    },
+    {
+      "id": "ciencia",
+      "nome": "Ciência",
+      "descricao": "Átomos, células, planetas e grandes descobertas.",
+      "cor": {
+        "forte": "#6236C0",
+        "clara": "#E9DFFF",
+        "destaque": "#8F63EE"
+      },
+      "icone": "frasco",
+      "nivel": "dificil",
+      "ordem": 5,
+      "ativo": true
+    }
+  ]
+}

@@ -1,0 +1,1056 @@
+{
+  "schema": 1,
+  "tema": "esportes",
+  "palavras": [
+    {
+      "resposta": "FUTEBOL",
+      "exibir": "Futebol",
+      "dica": "Esporte do gol e da bola nos pés",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "REDE",
+      "exibir": "Rede",
+      "dica": "Malha que segura a bola no gol",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "BOLA",
+      "exibir": "Bola",
+      "dica": "Objeto perseguido em vários jogos",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ARBITRO",
+      "exibir": "Árbitro",
+      "dica": "Apita e aplica as regras",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TORCIDA",
+      "exibir": "Torcida",
+      "dica": "Quem apoia o time da arquibancada",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CAMPEAO",
+      "exibir": "Campeão",
+      "dica": "Quem fica em primeiro lugar",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MEDALHA",
+      "exibir": "Medalha",
+      "dica": "Prêmio pendurado no pescoço",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "RAQUETE",
+      "exibir": "Raquete",
+      "dica": "Usada no tênis",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "NATACAO",
+      "exibir": "Natação",
+      "dica": "Esporte de piscina",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CORRIDA",
+      "exibir": "Corrida",
+      "dica": "Prova de velocidade a pé",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TIME",
+      "exibir": "Time",
+      "dica": "Grupo que joga junto",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "JOGO",
+      "exibir": "Jogo",
+      "dica": "Disputa com regras",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "LUTA",
+      "exibir": "Luta",
+      "dica": "Combate corpo a corpo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PLACAR",
+      "exibir": "Placar",
+      "dica": "Mostra a pontuação",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "QUADRA",
+      "exibir": "Quadra",
+      "dica": "Piso de vôlei e basquete",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "GOL",
+      "exibir": "Gol",
+      "dica": "Objetivo do artilheiro",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "BASQUETE",
+      "exibir": "Basquete",
+      "dica": "Esporte de cesta e quadra",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "VOLEI",
+      "exibir": "Vôlei",
+      "dica": "Esporte de rede e saque",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TENIS",
+      "exibir": "Tênis",
+      "dica": "Esporte de raquete e saibro",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ATLETA",
+      "exibir": "Atleta",
+      "dica": "Praticante de esporte",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TREINO",
+      "exibir": "Treino",
+      "dica": "Preparo antes da competição",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TECNICO",
+      "exibir": "Técnico",
+      "dica": "Comanda o time à beira do campo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "GOLEIRO",
+      "exibir": "Goleiro",
+      "dica": "Defende o gol",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ESTADIO",
+      "exibir": "Estádio",
+      "dica": "Casa dos grandes jogos",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "APITO",
+      "exibir": "Apito",
+      "dica": "Instrumento do árbitro",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PODIO",
+      "exibir": "Pódio",
+      "dica": "Lugar dos três primeiros",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "GINASTICA",
+      "exibir": "Ginástica",
+      "dica": "Esporte de acrobacias no solo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CICLISMO",
+      "exibir": "Ciclismo",
+      "dica": "Esporte sobre duas rodas",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "BOXE",
+      "exibir": "Boxe",
+      "dica": "Luta com luvas",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "JUDO",
+      "exibir": "Judô",
+      "dica": "Arte marcial de origem japonesa",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SURFE",
+      "exibir": "Surfe",
+      "dica": "Esporte sobre as ondas",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SKATE",
+      "exibir": "Skate",
+      "dica": "Esporte sobre prancha com rodas",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "REMO",
+      "exibir": "Remo",
+      "dica": "Esporte de barco e pás",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MARATONA",
+      "exibir": "Maratona",
+      "dica": "Corrida de longa distância",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "OLIMPIADA",
+      "exibir": "Olimpíada",
+      "dica": "Maior competição esportiva do mundo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CAMPEONATO",
+      "exibir": "Campeonato",
+      "dica": "Disputa com vários jogos",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PENALTI",
+      "exibir": "Pênalti",
+      "dica": "Tiro livre da marca da cal",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ESCANTEIO",
+      "exibir": "Escanteio",
+      "dica": "Tiro de canto do campo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ZAGUEIRO",
+      "exibir": "Zagueiro",
+      "dica": "Defensor central do time",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ATACANTE",
+      "exibir": "Atacante",
+      "dica": "Jogador que busca o gol",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CESTA",
+      "exibir": "Cesta",
+      "dica": "Alvo do basquete",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SAQUE",
+      "exibir": "Saque",
+      "dica": "Início da jogada no vôlei e no tênis",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TABELA",
+      "exibir": "Tabela",
+      "dica": "Lista de jogos e resultados",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "RODADA",
+      "exibir": "Rodada",
+      "dica": "Conjunto de jogos de uma fase",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "GOLFE",
+      "exibir": "Golfe",
+      "dica": "Esporte de tacos e buracos",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "IMPEDIMENTO",
+      "exibir": "Impedimento",
+      "dica": "Posição irregular no ataque",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ARTILHEIRO",
+      "exibir": "Artilheiro",
+      "dica": "Maior goleador da competição",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CORTADA",
+      "exibir": "Cortada",
+      "dica": "Ataque forte do vôlei",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MASCOTE",
+      "exibir": "Mascote",
+      "dica": "Símbolo animado de um evento",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TOCHA",
+      "exibir": "Tocha",
+      "dica": "Fogo que percorre o mundo antes dos Jogos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ESGRIMA",
+      "exibir": "Esgrima",
+      "dica": "Duelo de espadas esportivo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ARQUEIRO",
+      "exibir": "Arqueiro",
+      "dica": "Atira flechas ao alvo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "HALTERES",
+      "exibir": "Halteres",
+      "dica": "Pesos de academia",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TRIATLO",
+      "exibir": "Triatlo",
+      "dica": "Prova de natação, bicicleta e corrida",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "HOQUEI",
+      "exibir": "Hóquei",
+      "dica": "Esporte de taco e disco no gelo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "RUGBI",
+      "exibir": "Rúgbi",
+      "dica": "Esporte de bola oval e muito contato",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CAMPO",
+      "exibir": "Campo",
+      "dica": "Gramado do futebol",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CHUTEIRA",
+      "exibir": "Chuteira",
+      "dica": "Calçado do jogador de futebol",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CAMISA",
+      "exibir": "Camisa",
+      "dica": "Uniforme do time",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "UNIFORME",
+      "exibir": "Uniforme",
+      "dica": "Roupa padronizada da equipe",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CARTAO",
+      "exibir": "Cartão",
+      "dica": "Amarelo ou vermelho do árbitro",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "FALTA",
+      "exibir": "Falta",
+      "dica": "Infração marcada pelo juiz",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "EMPATE",
+      "exibir": "Empate",
+      "dica": "Resultado sem vencedor",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "VITORIA",
+      "exibir": "Vitória",
+      "dica": "Quando o time vence",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "DERROTA",
+      "exibir": "Derrota",
+      "dica": "Quando o time perde",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "FINAL",
+      "exibir": "Final",
+      "dica": "Última partida de um torneio",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "COPA",
+      "exibir": "Copa",
+      "dica": "Torneio de seleções ou troféu",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TACA",
+      "exibir": "Taça",
+      "dica": "Prêmio de campeão",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TROFEU",
+      "exibir": "Troféu",
+      "dica": "Prêmio entregue ao vencedor",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SELECAO",
+      "exibir": "Seleção",
+      "dica": "Equipe que representa o país",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CAPITAO",
+      "exibir": "Capitão",
+      "dica": "Líder dentro de campo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "RESERVA",
+      "exibir": "Reserva",
+      "dica": "Jogador que começa no banco",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "BANCO",
+      "exibir": "Banco",
+      "dica": "Onde esperam os reservas",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "DRIBLE",
+      "exibir": "Drible",
+      "dica": "Passe de corpo no adversário",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PASSE",
+      "exibir": "Passe",
+      "dica": "Entrega da bola ao companheiro",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CHUTE",
+      "exibir": "Chute",
+      "dica": "Pancada na bola com o pé",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "LANCE",
+      "exibir": "Lance",
+      "dica": "Jogada importante da partida",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "JOGADA",
+      "exibir": "Jogada",
+      "dica": "Sequência de ações com a bola",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "DEFESA",
+      "exibir": "Defesa",
+      "dica": "Setor do time que protege o gol",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ATAQUE",
+      "exibir": "Ataque",
+      "dica": "Setor do time que busca o gol",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TORCEDOR",
+      "exibir": "Torcedor",
+      "dica": "Quem acompanha o time",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "BANDEIRA",
+      "exibir": "Bandeira",
+      "dica": "Pano que a torcida agita nas arquibancadas",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "XADREZ",
+      "exibir": "Xadrez",
+      "dica": "Esporte mental de tabuleiro",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SALTO",
+      "exibir": "Salto",
+      "dica": "Prova de altura ou distância",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "LARGADA",
+      "exibir": "Largada",
+      "dica": "Início da corrida",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CHEGADA",
+      "exibir": "Chegada",
+      "dica": "Fim da corrida",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SUOR",
+      "exibir": "Suor",
+      "dica": "Líquido do esforço",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MUSCULO",
+      "exibir": "Músculo",
+      "dica": "Tecido que se fortalece no treino",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ACADEMIA",
+      "exibir": "Academia",
+      "dica": "Local de musculação",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CORDA",
+      "exibir": "Corda",
+      "dica": "Brinquedo de saltar e treinar",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CAPOEIRA",
+      "exibir": "Capoeira",
+      "dica": "Luta-dança brasileira",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "NADADOR",
+      "exibir": "Nadador",
+      "dica": "Quem pratica natação",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PISCINA",
+      "exibir": "Piscina",
+      "dica": "Local de natação",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PESCA",
+      "exibir": "Pesca",
+      "dica": "Esporte de anzol e vara",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ESQUI",
+      "exibir": "Esqui",
+      "dica": "Esporte de deslizar na neve",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "BICICLETA",
+      "exibir": "Bicicleta",
+      "dica": "Meio de transporte e esporte de pedais",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PILOTO",
+      "exibir": "Piloto",
+      "dica": "Quem dirige o carro de corrida",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PISTA",
+      "exibir": "Pista",
+      "dica": "Circuito das corridas",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CABECADA",
+      "exibir": "Cabeçada",
+      "dica": "Bola jogada com a testa",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ARO",
+      "exibir": "Aro",
+      "dica": "Anel de onde pende a rede do basquete",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PETECA",
+      "exibir": "Peteca",
+      "dica": "Brinquedo-esporte de penas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "HANDEBOL",
+      "exibir": "Handebol",
+      "dica": "Esporte de mãos e gol pequeno",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "FUTSAL",
+      "exibir": "Futsal",
+      "dica": "Futebol de salão",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "HIPISMO",
+      "exibir": "Hipismo",
+      "dica": "Esporte com cavalos e obstáculos",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ATLETISMO",
+      "exibir": "Atletismo",
+      "dica": "Conjunto de corridas, saltos e lançamentos",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "LANCAMENTO",
+      "exibir": "Lançamento",
+      "dica": "Prova de dardo, disco ou peso",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "DARDO",
+      "exibir": "Dardo",
+      "dica": "Lança leve do atletismo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "DISCO",
+      "exibir": "Disco",
+      "dica": "Peso circular lançado no atletismo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BARREIRA",
+      "exibir": "Barreira",
+      "dica": "Obstáculo das provas de corrida",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BASTAO",
+      "exibir": "Bastão",
+      "dica": "Objeto passado no revezamento",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "FOLEGO",
+      "exibir": "Fôlego",
+      "dica": "O que falta ao corredor cansado",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MUSCULACAO",
+      "exibir": "Musculação",
+      "dica": "Treino com pesos",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ALONGAMENTO",
+      "exibir": "Alongamento",
+      "dica": "Exercício que estica os músculos",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "AQUECIMENTO",
+      "exibir": "Aquecimento",
+      "dica": "Preparação antes da partida",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "FLEXAO",
+      "exibir": "Flexão",
+      "dica": "Exercício de braços no chão",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ABDOMINAL",
+      "exibir": "Abdominal",
+      "dica": "Exercício que trabalha a barriga",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "YOGA",
+      "exibir": "Yoga",
+      "dica": "Prática de posturas e respiração",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PILATES",
+      "exibir": "Pilates",
+      "dica": "Método de fortalecimento do corpo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "KARATE",
+      "exibir": "Karatê",
+      "dica": "Arte marcial japonesa de golpes",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MERGULHO",
+      "exibir": "Mergulho",
+      "dica": "Entrada de cabeça na água",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "VELA",
+      "exibir": "Vela",
+      "dica": "Esporte de barcos movidos pelo vento",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TIRO",
+      "exibir": "Tiro",
+      "dica": "Esporte de precisão com arma",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PATINACAO",
+      "exibir": "Patinação",
+      "dica": "Esporte de deslizar sobre lâminas ou rodas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "FORMULA",
+      "exibir": "Fórmula",
+      "dica": "Categoria de carros monoposto",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SENNA",
+      "exibir": "Senna",
+      "dica": "Ídolo brasileiro da Fórmula 1",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MARACANA",
+      "exibir": "Maracanã",
+      "dica": "Estádio carioca de 1950",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "NEYMAR",
+      "exibir": "Neymar",
+      "dica": "Craque brasileiro de camisa 10",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MARTA",
+      "exibir": "Marta",
+      "dica": "Maior artilheira da seleção feminina brasileira",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MESSI",
+      "exibir": "Messi",
+      "dica": "Craque argentino de canhota mágica",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "RONALDO",
+      "exibir": "Ronaldo",
+      "dica": "Fenômeno do futebol brasileiro",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BOLT",
+      "exibir": "Bolt",
+      "dica": "Homem mais rápido do mundo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "JORDAN",
+      "exibir": "Jordan",
+      "dica": "Maior ídolo do basquete, camisa 23",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BOCHA",
+      "exibir": "Bocha",
+      "dica": "Esporte de bolas lançadas ao bolim",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BADMINTON",
+      "exibir": "Badminton",
+      "dica": "Esporte de raquete e peteca sobre a rede",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "POLO",
+      "exibir": "Polo",
+      "dica": "Esporte de cavaleiros com taco",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "EQUITACAO",
+      "exibir": "Equitação",
+      "dica": "Arte de montar a cavalo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MARTELO",
+      "exibir": "Martelo",
+      "dica": "Esfera presa a um cabo, lançada no atletismo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "REVEZAMENTO",
+      "exibir": "Revezamento",
+      "dica": "Corrida em que o bastão passa de mão em mão",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TAEKWONDO",
+      "exibir": "Taekwondo",
+      "dica": "Arte marcial coreana de chutes",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SUMO",
+      "exibir": "Sumô",
+      "dica": "Luta japonesa de grandes lutadores",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CANOAGEM",
+      "exibir": "Canoagem",
+      "dica": "Esporte de remar em embarcação estreita",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "IATISMO",
+      "exibir": "Iatismo",
+      "dica": "Esporte de veleiros",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SNOWBOARD",
+      "exibir": "Snowboard",
+      "dica": "Prancha de neve, em inglês",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GUGA",
+      "exibir": "Guga",
+      "dica": "Tenista tricampeão de Roland Garros",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ZICO",
+      "exibir": "Zico",
+      "dica": "Galinho de Quintino",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GARRINCHA",
+      "exibir": "Garrincha",
+      "dica": "Anjo de pernas tortas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PHELPS",
+      "exibir": "Phelps",
+      "dica": "Nadador de 23 ouros olímpicos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FEDERER",
+      "exibir": "Federer",
+      "dica": "Tenista suíço de elegância rara",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "NADAL",
+      "exibir": "Nadal",
+      "dica": "Rei do saibro",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BILES",
+      "exibir": "Biles",
+      "dica": "Ginasta americana de saltos incríveis",
+      "nivel": 3,
+      "ativa": true
+    }
+  ]
+}

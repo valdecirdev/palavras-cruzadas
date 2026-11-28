@@ -1,0 +1,149 @@
+{
+  "schema": 2,
+  "id": "2026-11-29-esportes-medio",
+  "origem": "diaria",
+  "data": "2026-11-29",
+  "tema": "esportes",
+  "nivel": "medio",
+  "linhas": 13,
+  "colunas": 10,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 1,
+      "resposta": "ESCANTEIO",
+      "exibir": "Escanteio",
+      "dica": "Tiro de canto do campo"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 3,
+      "resposta": "COPA",
+      "exibir": "Copa",
+      "dica": "Torneio de seleções ou troféu"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 6,
+      "resposta": "TABELA",
+      "exibir": "Tabela",
+      "dica": "Lista de jogos e resultados"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 2,
+      "col": 1,
+      "resposta": "GOL",
+      "exibir": "Gol",
+      "dica": "Objetivo do artilheiro"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 3,
+      "col": 0,
+      "resposta": "BOLA",
+      "exibir": "Bola",
+      "dica": "Objeto perseguido em vários jogos"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 3,
+      "col": 5,
+      "resposta": "REDE",
+      "exibir": "Rede",
+      "dica": "Malha que segura a bola no gol"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 4,
+      "col": 4,
+      "resposta": "DARDO",
+      "exibir": "Dardo",
+      "dica": "Lança leve do atletismo"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 4,
+      "col": 9,
+      "resposta": "VOLEI",
+      "exibir": "Vôlei",
+      "dica": "Esporte de rede e saque"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 5,
+      "col": 0,
+      "resposta": "CORDA",
+      "exibir": "Corda",
+      "dica": "Brinquedo de saltar e treinar"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 5,
+      "col": 3,
+      "resposta": "NATACAO",
+      "exibir": "Natação",
+      "dica": "Esporte de piscina"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 5,
+      "col": 7,
+      "resposta": "CHUTE",
+      "exibir": "Chute",
+      "dica": "Pancada na bola com o pé"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 6,
+      "col": 2,
+      "resposta": "MUSCULO",
+      "exibir": "Músculo",
+      "dica": "Tecido que se fortalece no treino"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 8,
+      "col": 0,
+      "resposta": "DISCO",
+      "exibir": "Disco",
+      "dica": "Peso circular lançado no atletismo"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 10,
+      "col": 1,
+      "resposta": "SUOR",
+      "exibir": "Suor",
+      "dica": "Líquido do esforço"
+    },
+    {
+      "num": 15,
+      "dir": "H",
+      "lin": 12,
+      "col": 1,
+      "resposta": "GOLFE",
+      "exibir": "Golfe",
+      "dica": "Esporte de tacos e buracos"
+    }
+  ],
+  "versaoGerador": "1.1.0",
+  "geradoEm": "2026-11-28T23:46:18.875Z"
+}

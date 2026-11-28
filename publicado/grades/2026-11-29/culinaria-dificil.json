@@ -1,0 +1,176 @@
+{
+  "schema": 2,
+  "id": "2026-11-29-culinaria-dificil",
+  "origem": "diaria",
+  "data": "2026-11-29",
+  "tema": "culinaria",
+  "nivel": "dificil",
+  "linhas": 13,
+  "colunas": 12,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 1,
+      "resposta": "CACHACA",
+      "exibir": "Cachaça",
+      "dica": "Aguardente de cana"
+    },
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 1,
+      "resposta": "CASTANHA",
+      "exibir": "Castanha",
+      "dica": "Fruto seco típico do Pará"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 3,
+      "resposta": "CAJU",
+      "exibir": "Caju",
+      "dica": "Fruta cuja castanha fica do lado de fora"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 6,
+      "resposta": "CRAVO",
+      "exibir": "Cravo",
+      "dica": "Botão seco aromático usado em doces"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 0,
+      "col": 9,
+      "resposta": "BANANA",
+      "exibir": "Banana",
+      "dica": "Fruta amarela de casca fácil"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 1,
+      "col": 11,
+      "resposta": "FACA",
+      "exibir": "Faca",
+      "dica": "Talher que corta"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 2,
+      "col": 5,
+      "resposta": "PAMONHA",
+      "exibir": "Pamonha",
+      "dica": "Iguaria de milho cozida na palha"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 4,
+      "col": 0,
+      "resposta": "SAL",
+      "exibir": "Sal",
+      "dica": "Tempero básico de todo prato"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 4,
+      "col": 4,
+      "resposta": "PAO",
+      "exibir": "Pão",
+      "dica": "Alimento assado de farinha e fermento"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 5,
+      "col": 7,
+      "resposta": "UVA",
+      "exibir": "Uva",
+      "dica": "Fruta dos cachos e do vinho"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 6,
+      "col": 0,
+      "resposta": "CHEF",
+      "exibir": "Chef",
+      "dica": "Comanda a cozinha de um restaurante"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 6,
+      "col": 3,
+      "resposta": "FEIJAO",
+      "exibir": "Feijão",
+      "dica": "Par clássico do arroz"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 7,
+      "col": 6,
+      "resposta": "PACOCA",
+      "exibir": "Paçoca",
+      "dica": "Doce esfarelado de amendoim"
+    },
+    {
+      "num": 13,
+      "dir": "V",
+      "lin": 7,
+      "col": 9,
+      "resposta": "NOZ",
+      "exibir": "Noz",
+      "dica": "Fruto seco de casca dura"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 8,
+      "col": 6,
+      "resposta": "ALHO",
+      "exibir": "Alho",
+      "dica": "Dente de sabor forte"
+    },
+    {
+      "num": 15,
+      "dir": "H",
+      "lin": 10,
+      "col": 2,
+      "resposta": "TAPIOCA",
+      "exibir": "Tapioca",
+      "dica": "Crepe de goma de mandioca"
+    },
+    {
+      "num": 16,
+      "dir": "V",
+      "lin": 10,
+      "col": 10,
+      "resposta": "CHA",
+      "exibir": "Chá",
+      "dica": "Infusão de ervas"
+    },
+    {
+      "num": 17,
+      "dir": "H",
+      "lin": 12,
+      "col": 5,
+      "resposta": "PANELA",
+      "exibir": "Panela",
+      "dica": "Utensílio que vai ao fogão"
+    }
+  ],
+  "versaoGerador": "1.1.0",
+  "geradoEm": "2026-11-28T23:46:19.458Z"
+}

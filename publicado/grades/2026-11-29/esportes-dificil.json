@@ -1,0 +1,176 @@
+{
+  "schema": 2,
+  "id": "2026-11-29-esportes-dificil",
+  "origem": "diaria",
+  "data": "2026-11-29",
+  "tema": "esportes",
+  "nivel": "dificil",
+  "linhas": 13,
+  "colunas": 12,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 3,
+      "resposta": "ARO",
+      "exibir": "Aro",
+      "dica": "Anel de onde pende a rede do basquete"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 5,
+      "resposta": "JUDO",
+      "exibir": "Judô",
+      "dica": "Arte marcial de origem japonesa"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 10,
+      "resposta": "CESTA",
+      "exibir": "Cesta",
+      "dica": "Alvo do basquete"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 2,
+      "col": 0,
+      "resposta": "TIRO",
+      "exibir": "Tiro",
+      "dica": "Esporte de precisão com arma"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 2,
+      "col": 0,
+      "resposta": "TIME",
+      "exibir": "Time",
+      "dica": "Grupo que joga junto"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 2,
+      "col": 5,
+      "resposta": "DRIBLE",
+      "exibir": "Drible",
+      "dica": "Passe de corpo no adversário"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 2,
+      "col": 8,
+      "resposta": "BOCHA",
+      "exibir": "Bocha",
+      "dica": "Esporte de bolas lançadas ao bolim"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 4,
+      "col": 0,
+      "resposta": "MARTA",
+      "exibir": "Marta",
+      "dica": "Maior artilheira da seleção feminina brasileira"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 4,
+      "col": 2,
+      "resposta": "RESERVA",
+      "exibir": "Reserva",
+      "dica": "Jogador que começa no banco"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 5,
+      "col": 6,
+      "resposta": "VITORIA",
+      "exibir": "Vitória",
+      "dica": "Quando o time vence"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 6,
+      "col": 5,
+      "resposta": "FINAL",
+      "exibir": "Final",
+      "dica": "Última partida de um torneio"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 7,
+      "col": 0,
+      "resposta": "ESQUI",
+      "exibir": "Esqui",
+      "dica": "Esporte de deslizar na neve"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 7,
+      "col": 4,
+      "resposta": "PETECA",
+      "exibir": "Peteca",
+      "dica": "Brinquedo-esporte de penas"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 8,
+      "col": 0,
+      "resposta": "SURFE",
+      "exibir": "Surfe",
+      "dica": "Esporte sobre as ondas"
+    },
+    {
+      "num": 14,
+      "dir": "V",
+      "lin": 8,
+      "col": 8,
+      "resposta": "MESSI",
+      "exibir": "Messi",
+      "dica": "Craque argentino de canhota mágica"
+    },
+    {
+      "num": 15,
+      "dir": "V",
+      "lin": 8,
+      "col": 10,
+      "resposta": "CORDA",
+      "exibir": "Corda",
+      "dica": "Brinquedo de saltar e treinar"
+    },
+    {
+      "num": 16,
+      "dir": "H",
+      "lin": 9,
+      "col": 4,
+      "resposta": "TORCEDOR",
+      "exibir": "Torcedor",
+      "dica": "Quem acompanha o time"
+    },
+    {
+      "num": 17,
+      "dir": "H",
+      "lin": 12,
+      "col": 1,
+      "resposta": "NADAL",
+      "exibir": "Nadal",
+      "dica": "Rei do saibro"
+    }
+  ],
+  "versaoGerador": "1.1.0",
+  "geradoEm": "2026-11-28T23:46:19.648Z"
+}

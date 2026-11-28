@@ -1,0 +1,1483 @@
+{
+  "schema": 1,
+  "tema": "ciencia",
+  "palavras": [
+    {
+      "resposta": "ATOMO",
+      "exibir": "Átomo",
+      "dica": "Menor parte de um elemento",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CELULA",
+      "exibir": "Célula",
+      "dica": "Unidade básica da vida",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "GRAVIDADE",
+      "exibir": "Gravidade",
+      "dica": "Força que puxa tudo para a Terra",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ENERGIA",
+      "exibir": "Energia",
+      "dica": "Capacidade de realizar trabalho",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PLANETA",
+      "exibir": "Planeta",
+      "dica": "Corpo que gira em torno de uma estrela",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "VIRUS",
+      "exibir": "Vírus",
+      "dica": "Agente que causa gripe",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "LASER",
+      "exibir": "Laser",
+      "dica": "Feixe de luz concentrada",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MOLECULA",
+      "exibir": "Molécula",
+      "dica": "Conjunto de átomos ligados",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "OXIGENIO",
+      "exibir": "Oxigênio",
+      "dica": "Gás que respiramos",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ENZIMA",
+      "exibir": "Enzima",
+      "dica": "Proteína que acelera reações",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "GENE",
+      "exibir": "Gene",
+      "dica": "Trecho de DNA com instruções",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "LUPA",
+      "exibir": "Lupa",
+      "dica": "Lente que aumenta detalhes",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "FOSSIL",
+      "exibir": "Fóssil",
+      "dica": "Resto de ser vivo antigo na rocha",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "VACINA",
+      "exibir": "Vacina",
+      "dica": "Protege contra doenças",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ONDA",
+      "exibir": "Onda",
+      "dica": "Propaga som e luz",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PRISMA",
+      "exibir": "Prisma",
+      "dica": "Separa a luz em cores",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "NEURONIO",
+      "exibir": "Neurônio",
+      "dica": "Célula do cérebro",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SOL",
+      "exibir": "Sol",
+      "dica": "Estrela do nosso sistema",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "LUA",
+      "exibir": "Lua",
+      "dica": "Satélite natural da Terra",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TERRA",
+      "exibir": "Terra",
+      "dica": "Planeta onde vivemos",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MARTE",
+      "exibir": "Marte",
+      "dica": "Planeta vermelho",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ESTRELA",
+      "exibir": "Estrela",
+      "dica": "Astro que brilha no céu",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "GALAXIA",
+      "exibir": "Galáxia",
+      "dica": "Conjunto de bilhões de estrelas",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ORBITA",
+      "exibir": "Órbita",
+      "dica": "Trajetória ao redor de um astro",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ECLIPSE",
+      "exibir": "Eclipse",
+      "dica": "Sombra de um astro sobre outro",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "COMETA",
+      "exibir": "Cometa",
+      "dica": "Corpo de gelo com cauda brilhante",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "IMA",
+      "exibir": "Ímã",
+      "dica": "Atrai objetos de ferro",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "BACTERIA",
+      "exibir": "Bactéria",
+      "dica": "Micróbio de uma só célula",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "FUNGO",
+      "exibir": "Fungo",
+      "dica": "Organismo dos cogumelos",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CEREBRO",
+      "exibir": "Cérebro",
+      "dica": "Órgão que comanda o corpo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CORACAO",
+      "exibir": "Coração",
+      "dica": "Músculo que bombeia o sangue",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PULMAO",
+      "exibir": "Pulmão",
+      "dica": "Órgão da respiração",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ESQUELETO",
+      "exibir": "Esqueleto",
+      "dica": "Conjunto dos ossos do corpo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "OSSO",
+      "exibir": "Osso",
+      "dica": "Parte rígida do esqueleto",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CALOR",
+      "exibir": "Calor",
+      "dica": "Energia que passa do quente ao frio",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "LUZ",
+      "exibir": "Luz",
+      "dica": "O que permite enxergar",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SOM",
+      "exibir": "Som",
+      "dica": "Vibração que o ouvido capta",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "GELO",
+      "exibir": "Gelo",
+      "dica": "Água em estado sólido",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "DNA",
+      "exibir": "DNA",
+      "dica": "Molécula que guarda o código genético",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MERCURIO",
+      "exibir": "Mercúrio",
+      "dica": "Metal líquido dos termômetros antigos",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "HIDROGENIO",
+      "exibir": "Hidrogênio",
+      "dica": "Elemento mais leve",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CARBONO",
+      "exibir": "Carbono",
+      "dica": "Base da química da vida",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "FERRO",
+      "exibir": "Ferro",
+      "dica": "Metal que enferruja",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "OURO",
+      "exibir": "Ouro",
+      "dica": "Metal precioso e amarelo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ACIDO",
+      "exibir": "Ácido",
+      "dica": "Substância de pH baixo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "REACAO",
+      "exibir": "Reação",
+      "dica": "Transformação química",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "EXPERIMENTO",
+      "exibir": "Experimento",
+      "dica": "Teste feito em laboratório",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MICROSCOPIO",
+      "exibir": "Microscópio",
+      "dica": "Aparelho que mostra o invisível a olho nu",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TELESCOPIO",
+      "exibir": "Telescópio",
+      "dica": "Aparelho para ver os astros",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CIENTISTA",
+      "exibir": "Cientista",
+      "dica": "Pessoa que pesquisa e descobre",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "RAIO",
+      "exibir": "Raio",
+      "dica": "Descarga elétrica do temporal",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TROVAO",
+      "exibir": "Trovão",
+      "dica": "Estrondo que vem depois do relâmpago",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "VAPOR",
+      "exibir": "Vapor",
+      "dica": "Água em estado gasoso",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MASSA",
+      "exibir": "Massa",
+      "dica": "Quantidade de matéria de um corpo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "HIPOTESE",
+      "exibir": "Hipótese",
+      "dica": "Explicação provisória a ser testada",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TEORIA",
+      "exibir": "Teoria",
+      "dica": "Conjunto de ideias que explica fatos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "EVOLUCAO",
+      "exibir": "Evolução",
+      "dica": "Mudança das espécies ao longo do tempo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CLOROFILA",
+      "exibir": "Clorofila",
+      "dica": "Pigmento verde das plantas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MITOCONDRIA",
+      "exibir": "Mitocôndria",
+      "dica": "Organela que produz energia na célula",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ECOSSISTEMA",
+      "exibir": "Ecossistema",
+      "dica": "Seres vivos e ambiente em interação",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PRESSAO",
+      "exibir": "Pressão",
+      "dica": "Força sobre uma área",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "VELOCIDADE",
+      "exibir": "Velocidade",
+      "dica": "Distância percorrida por tempo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "NEWTON",
+      "exibir": "Newton",
+      "dica": "Físico da maçã e da gravitação",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "EINSTEIN",
+      "exibir": "Einstein",
+      "dica": "Autor da relatividade",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "DARWIN",
+      "exibir": "Darwin",
+      "dica": "Naturalista da seleção natural",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CURIE",
+      "exibir": "Curie",
+      "dica": "Cientista polonesa duas vezes premiada com Nobel",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PLANTA",
+      "exibir": "Planta",
+      "dica": "Ser vivo que faz fotossíntese",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ANIMAL",
+      "exibir": "Animal",
+      "dica": "Ser vivo que se move e se alimenta",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "AGUA",
+      "exibir": "Água",
+      "dica": "Substância vital da fórmula H2O",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "FOGO",
+      "exibir": "Fogo",
+      "dica": "Fenômeno de calor e chama",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "METAL",
+      "exibir": "Metal",
+      "dica": "Material brilhante e condutor",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "VIDRO",
+      "exibir": "Vidro",
+      "dica": "Material transparente e frágil",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PLASTICO",
+      "exibir": "Plástico",
+      "dica": "Material moldável derivado do petróleo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PAPEL",
+      "exibir": "Papel",
+      "dica": "Material feito de fibras de árvores",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MADEIRA",
+      "exibir": "Madeira",
+      "dica": "Material do tronco das árvores",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ROCHA",
+      "exibir": "Rocha",
+      "dica": "Material duro formado na natureza",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MINERAL",
+      "exibir": "Mineral",
+      "dica": "Substância sólida natural da Terra",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SOLO",
+      "exibir": "Solo",
+      "dica": "Camada onde as plantas crescem",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CLIMA",
+      "exibir": "Clima",
+      "dica": "Padrão do tempo ao longo dos anos",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CHUVA",
+      "exibir": "Chuva",
+      "dica": "Água que cai das nuvens",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "NUVEM",
+      "exibir": "Nuvem",
+      "dica": "Gotículas suspensas no céu",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "VULCAO",
+      "exibir": "Vulcão",
+      "dica": "Abertura por onde sai a lava",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "OCEANO",
+      "exibir": "Oceano",
+      "dica": "Grande massa de água salgada",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SATELITE",
+      "exibir": "Satélite",
+      "dica": "Corpo que orbita um planeta",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "FOGUETE",
+      "exibir": "Foguete",
+      "dica": "Veículo que sai da atmosfera",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ASTRONAUTA",
+      "exibir": "Astronauta",
+      "dica": "Viajante do espaço",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ESPACO",
+      "exibir": "Espaço",
+      "dica": "Vastidão além da atmosfera",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "UNIVERSO",
+      "exibir": "Universo",
+      "dica": "Tudo o que existe",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "JUPITER",
+      "exibir": "Júpiter",
+      "dica": "Maior planeta do sistema solar",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SATURNO",
+      "exibir": "Saturno",
+      "dica": "Planeta dos anéis",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "VENUS",
+      "exibir": "Vênus",
+      "dica": "Planeta mais quente do sistema",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "NETUNO",
+      "exibir": "Netuno",
+      "dica": "Planeta azul distante",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "URANO",
+      "exibir": "Urano",
+      "dica": "Planeta que gira deitado",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PLUTAO",
+      "exibir": "Plutão",
+      "dica": "Planeta anão distante",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ASTEROIDE",
+      "exibir": "Asteroide",
+      "dica": "Rocha que vaga pelo espaço",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "METEORO",
+      "exibir": "Meteoro",
+      "dica": "Rastro luminoso no céu",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "GAS",
+      "exibir": "Gás",
+      "dica": "Estado da matéria sem forma fixa",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "LIQUIDO",
+      "exibir": "Líquido",
+      "dica": "Estado da matéria que escorre",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SOLIDO",
+      "exibir": "Sólido",
+      "dica": "Estado da matéria com forma própria",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PILHA",
+      "exibir": "Pilha",
+      "dica": "Fonte portátil de eletricidade",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "BATERIA",
+      "exibir": "Bateria",
+      "dica": "Armazena energia para aparelhos",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "LAMPADA",
+      "exibir": "Lâmpada",
+      "dica": "Transforma eletricidade em luz",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MOTOR",
+      "exibir": "Motor",
+      "dica": "Máquina que produz movimento",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "RODA",
+      "exibir": "Roda",
+      "dica": "Invenção que facilita o transporte",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "BALANCA",
+      "exibir": "Balança",
+      "dica": "Instrumento de medir massa",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "REGUA",
+      "exibir": "Régua",
+      "dica": "Instrumento de medir comprimento",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TERMOMETRO",
+      "exibir": "Termômetro",
+      "dica": "Mede o quão quente ou frio está",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "RELOGIO",
+      "exibir": "Relógio",
+      "dica": "Instrumento que mede as horas",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "BUSSOLA",
+      "exibir": "Bússola",
+      "dica": "Instrumento de agulha que aponta o norte",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "INTERNET",
+      "exibir": "Internet",
+      "dica": "Rede mundial de computadores",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SANGUE",
+      "exibir": "Sangue",
+      "dica": "Líquido vermelho que circula",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PELE",
+      "exibir": "Pele",
+      "dica": "Maior órgão do corpo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "DENTE",
+      "exibir": "Dente",
+      "dica": "Peça branca da mastigação",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ESTOMAGO",
+      "exibir": "Estômago",
+      "dica": "Órgão que digere o alimento",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "FIGADO",
+      "exibir": "Fígado",
+      "dica": "Órgão que filtra o sangue",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "RIM",
+      "exibir": "Rim",
+      "dica": "Órgão que filtra a urina",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "INTESTINO",
+      "exibir": "Intestino",
+      "dica": "Tubo longo da digestão",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "OLHO",
+      "exibir": "Olho",
+      "dica": "Órgão da visão",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "OUVIDO",
+      "exibir": "Ouvido",
+      "dica": "Órgão da audição",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "NARIZ",
+      "exibir": "Nariz",
+      "dica": "Órgão do olfato",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "LINGUA",
+      "exibir": "Língua",
+      "dica": "Órgão do paladar",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "REMEDIO",
+      "exibir": "Remédio",
+      "dica": "Substância que trata doenças",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TERREMOTO",
+      "exibir": "Terremoto",
+      "dica": "Abalo súbito do solo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CIRCUITO",
+      "exibir": "Circuito",
+      "dica": "Caminho da corrente elétrica",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ALAVANCA",
+      "exibir": "Alavanca",
+      "dica": "Máquina simples de apoio e braço",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "POLIA",
+      "exibir": "Polia",
+      "dica": "Roldana que ajuda a levantar peso",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "COMPUTADOR",
+      "exibir": "Computador",
+      "dica": "Máquina que processa dados",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "NERVO",
+      "exibir": "Nervo",
+      "dica": "Fibra que leva sinais ao cérebro",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "VITAMINA",
+      "exibir": "Vitamina",
+      "dica": "Nutriente em pequenas doses",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PROTEINA",
+      "exibir": "Proteína",
+      "dica": "Nutriente que constrói músculos",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CALORIA",
+      "exibir": "Caloria",
+      "dica": "Unidade de energia dos alimentos",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "RESPIRACAO",
+      "exibir": "Respiração",
+      "dica": "Troca de gases do corpo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "DIGESTAO",
+      "exibir": "Digestão",
+      "dica": "Quebra dos alimentos no corpo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CIRCULACAO",
+      "exibir": "Circulação",
+      "dica": "Trajeto do sangue pelo corpo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ANTIBIOTICO",
+      "exibir": "Antibiótico",
+      "dica": "Remédio contra bactérias",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PROTON",
+      "exibir": "Próton",
+      "dica": "Partícula de carga positiva",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ELETRON",
+      "exibir": "Elétron",
+      "dica": "Partícula de carga negativa",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "NEUTRON",
+      "exibir": "Nêutron",
+      "dica": "Partícula sem carga no núcleo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "NUCLEO",
+      "exibir": "Núcleo",
+      "dica": "Centro do átomo ou da célula",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ELEMENTO",
+      "exibir": "Elemento",
+      "dica": "Substância formada por um só tipo de átomo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "COMPOSTO",
+      "exibir": "Composto",
+      "dica": "Substância de elementos combinados",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MISTURA",
+      "exibir": "Mistura",
+      "dica": "Junção de substâncias sem reação",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SOLUCAO",
+      "exibir": "Solução",
+      "dica": "Mistura homogênea de soluto e solvente",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "VOLUME",
+      "exibir": "Volume",
+      "dica": "Espaço ocupado por um corpo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "REFLEXO",
+      "exibir": "Reflexo",
+      "dica": "Imagem devolvida pelo espelho",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ECO",
+      "exibir": "Eco",
+      "dica": "Som que volta ao bater num obstáculo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CLONE",
+      "exibir": "Clone",
+      "dica": "Cópia genética de um ser",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ESPECIE",
+      "exibir": "Espécie",
+      "dica": "Grupo de seres que se reproduzem entre si",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "HERBIVORO",
+      "exibir": "Herbívoro",
+      "dica": "Animal que come plantas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CARNIVORO",
+      "exibir": "Carnívoro",
+      "dica": "Animal que come carne",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PREDADOR",
+      "exibir": "Predador",
+      "dica": "Caçador na cadeia alimentar",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PRESA",
+      "exibir": "Presa",
+      "dica": "Alvo do predador",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "HABITAT",
+      "exibir": "Habitat",
+      "dica": "Lugar onde vive uma espécie",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BIOMA",
+      "exibir": "Bioma",
+      "dica": "Grande região de clima e vida característicos",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "FAUNA",
+      "exibir": "Fauna",
+      "dica": "Conjunto dos animais de uma região",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "FLORA",
+      "exibir": "Flora",
+      "dica": "Conjunto das plantas de uma região",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "RECICLAGEM",
+      "exibir": "Reciclagem",
+      "dica": "Reaproveitamento de materiais",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "POLUICAO",
+      "exibir": "Poluição",
+      "dica": "Contaminação do ambiente",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ATMOSFERA",
+      "exibir": "Atmosfera",
+      "dica": "Camada de gases ao redor da Terra",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ASTRONOMIA",
+      "exibir": "Astronomia",
+      "dica": "Ciência que estuda o céu e as estrelas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BIOLOGIA",
+      "exibir": "Biologia",
+      "dica": "Ciência da vida",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "QUIMICA",
+      "exibir": "Química",
+      "dica": "Ciência das substâncias e suas reações",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "FISICA",
+      "exibir": "Física",
+      "dica": "Ciência da matéria e da energia",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MEDICINA",
+      "exibir": "Medicina",
+      "dica": "Ciência de curar e prevenir doenças",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MATEMATICA",
+      "exibir": "Matemática",
+      "dica": "Ciência dos números e das formas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PESQUISA",
+      "exibir": "Pesquisa",
+      "dica": "Investigação metódica de um tema",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "LABORATORIO",
+      "exibir": "Laboratório",
+      "dica": "Local de experimentos e testes",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PENICILINA",
+      "exibir": "Penicilina",
+      "dica": "Antibiótico descoberto por Fleming",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SOLVENTE",
+      "exibir": "Solvente",
+      "dica": "Líquido que dissolve outras substâncias",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "EVAPORACAO",
+      "exibir": "Evaporação",
+      "dica": "Passagem de líquido para gás",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CONDENSACAO",
+      "exibir": "Condensação",
+      "dica": "Passagem de gás para líquido",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FUSAO",
+      "exibir": "Fusão",
+      "dica": "Passagem de sólido para líquido",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "EBULICAO",
+      "exibir": "Ebulição",
+      "dica": "Fervura de um líquido",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "DENSIDADE",
+      "exibir": "Densidade",
+      "dica": "Massa dividida pelo volume",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "INERCIA",
+      "exibir": "Inércia",
+      "dica": "Tendência a manter o movimento",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ATRITO",
+      "exibir": "Atrito",
+      "dica": "Força que se opõe ao deslizamento",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ACELERACAO",
+      "exibir": "Aceleração",
+      "dica": "Variação da velocidade",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MAGNETISMO",
+      "exibir": "Magnetismo",
+      "dica": "Força de atração dos ímãs",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CONDUTOR",
+      "exibir": "Condutor",
+      "dica": "Material que deixa passar corrente",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ISOLANTE",
+      "exibir": "Isolante",
+      "dica": "Material que bloqueia a corrente",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FOTON",
+      "exibir": "Fóton",
+      "dica": "Partícula de luz",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ESPECTRO",
+      "exibir": "Espectro",
+      "dica": "Faixa de cores da luz decomposta",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "REFRACAO",
+      "exibir": "Refração",
+      "dica": "Desvio da luz ao mudar de meio",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FREQUENCIA",
+      "exibir": "Frequência",
+      "dica": "Número de ciclos por segundo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "AMPLITUDE",
+      "exibir": "Amplitude",
+      "dica": "Altura de uma onda",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ULTRASSOM",
+      "exibir": "Ultrassom",
+      "dica": "Som acima da audição humana",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "RADIACAO",
+      "exibir": "Radiação",
+      "dica": "Energia que se propaga em ondas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SONAR",
+      "exibir": "Sonar",
+      "dica": "Detecta objetos por ondas sonoras",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GENOMA",
+      "exibir": "Genoma",
+      "dica": "Conjunto de todos os genes",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CROMOSSOMO",
+      "exibir": "Cromossomo",
+      "dica": "Estrutura que carrega o DNA",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MUTACAO",
+      "exibir": "Mutação",
+      "dica": "Alteração no material genético",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ONIVORO",
+      "exibir": "Onívoro",
+      "dica": "Animal que come de tudo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "AQUECIMENTO",
+      "exibir": "Aquecimento",
+      "dica": "Elevação da temperatura do planeta",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "OZONIO",
+      "exibir": "Ozônio",
+      "dica": "Gás que filtra raios ultravioleta",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GEOLOGIA",
+      "exibir": "Geologia",
+      "dica": "Ciência que estuda as rochas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BOTANICA",
+      "exibir": "Botânica",
+      "dica": "Ciência que estuda as plantas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ZOOLOGIA",
+      "exibir": "Zoologia",
+      "dica": "Ciência que estuda os animais",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ECOLOGIA",
+      "exibir": "Ecologia",
+      "dica": "Estudo da relação entre seres e ambiente",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ANATOMIA",
+      "exibir": "Anatomia",
+      "dica": "Estudo da estrutura do corpo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GENETICA",
+      "exibir": "Genética",
+      "dica": "Ciência da hereditariedade",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GALILEU",
+      "exibir": "Galileu",
+      "dica": "Italiano que apontou o telescópio ao céu",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PASTEUR",
+      "exibir": "Pasteur",
+      "dica": "Criador da vacina contra a raiva",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FLEMING",
+      "exibir": "Fleming",
+      "dica": "Escocês da descoberta do primeiro antibiótico",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TESLA",
+      "exibir": "Tesla",
+      "dica": "Inventor sérvio da corrente alternada",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "EDISON",
+      "exibir": "Edison",
+      "dica": "Inventor da lâmpada comercial",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "DUMONT",
+      "exibir": "Dumont",
+      "dica": "Brasileiro pioneiro do 14-Bis",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "HUBBLE",
+      "exibir": "Hubble",
+      "dica": "Telescópio espacial com nome de astrônomo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "HAWKING",
+      "exibir": "Hawking",
+      "dica": "Físico dos buracos negros",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MENDEL",
+      "exibir": "Mendel",
+      "dica": "Pai da genética, das ervilhas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "KEPLER",
+      "exibir": "Kepler",
+      "dica": "Astrônomo das leis das órbitas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "COPERNICO",
+      "exibir": "Copérnico",
+      "dica": "Defendeu o Sol no centro do sistema",
+      "nivel": 3,
+      "ativa": true
+    }
+  ]
+}

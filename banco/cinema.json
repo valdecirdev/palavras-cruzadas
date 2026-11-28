@@ -1,0 +1,1063 @@
+{
+  "schema": 1,
+  "tema": "cinema",
+  "palavras": [
+    {
+      "resposta": "DIRETOR",
+      "exibir": "Diretor",
+      "dica": "Quem comanda as filmagens",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ROTEIRO",
+      "exibir": "Roteiro",
+      "dica": "Texto que guia as cenas",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CAMERA",
+      "exibir": "Câmera",
+      "dica": "Equipamento que grava as imagens",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "OSCAR",
+      "exibir": "Oscar",
+      "dica": "Estatueta mais famosa do cinema",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PIPOCA",
+      "exibir": "Pipoca",
+      "dica": "Petisco clássico das sessões",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ATOR",
+      "exibir": "Ator",
+      "dica": "Interpreta personagens",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ATRIZ",
+      "exibir": "Atriz",
+      "dica": "Intérprete feminina de um filme",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CENA",
+      "exibir": "Cena",
+      "dica": "Trecho filmado de uma vez",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ELENCO",
+      "exibir": "Elenco",
+      "dica": "Conjunto dos artistas de um filme",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TRAILER",
+      "exibir": "Trailer",
+      "dica": "Prévia curta de um lançamento",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SESSAO",
+      "exibir": "Sessão",
+      "dica": "Horário de exibição na sala",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TELA",
+      "exibir": "Tela",
+      "dica": "Onde a imagem é projetada",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ESTREIA",
+      "exibir": "Estreia",
+      "dica": "Primeira exibição ao público",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "COMEDIA",
+      "exibir": "Comédia",
+      "dica": "Gênero feito para rir",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "DRAMA",
+      "exibir": "Drama",
+      "dica": "Gênero de enredo sério e emotivo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SUSPENSE",
+      "exibir": "Suspense",
+      "dica": "Gênero que prende a respiração",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TERROR",
+      "exibir": "Terror",
+      "dica": "Gênero feito para assustar",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ANIMACAO",
+      "exibir": "Animação",
+      "dica": "Filme feito de desenhos em movimento",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "INGRESSO",
+      "exibir": "Ingresso",
+      "dica": "Bilhete para entrar na sala",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CINEMA",
+      "exibir": "Cinema",
+      "dica": "Sala onde se assiste a filmes",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "FILME",
+      "exibir": "Filme",
+      "dica": "Obra gravada em imagens em movimento",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "VILAO",
+      "exibir": "Vilão",
+      "dica": "Personagem que atrapalha o herói",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "HEROI",
+      "exibir": "Herói",
+      "dica": "Protagonista que salva o dia",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "FINAL",
+      "exibir": "Final",
+      "dica": "Última parte de uma história",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "LEGENDA",
+      "exibir": "Legenda",
+      "dica": "Texto que traduz a fala na tela",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ACAO",
+      "exibir": "Ação",
+      "dica": "Gênero de lutas e perseguições",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ROMANCE",
+      "exibir": "Romance",
+      "dica": "Gênero de histórias de amor",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "AVENTURA",
+      "exibir": "Aventura",
+      "dica": "Gênero de jornadas e descobertas",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "FIGURINO",
+      "exibir": "Figurino",
+      "dica": "Roupas usadas pelos personagens",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "DUBLAGEM",
+      "exibir": "Dublagem",
+      "dica": "Voz gravada em outro idioma",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CENARIO",
+      "exibir": "Cenário",
+      "dica": "Ambiente construído para filmar",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MAQUIAGEM",
+      "exibir": "Maquiagem",
+      "dica": "Pintura que transforma o rosto do artista",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PRODUTOR",
+      "exibir": "Produtor",
+      "dica": "Quem cuida do dinheiro de um filme",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MONTAGEM",
+      "exibir": "Montagem",
+      "dica": "Junção das cenas na edição",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "EDICAO",
+      "exibir": "Edição",
+      "dica": "Corte e organização das imagens",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "FOTOGRAFIA",
+      "exibir": "Fotografia",
+      "dica": "Arte de iluminar e enquadrar",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SEQUENCIA",
+      "exibir": "Sequência",
+      "dica": "Parte contínua de cenas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "FRANQUIA",
+      "exibir": "Franquia",
+      "dica": "Série de filmes de um mesmo universo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "REMAKE",
+      "exibir": "Remake",
+      "dica": "Nova versão de um filme antigo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "FICCAO",
+      "exibir": "Ficção",
+      "dica": "Gênero de mundos imaginados",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "EPICO",
+      "exibir": "Épico",
+      "dica": "Filme de grandes batalhas e aventuras",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MUSICAL",
+      "exibir": "Musical",
+      "dica": "Filme em que se canta e dança",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CLASSICO",
+      "exibir": "Clássico",
+      "dica": "Filme que atravessa gerações",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PLATEIA",
+      "exibir": "Plateia",
+      "dica": "Público sentado na sala",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ESTUDIO",
+      "exibir": "Estúdio",
+      "dica": "Local onde se grava e produz",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "WESTERN",
+      "exibir": "Western",
+      "dica": "Faroeste, em inglês",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CLAQUETE",
+      "exibir": "Claquete",
+      "dica": "Tabuleta batida antes de cada cena",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "DUBLE",
+      "exibir": "Dublê",
+      "dica": "Faz as cenas perigosas no lugar do ator",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FIGURANTE",
+      "exibir": "Figurante",
+      "dica": "Aparece ao fundo sem falar",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BILHETERIA",
+      "exibir": "Bilheteria",
+      "dica": "Local onde se compram ingressos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CINEASTA",
+      "exibir": "Cineasta",
+      "dica": "Criador de filmes",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FESTIVAL",
+      "exibir": "Festival",
+      "dica": "Evento que exibe vários filmes",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CANNES",
+      "exibir": "Cannes",
+      "dica": "Cidade francesa de festival famoso",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CHAPLIN",
+      "exibir": "Chaplin",
+      "dica": "Ator do vagabundo Carlitos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "HITCHCOCK",
+      "exibir": "Hitchcock",
+      "dica": "Mestre do suspense, de Psicose",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SPIELBERG",
+      "exibir": "Spielberg",
+      "dica": "Diretor de Tubarão e E.T.",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "POSTER",
+      "exibir": "Pôster",
+      "dica": "Cartaz de divulgação do filme",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CARTAZ",
+      "exibir": "Cartaz",
+      "dica": "Imagem que anuncia o filme",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "BILHETE",
+      "exibir": "Bilhete",
+      "dica": "Papel que dá acesso à sessão",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "POLTRONA",
+      "exibir": "Poltrona",
+      "dica": "Assento confortável da sala",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SALA",
+      "exibir": "Sala",
+      "dica": "Espaço onde o filme é exibido",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SOM",
+      "exibir": "Som",
+      "dica": "Parte sonora do filme",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MUSICA",
+      "exibir": "Música",
+      "dica": "Embala as cenas com melodia",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TRILHA",
+      "exibir": "Trilha",
+      "dica": "Música que acompanha o filme",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "BEIJO",
+      "exibir": "Beijo",
+      "dica": "Cena clássica dos romances",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SUSTO",
+      "exibir": "Susto",
+      "dica": "Reação típica dos filmes de terror",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "RISO",
+      "exibir": "Riso",
+      "dica": "O que a comédia busca",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "LAGRIMA",
+      "exibir": "Lágrima",
+      "dica": "Cai nos dramas emocionantes",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PRINCESA",
+      "exibir": "Princesa",
+      "dica": "Personagem de contos de fadas animados",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MONSTRO",
+      "exibir": "Monstro",
+      "dica": "Criatura assustadora das telas",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "FANTASMA",
+      "exibir": "Fantasma",
+      "dica": "Espírito que assombra os filmes",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "VAMPIRO",
+      "exibir": "Vampiro",
+      "dica": "Personagem que se alimenta de sangue",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ROBO",
+      "exibir": "Robô",
+      "dica": "Máquina humanoide da ficção",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ALIENIGENA",
+      "exibir": "Alienígena",
+      "dica": "Ser vindo de outro planeta",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "DINOSSAURO",
+      "exibir": "Dinossauro",
+      "dica": "Réptil gigante extinto das telas",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PIRATA",
+      "exibir": "Pirata",
+      "dica": "Navegante de tapa-olho e tesouro",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ESPIAO",
+      "exibir": "Espião",
+      "dica": "Agente secreto em missões",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "DETETIVE",
+      "exibir": "Detetive",
+      "dica": "Investiga mistérios e crimes",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "POLICIAL",
+      "exibir": "Policial",
+      "dica": "Gênero com crimes e investigações",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "GUERRA",
+      "exibir": "Guerra",
+      "dica": "Gênero de batalhas históricas",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MAGIA",
+      "exibir": "Magia",
+      "dica": "Poder dos bruxos e fadas",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "BRUXO",
+      "exibir": "Bruxo",
+      "dica": "Personagem que lança feitiços",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "FADA",
+      "exibir": "Fada",
+      "dica": "Ser mágico de varinha e asas",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CAPA",
+      "exibir": "Capa",
+      "dica": "Peça voadora do super-herói",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MASCARA",
+      "exibir": "Máscara",
+      "dica": "Esconde o rosto do herói",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TESOURO",
+      "exibir": "Tesouro",
+      "dica": "Prêmio das aventuras de mapa",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MAPA",
+      "exibir": "Mapa",
+      "dica": "Guia das buscas por tesouro",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "VIAGEM",
+      "exibir": "Viagem",
+      "dica": "Jornada dos filmes de estrada",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "AMOR",
+      "exibir": "Amor",
+      "dica": "Tema dos romances",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MEDO",
+      "exibir": "Medo",
+      "dica": "Sentimento explorado no terror",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "FESTA",
+      "exibir": "Festa",
+      "dica": "Cena de comemoração animada",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "DANCA",
+      "exibir": "Dança",
+      "dica": "Arte dos musicais",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CANCAO",
+      "exibir": "Canção",
+      "dica": "Música cantada no filme",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PALHACO",
+      "exibir": "Palhaço",
+      "dica": "Artista de nariz vermelho",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MAGICO",
+      "exibir": "Mágico",
+      "dica": "Faz truques de ilusão",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ILUMINACAO",
+      "exibir": "Iluminação",
+      "dica": "Luz planejada para cada cena",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CLOSE",
+      "exibir": "Close",
+      "dica": "Plano fechado no rosto, em inglês",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PLANO",
+      "exibir": "Plano",
+      "dica": "Maneira de enquadrar a cena",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ZOOM",
+      "exibir": "Zoom",
+      "dica": "Aproximação rápida da imagem",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CORTE",
+      "exibir": "Corte",
+      "dica": "Troca brusca entre cenas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TAKE",
+      "exibir": "Take",
+      "dica": "Cada gravação de uma cena",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "LOCACAO",
+      "exibir": "Locação",
+      "dica": "Lugar real escolhido para filmar",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "DIRECAO",
+      "exibir": "Direção",
+      "dica": "Comando artístico da obra",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "LANCAMENTO",
+      "exibir": "Lançamento",
+      "dica": "Chegada do filme aos cinemas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CRITICA",
+      "exibir": "Crítica",
+      "dica": "Avaliação feita por especialistas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ROTEIRISTA",
+      "exibir": "Roteirista",
+      "dica": "Quem escreve a história do filme",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "EFEITOS",
+      "exibir": "Efeitos",
+      "dica": "Truques visuais e sonoros",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "EXPLOSAO",
+      "exibir": "Explosão",
+      "dica": "Cena de impacto no cinema de ação",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PERSEGUICAO",
+      "exibir": "Perseguição",
+      "dica": "Cena de carros em alta velocidade",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "DUELO",
+      "exibir": "Duelo",
+      "dica": "Combate entre dois personagens",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MISTERIO",
+      "exibir": "Mistério",
+      "dica": "Gênero cheio de enigmas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "FANTASIA",
+      "exibir": "Fantasia",
+      "dica": "Gênero de mundos mágicos",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "FAROESTE",
+      "exibir": "Faroeste",
+      "dica": "Gênero de vaqueiros e duelos",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BIOGRAFIA",
+      "exibir": "Biografia",
+      "dica": "Filme que conta a vida real de alguém",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CURTA",
+      "exibir": "Curta",
+      "dica": "Filme de poucos minutos",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "LONGA",
+      "exibir": "Longa",
+      "dica": "Filme de duração completa",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PREQUELA",
+      "exibir": "Prequela",
+      "dica": "Filme que conta o que veio antes",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CULT",
+      "exibir": "Cult",
+      "dica": "Filme adorado por nicho fiel",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BLOCKBUSTER",
+      "exibir": "Blockbuster",
+      "dica": "Superprodução de enorme bilheteria",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CAMEO",
+      "exibir": "Cameo",
+      "dica": "Aparição rápida de famoso",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PREMIO",
+      "exibir": "Prêmio",
+      "dica": "Troféu dado aos melhores",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ESTATUETA",
+      "exibir": "Estatueta",
+      "dica": "Troféu dourado de cerimônia famosa",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TAPETE",
+      "exibir": "Tapete",
+      "dica": "Passarela vermelha de estreias",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "IDOLO",
+      "exibir": "Ídolo",
+      "dica": "Artista muito admirado",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "DIVA",
+      "exibir": "Diva",
+      "dica": "Grande estrela feminina",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ASTRO",
+      "exibir": "Astro",
+      "dica": "Estrela masculina do cinema",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "GALA",
+      "exibir": "Galã",
+      "dica": "Ator de beleza e charme",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "HOLLYWOOD",
+      "exibir": "Hollywood",
+      "dica": "Bairro-símbolo do cinema americano",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BOLLYWOOD",
+      "exibir": "Bollywood",
+      "dica": "Cinema indiano",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "DISNEY",
+      "exibir": "Disney",
+      "dica": "Estúdio de Mickey e princesas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PIXAR",
+      "exibir": "Pixar",
+      "dica": "Estúdio de Toy Story e Wall-E",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GHIBLI",
+      "exibir": "Ghibli",
+      "dica": "Estúdio japonês de A Viagem de Chihiro",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "KUBRICK",
+      "exibir": "Kubrick",
+      "dica": "Diretor de 2001 e O Iluminado",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TARANTINO",
+      "exibir": "Tarantino",
+      "dica": "Diretor de Pulp Fiction",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FELLINI",
+      "exibir": "Fellini",
+      "dica": "Mestre italiano de Oito e Meio",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "KUROSAWA",
+      "exibir": "Kurosawa",
+      "dica": "Mestre japonês dos samurais",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SCORSESE",
+      "exibir": "Scorsese",
+      "dica": "Diretor de Taxi Driver",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "NOLAN",
+      "exibir": "Nolan",
+      "dica": "Diretor de A Origem",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LUCAS",
+      "exibir": "Lucas",
+      "dica": "Criador de Guerra nas Estrelas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MAZZAROPI",
+      "exibir": "Mazzaropi",
+      "dica": "Caipira icônico do cinema brasileiro",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MONTENEGRO",
+      "exibir": "Montenegro",
+      "dica": "Atriz de Central do Brasil",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TRAPALHOES",
+      "exibir": "Trapalhões",
+      "dica": "Quarteto de Didi, Dedé, Mussum e Zacarias",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BOND",
+      "exibir": "Bond",
+      "dica": "Espião 007 dos cinemas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BATMAN",
+      "exibir": "Batman",
+      "dica": "Cavaleiro das Trevas de Gotham",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SUPERMAN",
+      "exibir": "Superman",
+      "dica": "Herói de capa que vem de Krypton",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SHREK",
+      "exibir": "Shrek",
+      "dica": "Ogro verde de animação",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ROCKY",
+      "exibir": "Rocky",
+      "dica": "Boxeador vivido por Stallone",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TITANIC",
+      "exibir": "Titanic",
+      "dica": "Navio de grande romance no cinema",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "AVATAR",
+      "exibir": "Avatar",
+      "dica": "Filme de Pandora e seres azuis",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MATRIX",
+      "exibir": "Matrix",
+      "dica": "Ficção em que a realidade é simulada",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CORINGA",
+      "exibir": "Coringa",
+      "dica": "Vilão sorridente de Gotham",
+      "nivel": 2,
+      "ativa": true
+    }
+  ]
+}

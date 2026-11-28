@@ -1,0 +1,113 @@
+{
+  "schema": 2,
+  "id": "2026-11-29-culinaria-facil",
+  "origem": "diaria",
+  "data": "2026-11-29",
+  "tema": "culinaria",
+  "nivel": "facil",
+  "linhas": 10,
+  "colunas": 10,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 5,
+      "resposta": "HAMBURGUER",
+      "exibir": "Hambúrguer",
+      "dica": "Sanduíche de carne moída"
+    },
+    {
+      "num": 2,
+      "dir": "H",
+      "lin": 1,
+      "col": 2,
+      "resposta": "MAMAO",
+      "exibir": "Mamão",
+      "dica": "Fruta alaranjada do café da manhã"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 3,
+      "resposta": "ALFACE",
+      "exibir": "Alface",
+      "dica": "Folha verde da salada"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 2,
+      "col": 7,
+      "resposta": "PANELA",
+      "exibir": "Panela",
+      "dica": "Utensílio que vai ao fogão"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 4,
+      "col": 0,
+      "resposta": "MESA",
+      "exibir": "Mesa",
+      "dica": "Onde a família se reúne para comer"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 4,
+      "col": 0,
+      "resposta": "MACA",
+      "exibir": "Maçã",
+      "dica": "Fruta da tentação"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 4,
+      "col": 9,
+      "resposta": "SALADA",
+      "exibir": "Salada",
+      "dica": "Mistura de folhas e legumes"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 5,
+      "col": 3,
+      "resposta": "CERVEJA",
+      "exibir": "Cerveja",
+      "dica": "Bebida de malte e lúpulo"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 6,
+      "col": 0,
+      "resposta": "CAFE",
+      "exibir": "Café",
+      "dica": "Bebida quente matinal"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 7,
+      "col": 5,
+      "resposta": "UVA",
+      "exibir": "Uva",
+      "dica": "Fruta dos cachos e do vinho"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 9,
+      "col": 3,
+      "resposta": "MERENDA",
+      "exibir": "Merenda",
+      "dica": "Lanche da escola"
+    }
+  ],
+  "versaoGerador": "1.1.0",
+  "geradoEm": "2026-11-28T23:46:18.343Z"
+}

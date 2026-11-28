@@ -1,0 +1,149 @@
+{
+  "schema": 2,
+  "id": "2026-11-29-natureza-medio",
+  "origem": "diaria",
+  "data": "2026-11-29",
+  "tema": "natureza",
+  "nivel": "medio",
+  "linhas": 13,
+  "colunas": 10,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 0,
+      "resposta": "GRUTA",
+      "exibir": "Gruta",
+      "dica": "Cavidade natural em rocha"
+    },
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 0,
+      "resposta": "GARCA",
+      "exibir": "Garça",
+      "dica": "Ave branca de pescoço em S"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 6,
+      "resposta": "OUTONO",
+      "exibir": "Outono",
+      "dica": "Estação em que as folhas caem"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 9,
+      "resposta": "JIBOIA",
+      "exibir": "Jiboia",
+      "dica": "Serpente que sufoca a presa"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 1,
+      "col": 5,
+      "resposta": "QUATI",
+      "exibir": "Quati",
+      "dica": "Mamífero de focinho comprido e cauda listrada"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 2,
+      "col": 2,
+      "resposta": "ERVA",
+      "exibir": "Erva",
+      "dica": "Planta pequena sem tronco"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 2,
+      "col": 4,
+      "resposta": "JACARE",
+      "exibir": "Jacaré",
+      "dica": "Réptil de focinho largo nos rios"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 3,
+      "col": 0,
+      "resposta": "CERRADO",
+      "exibir": "Cerrado",
+      "dica": "Savana brasileira de árvores tortas"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 5,
+      "col": 1,
+      "resposta": "CAVALO",
+      "exibir": "Cavalo",
+      "dica": "Animal de crina que galopa"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 6,
+      "col": 7,
+      "resposta": "FORMIGA",
+      "exibir": "Formiga",
+      "dica": "Inseto trabalhador de colônias"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 7,
+      "col": 1,
+      "resposta": "INVERNO",
+      "exibir": "Inverno",
+      "dica": "Estação mais fria do ano"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 7,
+      "col": 3,
+      "resposta": "VEADO",
+      "exibir": "Veado",
+      "dica": "Animal de chifres ramificados"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 7,
+      "col": 9,
+      "resposta": "LOBO",
+      "exibir": "Lobo",
+      "dica": "Canídeo que uiva em matilha"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 10,
+      "col": 5,
+      "resposta": "GRILO",
+      "exibir": "Grilo",
+      "dica": "Inseto que canta à noite"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 5,
+      "resposta": "ARARA",
+      "exibir": "Arara",
+      "dica": "Ave colorida de bico forte"
+    }
+  ],
+  "versaoGerador": "1.1.0",
+  "geradoEm": "2026-11-28T23:46:18.529Z"
+}

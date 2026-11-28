@@ -1,0 +1,113 @@
+{
+  "schema": 2,
+  "id": "2026-11-29-natureza-facil",
+  "origem": "diaria",
+  "data": "2026-11-29",
+  "tema": "natureza",
+  "nivel": "facil",
+  "linhas": 10,
+  "colunas": 10,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 6,
+      "resposta": "SELVA",
+      "exibir": "Selva",
+      "dica": "Floresta tropical fechada"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 1,
+      "col": 3,
+      "resposta": "FRUTO",
+      "exibir": "Fruto",
+      "dica": "Parte da planta que guarda sementes"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 9,
+      "resposta": "LAGO",
+      "exibir": "Lago",
+      "dica": "Água parada cercada de terra"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 2,
+      "col": 1,
+      "resposta": "BORBOLETA",
+      "exibir": "Borboleta",
+      "dica": "Inseto de asas coloridas"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 4,
+      "col": 3,
+      "resposta": "TUBARAO",
+      "exibir": "Tubarão",
+      "dica": "Peixe predador de grandes dentes"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 4,
+      "col": 8,
+      "resposta": "AREIA",
+      "exibir": "Areia",
+      "dica": "Grãos finos da praia"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 5,
+      "col": 0,
+      "resposta": "CIPO",
+      "exibir": "Cipó",
+      "dica": "Trepadeira que pende das árvores"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 5,
+      "col": 2,
+      "resposta": "PRAIA",
+      "exibir": "Praia",
+      "dica": "Faixa de areia à beira-mar"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 6,
+      "col": 6,
+      "resposta": "LOBO",
+      "exibir": "Lobo",
+      "dica": "Canídeo que uiva em matilha"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 7,
+      "col": 2,
+      "resposta": "AMAZONIA",
+      "exibir": "Amazônia",
+      "dica": "Maior floresta tropical do mundo"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 9,
+      "col": 1,
+      "resposta": "MACACO",
+      "exibir": "Macaco",
+      "dica": "Primata que pula de galho em galho"
+    }
+  ],
+  "versaoGerador": "1.1.0",
+  "geradoEm": "2026-11-28T23:46:18.212Z"
+}

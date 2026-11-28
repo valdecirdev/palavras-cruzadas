@@ -1,0 +1,31 @@
+name: Validar
+
+# Roda em todo PR (e em pushes na main): schema, normalização, duplicatas, dicas que vazam a resposta e testes.
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: gerador
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: gerador/package-lock.json
+      - run: npm ci
+      - name: Tipos
+        run: npm run typecheck
+      - name: Validar banco, temas, config e grades publicadas
+        run: npm run validar
+      - name: Testes
+        run: npm test

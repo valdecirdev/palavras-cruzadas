@@ -1,0 +1,176 @@
+{
+  "schema": 2,
+  "id": "2026-11-29-natureza-dificil",
+  "origem": "diaria",
+  "data": "2026-11-29",
+  "tema": "natureza",
+  "nivel": "dificil",
+  "linhas": 13,
+  "colunas": 12,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 3,
+      "resposta": "CACTO",
+      "exibir": "Cacto",
+      "dica": "Planta espinhosa do deserto"
+    },
+    {
+      "num": 2,
+      "dir": "H",
+      "lin": 0,
+      "col": 6,
+      "resposta": "NUVEM",
+      "exibir": "Nuvem",
+      "dica": "Algodão branco no céu"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 8,
+      "resposta": "VALE",
+      "exibir": "Vale",
+      "dica": "Terreno entre montanhas"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 1,
+      "col": 0,
+      "resposta": "CORAL",
+      "exibir": "Coral",
+      "dica": "Animal marinho que forma recifes"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 1,
+      "col": 11,
+      "resposta": "COQUEIRO",
+      "exibir": "Coqueiro",
+      "dica": "Palmeira que dá água de beber"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 2,
+      "col": 6,
+      "resposta": "SALMAO",
+      "exibir": "Salmão",
+      "dica": "Peixe que sobe o rio para desovar"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 3,
+      "col": 2,
+      "resposta": "ATOL",
+      "exibir": "Atol",
+      "dica": "Ilha de coral em forma de anel"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 3,
+      "col": 5,
+      "resposta": "LUA",
+      "exibir": "Lua",
+      "dica": "Astro que brilha à noite"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 5,
+      "col": 4,
+      "resposta": "NASCENTE",
+      "exibir": "Nascente",
+      "dica": "Lugar onde a água brota do chão"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 5,
+      "col": 7,
+      "resposta": "CORUJA",
+      "exibir": "Coruja",
+      "dica": "Ave noturna de olhos grandes"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 6,
+      "col": 2,
+      "resposta": "GARCA",
+      "exibir": "Garça",
+      "dica": "Ave branca de pescoço em S"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 7,
+      "col": 1,
+      "resposta": "CAPIVARA",
+      "exibir": "Capivara",
+      "dica": "Maior roedor do mundo"
+    },
+    {
+      "num": 13,
+      "dir": "V",
+      "lin": 7,
+      "col": 5,
+      "resposta": "VENTO",
+      "exibir": "Vento",
+      "dica": "Ar em movimento"
+    },
+    {
+      "num": 14,
+      "dir": "V",
+      "lin": 8,
+      "col": 9,
+      "resposta": "VEADO",
+      "exibir": "Veado",
+      "dica": "Animal de chifres ramificados"
+    },
+    {
+      "num": 15,
+      "dir": "H",
+      "lin": 9,
+      "col": 0,
+      "resposta": "VACA",
+      "exibir": "Vaca",
+      "dica": "Dá leite no pasto"
+    },
+    {
+      "num": 16,
+      "dir": "H",
+      "lin": 10,
+      "col": 7,
+      "resposta": "ARARA",
+      "exibir": "Arara",
+      "dica": "Ave colorida de bico forte"
+    },
+    {
+      "num": 17,
+      "dir": "H",
+      "lin": 11,
+      "col": 3,
+      "resposta": "RIO",
+      "exibir": "Rio",
+      "dica": "Curso de água que corre para o mar"
+    },
+    {
+      "num": 18,
+      "dir": "H",
+      "lin": 12,
+      "col": 6,
+      "resposta": "CIPO",
+      "exibir": "Cipó",
+      "dica": "Trepadeira que pende das árvores"
+    }
+  ],
+  "versaoGerador": "1.1.0",
+  "geradoEm": "2026-11-28T23:46:19.112Z"
+}
