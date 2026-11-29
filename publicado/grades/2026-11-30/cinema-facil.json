@@ -1,0 +1,113 @@
+{
+  "schema": 2,
+  "id": "2026-11-30-cinema-facil",
+  "origem": "diaria",
+  "data": "2026-11-30",
+  "tema": "cinema",
+  "nivel": "facil",
+  "linhas": 10,
+  "colunas": 10,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 6,
+      "resposta": "PIPOCA",
+      "exibir": "Pipoca",
+      "dica": "Petisco clássico das sessões"
+    },
+    {
+      "num": 2,
+      "dir": "H",
+      "lin": 1,
+      "col": 2,
+      "resposta": "HEROI",
+      "exibir": "Herói",
+      "dica": "Protagonista que salva o dia"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 4,
+      "resposta": "ROTEIRO",
+      "exibir": "Roteiro",
+      "dica": "Texto que guia as cenas"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 8,
+      "resposta": "DRAMA",
+      "exibir": "Drama",
+      "dica": "Gênero de enredo sério e emotivo"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 3,
+      "col": 1,
+      "resposta": "POLTRONA",
+      "exibir": "Poltrona",
+      "dica": "Assento confortável da sala"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 3,
+      "col": 1,
+      "resposta": "POSTER",
+      "exibir": "Pôster",
+      "dica": "Cartaz de divulgação do filme"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 5,
+      "col": 6,
+      "resposta": "ACAO",
+      "exibir": "Ação",
+      "dica": "Gênero de lutas e perseguições"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 5,
+      "col": 7,
+      "resposta": "CAPA",
+      "exibir": "Capa",
+      "dica": "Peça voadora do super-herói"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 5,
+      "col": 9,
+      "resposta": "OSCAR",
+      "exibir": "Oscar",
+      "dica": "Estatueta mais famosa do cinema"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 7,
+      "col": 0,
+      "resposta": "BEIJO",
+      "exibir": "Beijo",
+      "dica": "Cena clássica dos romances"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 8,
+      "col": 6,
+      "resposta": "FADA",
+      "exibir": "Fada",
+      "dica": "Ser mágico de varinha e asas"
+    }
+  ],
+  "versaoGerador": "1.1.0",
+  "geradoEm": "2026-11-29T10:56:43.561Z"
+}

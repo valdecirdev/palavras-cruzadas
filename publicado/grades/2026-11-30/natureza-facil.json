@@ -1,0 +1,113 @@
+{
+  "schema": 2,
+  "id": "2026-11-30-natureza-facil",
+  "origem": "diaria",
+  "data": "2026-11-30",
+  "tema": "natureza",
+  "nivel": "facil",
+  "linhas": 10,
+  "colunas": 10,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 1,
+      "resposta": "TIGRE",
+      "exibir": "Tigre",
+      "dica": "Felino de listras"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 4,
+      "resposta": "POLVO",
+      "exibir": "Polvo",
+      "dica": "Molusco de oito tentáculos"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 6,
+      "resposta": "VACA",
+      "exibir": "Vaca",
+      "dica": "Dá leite no pasto"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 1,
+      "col": 0,
+      "resposta": "MINHOCA",
+      "exibir": "Minhoca",
+      "dica": "Anelídeo que aduba o solo"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 3,
+      "col": 4,
+      "resposta": "VEADO",
+      "exibir": "Veado",
+      "dica": "Animal de chifres ramificados"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 3,
+      "col": 7,
+      "resposta": "DESERTO",
+      "exibir": "Deserto",
+      "dica": "Região seca com pouca chuva"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 4,
+      "col": 0,
+      "resposta": "VENTO",
+      "exibir": "Vento",
+      "dica": "Ar em movimento"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 4,
+      "col": 0,
+      "resposta": "VULCAO",
+      "exibir": "Vulcão",
+      "dica": "Montanha que expele lava"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 4,
+      "col": 3,
+      "resposta": "TRONCO",
+      "exibir": "Tronco",
+      "dica": "Parte grossa e firme da árvore"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 6,
+      "col": 2,
+      "resposta": "COGUMELO",
+      "exibir": "Cogumelo",
+      "dica": "Fungo em forma de chapéu"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 9,
+      "col": 2,
+      "resposta": "COELHO",
+      "exibir": "Coelho",
+      "dica": "Orelhas longas e salta"
+    }
+  ],
+  "versaoGerador": "1.1.0",
+  "geradoEm": "2026-11-29T10:56:43.502Z"
+}

@@ -1,0 +1,176 @@
+{
+  "schema": 2,
+  "id": "2026-11-30-natureza-dificil",
+  "origem": "diaria",
+  "data": "2026-11-30",
+  "tema": "natureza",
+  "nivel": "dificil",
+  "linhas": 12,
+  "colunas": 13,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 2,
+      "resposta": "IPE",
+      "exibir": "Ipê",
+      "dica": "Árvore de flores amarelas no inverno"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 3,
+      "resposta": "POLVO",
+      "exibir": "Polvo",
+      "dica": "Molusco de oito tentáculos"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 0,
+      "col": 6,
+      "resposta": "MORCEGO",
+      "exibir": "Morcego",
+      "dica": "Mamífero que voa à noite"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 0,
+      "col": 11,
+      "resposta": "GAVIAO",
+      "exibir": "Gavião",
+      "dica": "Ave de rapina de garras fortes"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 2,
+      "col": 2,
+      "resposta": "FLAMINGO",
+      "exibir": "Flamingo",
+      "dica": "Ave rosada de pernas longas"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 2,
+      "col": 8,
+      "resposta": "GELEIRA",
+      "exibir": "Geleira",
+      "dica": "Grande massa de gelo em movimento"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 4,
+      "col": 0,
+      "resposta": "URSO",
+      "exibir": "Urso",
+      "dica": "Mamífero grande que hiberna"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 5,
+      "col": 5,
+      "resposta": "INVERNO",
+      "exibir": "Inverno",
+      "dica": "Estação mais fria do ano"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 5,
+      "col": 5,
+      "resposta": "ILHA",
+      "exibir": "Ilha",
+      "dica": "Terra cercada de água"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 5,
+      "col": 10,
+      "resposta": "NECTAR",
+      "exibir": "Néctar",
+      "dica": "Líquido doce das flores"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 6,
+      "col": 0,
+      "resposta": "POLEN",
+      "exibir": "Pólen",
+      "dica": "Pó amarelo que as flores soltam"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 6,
+      "col": 3,
+      "resposta": "FALCAO",
+      "exibir": "Falcão",
+      "dica": "Ave de rapina muito veloz"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 7,
+      "col": 0,
+      "resposta": "ORVALHO",
+      "exibir": "Orvalho",
+      "dica": "Gotas na grama ao amanhecer"
+    },
+    {
+      "num": 13,
+      "dir": "V",
+      "lin": 8,
+      "col": 12,
+      "resposta": "ROSA",
+      "exibir": "Rosa",
+      "dica": "Flor com espinhos no caule"
+    },
+    {
+      "num": 14,
+      "dir": "V",
+      "lin": 9,
+      "col": 6,
+      "resposta": "SOL",
+      "exibir": "Sol",
+      "dica": "Estrela que ilumina a Terra"
+    },
+    {
+      "num": 15,
+      "dir": "H",
+      "lin": 9,
+      "col": 9,
+      "resposta": "LAGO",
+      "exibir": "Lago",
+      "dica": "Água parada cercada de terra"
+    },
+    {
+      "num": 16,
+      "dir": "H",
+      "lin": 10,
+      "col": 2,
+      "resposta": "GALHO",
+      "exibir": "Galho",
+      "dica": "Ramo que sai do tronco"
+    },
+    {
+      "num": 17,
+      "dir": "H",
+      "lin": 11,
+      "col": 6,
+      "resposta": "LOBO",
+      "exibir": "Lobo",
+      "dica": "Canídeo que uiva em matilha"
+    }
+  ],
+  "versaoGerador": "1.1.0",
+  "geradoEm": "2026-11-29T10:56:44.369Z"
+}

@@ -1,0 +1,113 @@
+{
+  "schema": 2,
+  "id": "2026-11-30-esportes-facil",
+  "origem": "diaria",
+  "data": "2026-11-30",
+  "tema": "esportes",
+  "nivel": "facil",
+  "linhas": 10,
+  "colunas": 10,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 5,
+      "resposta": "CORDA",
+      "exibir": "Corda",
+      "dica": "Brinquedo de saltar e treinar"
+    },
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 5,
+      "resposta": "CARTAO",
+      "exibir": "Cartão",
+      "dica": "Amarelo ou vermelho do árbitro"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 8,
+      "resposta": "DERROTA",
+      "exibir": "Derrota",
+      "dica": "Quando o time perde"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 2,
+      "col": 0,
+      "resposta": "ARBITRO",
+      "exibir": "Árbitro",
+      "dica": "Apita e aplica as regras"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 2,
+      "col": 0,
+      "resposta": "APITO",
+      "exibir": "Apito",
+      "dica": "Instrumento do árbitro"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 2,
+      "col": 2,
+      "resposta": "BANDEIRA",
+      "exibir": "Bandeira",
+      "dica": "Pano que a torcida agita nas arquibancadas"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 4,
+      "col": 2,
+      "resposta": "NATACAO",
+      "exibir": "Natação",
+      "dica": "Esporte de piscina"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 6,
+      "col": 4,
+      "resposta": "BOLA",
+      "exibir": "Bola",
+      "dica": "Objeto perseguido em vários jogos"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 6,
+      "col": 6,
+      "resposta": "GOL",
+      "exibir": "Gol",
+      "dica": "Objetivo do artilheiro"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 7,
+      "col": 1,
+      "resposta": "PILOTO",
+      "exibir": "Piloto",
+      "dica": "Quem dirige o carro de corrida"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 9,
+      "col": 0,
+      "resposta": "PLACAR",
+      "exibir": "Placar",
+      "dica": "Mostra a pontuação"
+    }
+  ],
+  "versaoGerador": "1.1.0",
+  "geradoEm": "2026-11-29T10:56:43.682Z"
+}

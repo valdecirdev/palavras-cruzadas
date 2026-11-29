@@ -1,0 +1,176 @@
+{
+  "schema": 2,
+  "id": "2026-11-30-culinaria-dificil",
+  "origem": "diaria",
+  "data": "2026-11-30",
+  "tema": "culinaria",
+  "nivel": "dificil",
+  "linhas": 13,
+  "colunas": 13,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 5,
+      "resposta": "LARANJA",
+      "exibir": "Laranja",
+      "dica": "Fruta cítrica do suco"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 11,
+      "resposta": "ALECRIM",
+      "exibir": "Alecrim",
+      "dica": "Erva aromática de assados"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 1,
+      "col": 0,
+      "resposta": "FOME",
+      "exibir": "Fome",
+      "dica": "Sensação antes da refeição"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 0,
+      "resposta": "FRITAR",
+      "exibir": "Fritar",
+      "dica": "Cozinhar em óleo quente"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 2,
+      "col": 8,
+      "resposta": "CHURRASCO",
+      "exibir": "Churrasco",
+      "dica": "Carne na brasa, entre amigos"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 2,
+      "col": 10,
+      "resposta": "MEL",
+      "exibir": "Mel",
+      "dica": "Doce natural das abelhas"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 3,
+      "col": 3,
+      "resposta": "TUTU",
+      "exibir": "Tutu",
+      "dica": "Feijão engrossado com farinha, à mineira"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 3,
+      "col": 6,
+      "resposta": "PEPINO",
+      "exibir": "Pepino",
+      "dica": "Hortaliça verde e fresca de conserva"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 4,
+      "col": 0,
+      "resposta": "TOFU",
+      "exibir": "Tofu",
+      "dica": "Queijo de soja"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 4,
+      "col": 5,
+      "resposta": "REDUZIR",
+      "exibir": "Reduzir",
+      "dica": "Ferver até engrossar o molho"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 6,
+      "col": 2,
+      "resposta": "SUSHI",
+      "exibir": "Sushi",
+      "dica": "Bolinho japonês de arroz e peixe"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 7,
+      "col": 1,
+      "resposta": "COUVE",
+      "exibir": "Couve",
+      "dica": "Folha escura do feijão tropeiro"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 8,
+      "col": 0,
+      "resposta": "MORANGO",
+      "exibir": "Morango",
+      "dica": "Fruta vermelha de sementinhas"
+    },
+    {
+      "num": 13,
+      "dir": "V",
+      "lin": 8,
+      "col": 3,
+      "resposta": "ARROZ",
+      "exibir": "Arroz",
+      "dica": "Grão branco do dia a dia"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 8,
+      "col": 8,
+      "resposta": "SUFLE",
+      "exibir": "Suflê",
+      "dica": "Preparação que cresce no forno"
+    },
+    {
+      "num": 15,
+      "dir": "H",
+      "lin": 10,
+      "col": 7,
+      "resposta": "LOURO",
+      "exibir": "Louro",
+      "dica": "Folha seca que perfuma o feijão"
+    },
+    {
+      "num": 16,
+      "dir": "V",
+      "lin": 10,
+      "col": 11,
+      "resposta": "OVO",
+      "exibir": "Ovo",
+      "dica": "Vem da galinha e vira omelete"
+    },
+    {
+      "num": 17,
+      "dir": "H",
+      "lin": 12,
+      "col": 2,
+      "resposta": "AZEITONA",
+      "exibir": "Azeitona",
+      "dica": "Fruto pequeno da oliveira"
+    }
+  ],
+  "versaoGerador": "1.1.0",
+  "geradoEm": "2026-11-29T10:56:44.721Z"
+}

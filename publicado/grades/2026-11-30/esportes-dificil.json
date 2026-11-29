@@ -1,0 +1,176 @@
+{
+  "schema": 2,
+  "id": "2026-11-30-esportes-dificil",
+  "origem": "diaria",
+  "data": "2026-11-30",
+  "tema": "esportes",
+  "nivel": "dificil",
+  "linhas": 13,
+  "colunas": 13,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 7,
+      "resposta": "GOL",
+      "exibir": "Gol",
+      "dica": "Objetivo do artilheiro"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 9,
+      "resposta": "CAMISA",
+      "exibir": "Camisa",
+      "dica": "Uniforme do time"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 1,
+      "col": 2,
+      "resposta": "MARATONA",
+      "exibir": "Maratona",
+      "dica": "Corrida de longa distância"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 4,
+      "resposta": "REDE",
+      "exibir": "Rede",
+      "dica": "Malha que segura a bola no gol"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 1,
+      "col": 12,
+      "resposta": "PISCINA",
+      "exibir": "Piscina",
+      "dica": "Local de natação"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 3,
+      "col": 0,
+      "resposta": "PLACAR",
+      "exibir": "Placar",
+      "dica": "Mostra a pontuação"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 3,
+      "col": 8,
+      "resposta": "BILES",
+      "exibir": "Biles",
+      "dica": "Ginasta americana de saltos incríveis"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 4,
+      "col": 0,
+      "resposta": "LANCE",
+      "exibir": "Lance",
+      "dica": "Jogada importante da partida"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 4,
+      "col": 6,
+      "resposta": "GARRINCHA",
+      "exibir": "Garrincha",
+      "dica": "Anjo de pernas tortas"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 5,
+      "col": 5,
+      "resposta": "CARTAO",
+      "exibir": "Cartão",
+      "dica": "Amarelo ou vermelho do árbitro"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 6,
+      "col": 4,
+      "resposta": "VELA",
+      "exibir": "Vela",
+      "dica": "Esporte de barcos movidos pelo vento"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 7,
+      "col": 8,
+      "resposta": "YOGA",
+      "exibir": "Yoga",
+      "dica": "Prática de posturas e respiração"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 8,
+      "col": 2,
+      "resposta": "GOLEIRO",
+      "exibir": "Goleiro",
+      "dica": "Defende o gol"
+    },
+    {
+      "num": 13,
+      "dir": "V",
+      "lin": 8,
+      "col": 2,
+      "resposta": "GUGA",
+      "exibir": "Guga",
+      "dica": "Tenista tricampeão de Roland Garros"
+    },
+    {
+      "num": 14,
+      "dir": "V",
+      "lin": 9,
+      "col": 12,
+      "resposta": "BOLT",
+      "exibir": "Bolt",
+      "dica": "Homem mais rápido do mundo"
+    },
+    {
+      "num": 15,
+      "dir": "H",
+      "lin": 10,
+      "col": 8,
+      "resposta": "APITO",
+      "exibir": "Apito",
+      "dica": "Instrumento do árbitro"
+    },
+    {
+      "num": 16,
+      "dir": "H",
+      "lin": 11,
+      "col": 0,
+      "resposta": "SKATE",
+      "exibir": "Skate",
+      "dica": "Esporte sobre prancha com rodas"
+    },
+    {
+      "num": 17,
+      "dir": "H",
+      "lin": 12,
+      "col": 5,
+      "resposta": "SAQUE",
+      "exibir": "Saque",
+      "dica": "Início da jogada no vôlei e no tênis"
+    }
+  ],
+  "versaoGerador": "1.1.0",
+  "geradoEm": "2026-11-29T10:56:44.928Z"
+}

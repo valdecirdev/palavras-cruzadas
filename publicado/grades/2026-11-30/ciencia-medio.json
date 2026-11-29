@@ -1,0 +1,149 @@
+{
+  "schema": 2,
+  "id": "2026-11-30-ciencia-medio",
+  "origem": "diaria",
+  "data": "2026-11-30",
+  "tema": "ciencia",
+  "nivel": "medio",
+  "linhas": 12,
+  "colunas": 10,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 0,
+      "resposta": "MICROSCOPIO",
+      "exibir": "Microscópio",
+      "dica": "Aparelho que mostra o invisível a olho nu"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 7,
+      "resposta": "GAS",
+      "exibir": "Gás",
+      "dica": "Estado da matéria sem forma fixa"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 1,
+      "col": 4,
+      "resposta": "METAL",
+      "exibir": "Metal",
+      "dica": "Material brilhante e condutor"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 4,
+      "resposta": "MADEIRA",
+      "exibir": "Madeira",
+      "dica": "Material do tronco das árvores"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 2,
+      "col": 0,
+      "resposta": "CHUVA",
+      "exibir": "Chuva",
+      "dica": "Água que cai das nuvens"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 2,
+      "col": 9,
+      "resposta": "FLORA",
+      "exibir": "Flora",
+      "dica": "Conjunto das plantas de uma região"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 3,
+      "col": 6,
+      "resposta": "GELO",
+      "exibir": "Gelo",
+      "dica": "Água em estado sólido"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 4,
+      "col": 3,
+      "resposta": "CEREBRO",
+      "exibir": "Cérebro",
+      "dica": "Órgão que comanda o corpo"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 6,
+      "col": 0,
+      "resposta": "CALOR",
+      "exibir": "Calor",
+      "dica": "Energia que passa do quente ao frio"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 6,
+      "col": 6,
+      "resposta": "ONDA",
+      "exibir": "Onda",
+      "dica": "Propaga som e luz"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 6,
+      "col": 7,
+      "resposta": "NUCLEO",
+      "exibir": "Núcleo",
+      "dica": "Centro do átomo ou da célula"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 8,
+      "col": 5,
+      "resposta": "RODA",
+      "exibir": "Roda",
+      "dica": "Invenção que facilita o transporte"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 9,
+      "col": 2,
+      "resposta": "OURO",
+      "exibir": "Ouro",
+      "dica": "Metal precioso e amarelo"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 9,
+      "col": 7,
+      "resposta": "LUA",
+      "exibir": "Lua",
+      "dica": "Satélite natural da Terra"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 11,
+      "col": 2,
+      "resposta": "ESPACO",
+      "exibir": "Espaço",
+      "dica": "Vastidão além da atmosfera"
+    }
+  ],
+  "versaoGerador": "1.1.0",
+  "geradoEm": "2026-11-29T10:56:44.228Z"
+}

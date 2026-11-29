@@ -1,0 +1,149 @@
+{
+  "schema": 2,
+  "id": "2026-11-30-esportes-medio",
+  "origem": "diaria",
+  "data": "2026-11-30",
+  "tema": "esportes",
+  "nivel": "medio",
+  "linhas": 12,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 0,
+      "resposta": "GOLEIRO",
+      "exibir": "Goleiro",
+      "dica": "Defende o gol"
+    },
+    {
+      "num": 2,
+      "dir": "H",
+      "lin": 0,
+      "col": 3,
+      "resposta": "LARGADA",
+      "exibir": "Largada",
+      "dica": "Início da corrida"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 3,
+      "resposta": "LUTA",
+      "exibir": "Luta",
+      "dica": "Combate corpo a corpo"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 2,
+      "col": 6,
+      "resposta": "JOGADA",
+      "exibir": "Jogada",
+      "dica": "Sequência de ações com a bola"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 2,
+      "col": 8,
+      "resposta": "KARATE",
+      "exibir": "Karatê",
+      "dica": "Arte marcial japonesa de golpes"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 3,
+      "col": 0,
+      "resposta": "ESTADIO",
+      "exibir": "Estádio",
+      "dica": "Casa dos grandes jogos"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 3,
+      "col": 2,
+      "resposta": "TIME",
+      "exibir": "Time",
+      "dica": "Grupo que joga junto"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 3,
+      "col": 8,
+      "resposta": "ARO",
+      "exibir": "Aro",
+      "dica": "Anel de onde pende a rede do basquete"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 5,
+      "col": 0,
+      "resposta": "REMO",
+      "exibir": "Remo",
+      "dica": "Esporte de barco e pás"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 5,
+      "col": 5,
+      "resposta": "TACA",
+      "exibir": "Taça",
+      "dica": "Prêmio de campeão"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 6,
+      "col": 4,
+      "resposta": "TIRO",
+      "exibir": "Tiro",
+      "dica": "Esporte de precisão com arma"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 7,
+      "col": 3,
+      "resposta": "PILATES",
+      "exibir": "Pilates",
+      "dica": "Método de fortalecimento do corpo"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 7,
+      "col": 9,
+      "resposta": "SENNA",
+      "exibir": "Senna",
+      "dica": "Ídolo brasileiro da Fórmula 1"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 9,
+      "col": 0,
+      "resposta": "CAMPO",
+      "exibir": "Campo",
+      "dica": "Gramado do futebol"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 11,
+      "col": 2,
+      "resposta": "PATINACAO",
+      "exibir": "Patinação",
+      "dica": "Esporte de deslizar sobre lâminas ou rodas"
+    }
+  ],
+  "versaoGerador": "1.1.0",
+  "geradoEm": "2026-11-29T10:56:44.116Z"
+}

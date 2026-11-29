@@ -1,0 +1,176 @@
+{
+  "schema": 2,
+  "id": "2026-11-30-ciencia-dificil",
+  "origem": "diaria",
+  "data": "2026-11-30",
+  "tema": "ciencia",
+  "nivel": "dificil",
+  "linhas": 13,
+  "colunas": 13,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 3,
+      "resposta": "PROTEINA",
+      "exibir": "Proteína",
+      "dica": "Nutriente que constrói músculos"
+    },
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 3,
+      "resposta": "PELE",
+      "exibir": "Pele",
+      "dica": "Maior órgão do corpo"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 1,
+      "col": 1,
+      "resposta": "REGUA",
+      "exibir": "Régua",
+      "dica": "Instrumento de medir comprimento"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 11,
+      "resposta": "GELO",
+      "exibir": "Gelo",
+      "dica": "Água em estado sólido"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 2,
+      "col": 0,
+      "resposta": "GEOLOGIA",
+      "exibir": "Geologia",
+      "dica": "Ciência que estuda as rochas"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 2,
+      "col": 6,
+      "resposta": "INERCIA",
+      "exibir": "Inércia",
+      "dica": "Tendência a manter o movimento"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 2,
+      "col": 9,
+      "resposta": "CLONE",
+      "exibir": "Clone",
+      "dica": "Cópia genética de um ser"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 4,
+      "col": 4,
+      "resposta": "RIM",
+      "exibir": "Rim",
+      "dica": "Órgão que filtra a urina"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 4,
+      "col": 8,
+      "resposta": "FOGO",
+      "exibir": "Fogo",
+      "dica": "Fenômeno de calor e chama"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 5,
+      "col": 3,
+      "resposta": "VIDRO",
+      "exibir": "Vidro",
+      "dica": "Material transparente e frágil"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 5,
+      "col": 12,
+      "resposta": "ISOLANTE",
+      "exibir": "Isolante",
+      "dica": "Material que bloqueia a corrente"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 6,
+      "col": 8,
+      "resposta": "VENUS",
+      "exibir": "Vênus",
+      "dica": "Planeta mais quente do sistema"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 6,
+      "col": 10,
+      "resposta": "NUCLEO",
+      "exibir": "Núcleo",
+      "dica": "Centro do átomo ou da célula"
+    },
+    {
+      "num": 13,
+      "dir": "V",
+      "lin": 7,
+      "col": 3,
+      "resposta": "PRISMA",
+      "exibir": "Prisma",
+      "dica": "Separa a luz em cores"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 8,
+      "col": 2,
+      "resposta": "TROVAO",
+      "exibir": "Trovão",
+      "dica": "Estrondo que vem depois do relâmpago"
+    },
+    {
+      "num": 15,
+      "dir": "H",
+      "lin": 10,
+      "col": 2,
+      "resposta": "ASTEROIDE",
+      "exibir": "Asteroide",
+      "dica": "Rocha que vaga pelo espaço"
+    },
+    {
+      "num": 16,
+      "dir": "V",
+      "lin": 10,
+      "col": 8,
+      "resposta": "IMA",
+      "exibir": "Ímã",
+      "dica": "Atrai objetos de ferro"
+    },
+    {
+      "num": 17,
+      "dir": "H",
+      "lin": 12,
+      "col": 3,
+      "resposta": "AGUA",
+      "exibir": "Água",
+      "dica": "Substância vital da fórmula H2O"
+    }
+  ],
+  "versaoGerador": "1.1.0",
+  "geradoEm": "2026-11-29T10:56:45.089Z"
+}

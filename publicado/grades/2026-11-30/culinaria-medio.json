@@ -1,0 +1,149 @@
+{
+  "schema": 2,
+  "id": "2026-11-30-culinaria-medio",
+  "origem": "diaria",
+  "data": "2026-11-30",
+  "tema": "culinaria",
+  "nivel": "medio",
+  "linhas": 13,
+  "colunas": 10,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 3,
+      "resposta": "CARNE",
+      "exibir": "Carne",
+      "dica": "Alimento tirado do boi"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 5,
+      "resposta": "SAL",
+      "exibir": "Sal",
+      "dica": "Tempero básico de todo prato"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 7,
+      "resposta": "PAO",
+      "exibir": "Pão",
+      "dica": "Alimento assado de farinha e fermento"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 0,
+      "col": 9,
+      "resposta": "REFOGAR",
+      "exibir": "Refogar",
+      "dica": "Dourar temperos na gordura"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 1,
+      "col": 2,
+      "resposta": "BATATA",
+      "exibir": "Batata",
+      "dica": "Tubérculo que vira purê ou fritas"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 2,
+      "col": 1,
+      "resposta": "OVO",
+      "exibir": "Ovo",
+      "dica": "Vem da galinha e vira omelete"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 4,
+      "col": 1,
+      "resposta": "OMELETE",
+      "exibir": "Omelete",
+      "dica": "Prato de ovos batidos na frigideira"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 4,
+      "col": 6,
+      "resposta": "TIGELA",
+      "exibir": "Tigela",
+      "dica": "Vasilha funda para sopas"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 6,
+      "col": 0,
+      "resposta": "HAMBURGUER",
+      "exibir": "Hambúrguer",
+      "dica": "Sanduíche de carne moída"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 6,
+      "col": 1,
+      "resposta": "ACOUGUE",
+      "exibir": "Açougue",
+      "dica": "Lugar da carne fresca"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 6,
+      "col": 3,
+      "resposta": "BOMBOM",
+      "exibir": "Bombom",
+      "dica": "Chocolate recheado em porção"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 6,
+      "col": 8,
+      "resposta": "ESFIHA",
+      "exibir": "Esfiha",
+      "dica": "Pãozinho árabe com recheio"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 10,
+      "col": 7,
+      "resposta": "CHA",
+      "exibir": "Chá",
+      "dica": "Infusão de ervas"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 11,
+      "col": 3,
+      "resposta": "MESA",
+      "exibir": "Mesa",
+      "dica": "Onde a família se reúne para comer"
+    },
+    {
+      "num": 15,
+      "dir": "H",
+      "lin": 12,
+      "col": 0,
+      "resposta": "MEL",
+      "exibir": "Mel",
+      "dica": "Doce natural das abelhas"
+    }
+  ],
+  "versaoGerador": "1.1.0",
+  "geradoEm": "2026-11-29T10:56:43.992Z"
+}

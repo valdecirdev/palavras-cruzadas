@@ -1,0 +1,176 @@
+{
+  "schema": 2,
+  "id": "2026-11-30-cinema-dificil",
+  "origem": "diaria",
+  "data": "2026-11-30",
+  "tema": "cinema",
+  "nivel": "dificil",
+  "linhas": 13,
+  "colunas": 13,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 0,
+      "resposta": "SPIELBERG",
+      "exibir": "Spielberg",
+      "dica": "Diretor de Tubarão e E.T."
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 2,
+      "resposta": "FAROESTE",
+      "exibir": "Faroeste",
+      "dica": "Gênero de vaqueiros e duelos"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 4,
+      "resposta": "CENA",
+      "exibir": "Cena",
+      "dica": "Trecho filmado de uma vez"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 0,
+      "col": 8,
+      "resposta": "MEDO",
+      "exibir": "Medo",
+      "dica": "Sentimento explorado no terror"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 0,
+      "col": 10,
+      "resposta": "DETETIVE",
+      "exibir": "Detetive",
+      "dica": "Investiga mistérios e crimes"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 1,
+      "col": 0,
+      "resposta": "PLATEIA",
+      "exibir": "Plateia",
+      "dica": "Público sentado na sala"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 1,
+      "col": 6,
+      "resposta": "AMOR",
+      "exibir": "Amor",
+      "dica": "Tema dos romances"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 2,
+      "col": 6,
+      "resposta": "MONSTRO",
+      "exibir": "Monstro",
+      "dica": "Criatura assustadora das telas"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 4,
+      "col": 9,
+      "resposta": "ATOR",
+      "exibir": "Ator",
+      "dica": "Interpreta personagens"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 4,
+      "col": 12,
+      "resposta": "ROMANCE",
+      "exibir": "Romance",
+      "dica": "Gênero de histórias de amor"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 5,
+      "col": 2,
+      "resposta": "SALA",
+      "exibir": "Sala",
+      "dica": "Espaço onde o filme é exibido"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 6,
+      "col": 6,
+      "resposta": "FADA",
+      "exibir": "Fada",
+      "dica": "Ser mágico de varinha e asas"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 7,
+      "col": 2,
+      "resposta": "ESPIAO",
+      "exibir": "Espião",
+      "dica": "Agente secreto em missões"
+    },
+    {
+      "num": 14,
+      "dir": "V",
+      "lin": 7,
+      "col": 4,
+      "resposta": "PLANO",
+      "exibir": "Plano",
+      "dica": "Maneira de enquadrar a cena"
+    },
+    {
+      "num": 15,
+      "dir": "V",
+      "lin": 8,
+      "col": 9,
+      "resposta": "FILME",
+      "exibir": "Filme",
+      "dica": "Obra gravada em imagens em movimento"
+    },
+    {
+      "num": 16,
+      "dir": "H",
+      "lin": 9,
+      "col": 6,
+      "resposta": "ATRIZ",
+      "exibir": "Atriz",
+      "dica": "Intérprete feminina de um filme"
+    },
+    {
+      "num": 17,
+      "dir": "H",
+      "lin": 11,
+      "col": 2,
+      "resposta": "CLOSE",
+      "exibir": "Close",
+      "dica": "Plano fechado no rosto, em inglês"
+    },
+    {
+      "num": 18,
+      "dir": "H",
+      "lin": 12,
+      "col": 8,
+      "resposta": "TELA",
+      "exibir": "Tela",
+      "dica": "Onde a imagem é projetada"
+    }
+  ],
+  "versaoGerador": "1.1.0",
+  "geradoEm": "2026-11-29T10:56:44.557Z"
+}

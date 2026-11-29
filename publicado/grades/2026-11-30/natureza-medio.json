@@ -1,0 +1,149 @@
+{
+  "schema": 2,
+  "id": "2026-11-30-natureza-medio",
+  "origem": "diaria",
+  "data": "2026-11-30",
+  "tema": "natureza",
+  "nivel": "medio",
+  "linhas": 12,
+  "colunas": 10,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 1,
+      "resposta": "ILHA",
+      "exibir": "Ilha",
+      "dica": "Terra cercada de água"
+    },
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 1,
+      "resposta": "IGUANA",
+      "exibir": "Iguana",
+      "dica": "Lagarto verde de crista"
+    },
+    {
+      "num": 2,
+      "dir": "H",
+      "lin": 1,
+      "col": 5,
+      "resposta": "BAMBU",
+      "exibir": "Bambu",
+      "dica": "Gramínea de caule oco e alto"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 1,
+      "col": 5,
+      "resposta": "BORBOLETA",
+      "exibir": "Borboleta",
+      "dica": "Inseto de asas coloridas"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 9,
+      "resposta": "URSO",
+      "exibir": "Urso",
+      "dica": "Mamífero grande que hiberna"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 2,
+      "col": 0,
+      "resposta": "OURICO",
+      "exibir": "Ouriço",
+      "dica": "Animal coberto de espinhos"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 2,
+      "col": 3,
+      "resposta": "IPE",
+      "exibir": "Ipê",
+      "dica": "Árvore de flores amarelas no inverno"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 3,
+      "col": 5,
+      "resposta": "RIO",
+      "exibir": "Rio",
+      "dica": "Curso de água que corre para o mar"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 5,
+      "col": 4,
+      "resposta": "SOL",
+      "exibir": "Sol",
+      "dica": "Estrela que ilumina a Terra"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 6,
+      "col": 7,
+      "resposta": "VACA",
+      "exibir": "Vaca",
+      "dica": "Dá leite no pasto"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 7,
+      "col": 3,
+      "resposta": "AREIA",
+      "exibir": "Areia",
+      "dica": "Grãos finos da praia"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 8,
+      "col": 2,
+      "resposta": "RAIZ",
+      "exibir": "Raiz",
+      "dica": "Parte da planta que fica sob a terra"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 9,
+      "col": 1,
+      "resposta": "PANTANAL",
+      "exibir": "Pantanal",
+      "dica": "Maior planície alagável do planeta"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 9,
+      "col": 8,
+      "resposta": "LUA",
+      "exibir": "Lua",
+      "dica": "Astro que brilha à noite"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 11,
+      "col": 4,
+      "resposta": "NECTAR",
+      "exibir": "Néctar",
+      "dica": "Líquido doce das flores"
+    }
+  ],
+  "versaoGerador": "1.1.0",
+  "geradoEm": "2026-11-29T10:56:43.791Z"
+}
