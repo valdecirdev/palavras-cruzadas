@@ -8,6 +8,10 @@ export const ConfigSchema = z.object({
     custoRevelarLetra: z.number().int().min(0),
     custoRevelarPalavra: z.number().int().min(0),
     conferirGratis: z.boolean(),
+    /** Quantas vezes por cruzadinha se pode conferir uma palavra. */
+    limiteConferirPalavra: z.number().int().min(0).default(3),
+    /** Quantas vezes por cruzadinha se pode conferir a grade toda. */
+    limiteConferirGrade: z.number().int().min(0).default(1),
   }),
   flags: z.object({
     anuncios: z.boolean(),

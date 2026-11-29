@@ -17,6 +17,8 @@ import { RAIZ } from './raiz';
 import { HistoricoArquivoSchema } from './validacao';
 
 const NIVEIS: Nivel[] = ['facil', 'medio', 'dificil'];
+// o médio é gerado primeiro; fácil e difícil evitam as palavras já usadas nos outros níveis do dia
+const ORDEM: Nivel[] = ['medio', 'facil', 'dificil'];
 
 function argumento(nome: string): string | undefined {
   const i = process.argv.indexOf(`--${nome}`);
@@ -79,9 +81,11 @@ for (const [chave, usos] of Object.entries(arquivoHistorico.historico)) {
 
 const grades: Grade[] = [];
 const falhas: string[] = [];
-for (const nivel of NIVEIS) {
+const usadasNoDia: Record<string, Set<string>> = {};
+for (const nivel of ORDEM) {
   for (const tema of temas) {
     const chave = `${tema.id}:${nivel}`;
+    usadasNoDia[tema.id] ??= new Set();
     try {
       const grade = gerarGrade({
         tema: tema.id,
@@ -89,11 +93,13 @@ for (const nivel of NIVEIS) {
         nivel,
         banco: bancos[tema.id],
         historico: historico[chave] ?? {},
+        excluir: usadasNoDia[tema.id],
         tentativas,
         sal,
         agora: new Date().toISOString(),
       });
       grades.push(grade);
+      for (const w of grade.palavras) usadasNoDia[tema.id].add(w.resposta);
       historico[chave] = podarHistorico(registrarNoHistorico(historico[chave] ?? {}, grade), dia);
       console.log(`ok   ${chave} (${grade.palavras.length} palavras, ${grade.linhas}×${grade.colunas})`);
     } catch (e) {

@@ -78,6 +78,8 @@ export function validarRepositorio(raiz: string): Resultado {
     );
     if (index?.schema === 2) {
       for (const t of index.temas) {
+        // a mesma palavra não pode aparecer em dois níveis do mesmo tema no mesmo dia
+        const vistas = new Map<string, string>();
         for (const n of t.niveis) {
           const rel = `publicado/grades/${dia}/${t.id}-${n}.json`;
           const grade = conferir(rel, GradeSchema, lerJson(path.join(raiz, rel), erros), erros);
@@ -85,6 +87,11 @@ export function validarRepositorio(raiz: string): Resultado {
           if (grade.id !== `${dia}-${t.id}-${n}`) erros.push(`${rel}: id "${grade.id}" não confere com o arquivo`);
           if (grade.data !== dia || grade.tema !== t.id || grade.nivel !== n) erros.push(`${rel}: data/tema/nível não conferem`);
           for (const e of validarGrade(grade)) erros.push(`${rel}: ${e}`);
+          for (const w of grade.palavras) {
+            const outro = vistas.get(w.resposta);
+            if (outro) erros.push(`${rel}: a palavra ${w.resposta} também aparece no nível ${outro} do mesmo dia`);
+            else vistas.set(w.resposta, n);
+          }
         }
       }
     }

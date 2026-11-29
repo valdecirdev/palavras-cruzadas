@@ -38,6 +38,8 @@ export type EntradaGerador = {
   nivel: Nivel;
   banco: Banco;
   historico?: HistoricoTema;
+  /** Respostas que não podem entrar (as já usadas por outros níveis do mesmo tema no mesmo dia). */
+  excluir?: Iterable<string>;
   /** Quantas tentativas fazer (padrão 200). */
   tentativas?: number;
   /** Texto secreto opcional misturado na semente (impede deduzir grades futuras). Vazio = semente da seção 6. */
@@ -267,7 +269,12 @@ function paraGrade(r: Resultado, e: EntradaGerador): Grade {
  * Gera a grade de um tema numa data. Determinístico: a mesma entrada sempre dá a mesma grade
  * (semente = fnv1a32("{data}:{tema}:{tentativa}"), PRNG mulberry32).
  */
-export function gerarGrade(e: EntradaGerador): Grade {
+export function gerarGrade(entrada: EntradaGerador): Grade {
+  // exclusão vale sempre, inclusive no último recurso: a mesma palavra nunca aparece em dois níveis do dia
+  const proibidas = new Set(entrada.excluir ?? []);
+  const e: EntradaGerador = proibidas.size
+    ? { ...entrada, banco: { ...entrada.banco, palavras: entrada.banco.palavras.filter((w) => !proibidas.has(w.resposta)) } }
+    : entrada;
   const p = PARAMETROS[e.nivel];
   const historico = e.historico ?? {};
   const candidatas = escolherCandidatas(e.banco, p, e.data, historico);

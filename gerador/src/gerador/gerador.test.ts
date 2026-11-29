@@ -223,3 +223,19 @@ describe('densidade por nível', () => {
     expect(g.palavras.length).toBeGreaterThanOrEqual(PARAMETROS.facil.min);
   });
 });
+
+describe('palavras distintas entre os níveis do dia', () => {
+  it.each(['natureza', 'cinema', 'culinaria', 'esportes', 'ciencia'])('os 3 níveis de %s não repetem palavra no mesmo dia', (tema) => {
+    const banco = lerBanco(tema);
+    for (const data of ['2026-12-01', '2026-12-02']) {
+      const usadas = new Set<string>();
+      for (const nivel of ['medio', 'facil', 'dificil'] as const) {
+        const g = gerarGrade({ tema, data, nivel, banco, excluir: usadas, tentativas: 8 });
+        for (const w of g.palavras) {
+          expect(usadas.has(w.resposta)).toBe(false);
+          usadas.add(w.resposta);
+        }
+      }
+    }
+  });
+});

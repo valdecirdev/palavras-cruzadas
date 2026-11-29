@@ -5,7 +5,9 @@
     "porCruzadinha": 3,
     "custoRevelarLetra": 1,
     "custoRevelarPalavra": 2,
-    "conferirGratis": true
+    "conferirGratis": true,
+    "limiteConferirPalavra": 3,
+    "limiteConferirGrade": 1
   },
   "flags": {
     "anuncios": false,
