@@ -1576,6 +1576,4794 @@
       "dica": "Conserva coreana picante",
       "nivel": 3,
       "ativa": true
+    },
+    {
+      "resposta": "PESSEGO",
+      "exibir": "Pêssego",
+      "dica": "Fruta de pele aveludada e caroço grande",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PERA",
+      "exibir": "Pera",
+      "dica": "Fruta de formato afunilado",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "AMEIXA",
+      "exibir": "Ameixa",
+      "dica": "Fruta roxa que vira passa",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CEREJA",
+      "exibir": "Cereja",
+      "dica": "Frutinha vermelha do topo do bolo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "KIWI",
+      "exibir": "Kiwi",
+      "dica": "Fruta verde de pele peluda",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ABACATE",
+      "exibir": "Abacate",
+      "dica": "Fruta cremosa das vitaminas e guacamole",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MARACUJA",
+      "exibir": "Maracujá",
+      "dica": "Fruta de suco azedinho e calmante",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MELAO",
+      "exibir": "Melão",
+      "dica": "Fruta redonda de miolo alaranjado",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MEXERICA",
+      "exibir": "Mexerica",
+      "dica": "Fruta cítrica fácil de descascar",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TANGERINA",
+      "exibir": "Tangerina",
+      "dica": "Parente da mexerica",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "LIMA",
+      "exibir": "Lima",
+      "dica": "Cítrico verde e pequeno",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "GRAVIOLA",
+      "exibir": "Graviola",
+      "dica": "Fruta de espinhos macios e polpa branca",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ACEROLA",
+      "exibir": "Acerola",
+      "dica": "Frutinha rica em vitamina C",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SERIGUELA",
+      "exibir": "Seriguela",
+      "dica": "Fruta amarela do Nordeste",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "UMBU",
+      "exibir": "Umbu",
+      "dica": "Fruta do sertão nordestino",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CAJA",
+      "exibir": "Cajá",
+      "dica": "Fruta amarela de suco azedinho",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "JACA",
+      "exibir": "Jaca",
+      "dica": "Fruta gigante de gomos amarelos",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CARAMBOLA",
+      "exibir": "Carambola",
+      "dica": "Fruta que forma estrelas ao ser cortada",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PITAYA",
+      "exibir": "Pitaya",
+      "dica": "Fruta rosa e escamosa de polpa branca",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ROMA",
+      "exibir": "Romã",
+      "dica": "Fruta de muitos grãos vermelhos",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "FIGO",
+      "exibir": "Figo",
+      "dica": "Fruta doce de pele roxa",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TAMARA",
+      "exibir": "Tâmara",
+      "dica": "Fruta doce do deserto",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "DAMASCO",
+      "exibir": "Damasco",
+      "dica": "Fruta alaranjada seca ou em calda",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PASSAS",
+      "exibir": "Passas",
+      "dica": "Uvas secas do arroz natalino",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "NECTARINA",
+      "exibir": "Nectarina",
+      "dica": "Pêssego de casca lisa",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FRAMBOESA",
+      "exibir": "Framboesa",
+      "dica": "Fruta vermelha delicada",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "AMORA",
+      "exibir": "Amora",
+      "dica": "Fruta escura da geleia",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MIRTILO",
+      "exibir": "Mirtilo",
+      "dica": "Fruta azul das tortas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "JAMBO",
+      "exibir": "Jambo",
+      "dica": "Fruta rosada e perfumada",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LICHIA",
+      "exibir": "Lichia",
+      "dica": "Fruta asiática de casca áspera",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ATEMOIA",
+      "exibir": "Atemoia",
+      "dica": "Fruta de gomos e caroços pretos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PINHA",
+      "exibir": "Pinha",
+      "dica": "Fruta do conde",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BACURI",
+      "exibir": "Bacuri",
+      "dica": "Fruta amazônica de casca grossa",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BURITI",
+      "exibir": "Buriti",
+      "dica": "Fruta de palmeira dos doces",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PEQUI",
+      "exibir": "Pequi",
+      "dica": "Fruto goiano de espinhos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MANGABA",
+      "exibir": "Mangaba",
+      "dica": "Fruta do Nordeste de leite pegajoso",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TAMARINDO",
+      "exibir": "Tamarindo",
+      "dica": "Fruta de vagem marrom e polpa azeda",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CACAU",
+      "exibir": "Cacau",
+      "dica": "Fruto que gera o chocolate",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "BAUNILHA",
+      "exibir": "Baunilha",
+      "dica": "Essência de doces e sorvetes",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "GENGIBRE",
+      "exibir": "Gengibre",
+      "dica": "Raiz picante e aromática",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ACAFRAO",
+      "exibir": "Açafrão",
+      "dica": "Tempero amarelo e caro",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CURCUMA",
+      "exibir": "Cúrcuma",
+      "dica": "Tempero amarelo em pó",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PAPRICA",
+      "exibir": "Páprica",
+      "dica": "Tempero avermelhado e defumado",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "COMINHO",
+      "exibir": "Cominho",
+      "dica": "Especiaria do tempero de feijão e quibe",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TOMILHO",
+      "exibir": "Tomilho",
+      "dica": "Erva delicada de caldos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SALVIA",
+      "exibir": "Sálvia",
+      "dica": "Erva de folhas aveludadas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ENDRO",
+      "exibir": "Endro",
+      "dica": "Erva de peixes e picles",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SALSINHA",
+      "exibir": "Salsinha",
+      "dica": "Cheiro-verde de folhas lisas",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PIMENTAO",
+      "exibir": "Pimentão",
+      "dica": "Hortaliça de várias cores, oca por dentro",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "BERINJELA",
+      "exibir": "Berinjela",
+      "dica": "Legume roxo da parmegiana",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ABOBRINHA",
+      "exibir": "Abobrinha",
+      "dica": "Legume verde e alongado",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CHUCHU",
+      "exibir": "Chuchu",
+      "dica": "Legume verde e sem muito sabor",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "QUIABO",
+      "exibir": "Quiabo",
+      "dica": "Legume baboso do caruru",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "JILO",
+      "exibir": "Jiló",
+      "dica": "Legume verde e amargo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MAXIXE",
+      "exibir": "Maxixe",
+      "dica": "Legume verrugoso do Nordeste",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "INHAME",
+      "exibir": "Inhame",
+      "dica": "Tubérculo marrom e cozido",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CARA",
+      "exibir": "Cará",
+      "dica": "Tubérculo parecido com o inhame",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BETERRABA",
+      "exibir": "Beterraba",
+      "dica": "Raiz roxa que tinge o prato",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "RABANETE",
+      "exibir": "Rabanete",
+      "dica": "Raiz vermelha e picante",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "NABO",
+      "exibir": "Nabo",
+      "dica": "Raiz branca de sopa",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "REPOLHO",
+      "exibir": "Repolho",
+      "dica": "Folhas em bola, base do chucrute",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ESPINAFRE",
+      "exibir": "Espinafre",
+      "dica": "Folha verde do Popeye",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "RUCULA",
+      "exibir": "Rúcula",
+      "dica": "Folha verde de gosto picante",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "AGRIAO",
+      "exibir": "Agrião",
+      "dica": "Folha picante de salada e sopa",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ALCACHOFRA",
+      "exibir": "Alcachofra",
+      "dica": "Flor comestível de folhas grossas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ASPARGO",
+      "exibir": "Aspargo",
+      "dica": "Haste verde nobre",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PALMITO",
+      "exibir": "Palmito",
+      "dica": "Miolo macio de palmeira",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "COGUMELO",
+      "exibir": "Cogumelo",
+      "dica": "Fungo de cozinha",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SHIMEJI",
+      "exibir": "Shimeji",
+      "dica": "Cogumelo em ramalhete",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CHAMPIGNON",
+      "exibir": "Champignon",
+      "dica": "Cogumelo branco de lata",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GRAO",
+      "exibir": "Grão",
+      "dica": "Semente de leguminosa",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TREMOCO",
+      "exibir": "Tremoço",
+      "dica": "Grão de aperitivo em conserva",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SOJA",
+      "exibir": "Soja",
+      "dica": "Grão do tofu e do shoyu",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SHOYU",
+      "exibir": "Shoyu",
+      "dica": "Molho de soja japonês",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "AVEIA",
+      "exibir": "Aveia",
+      "dica": "Cereal dos mingaus",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TRIGO",
+      "exibir": "Trigo",
+      "dica": "Cereal que vira farinha de pão",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CENTEIO",
+      "exibir": "Centeio",
+      "dica": "Cereal do pão escuro",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CEVADA",
+      "exibir": "Cevada",
+      "dica": "Cereal da cerveja",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "QUINOA",
+      "exibir": "Quinoa",
+      "dica": "Grão andino altamente nutritivo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GRANOLA",
+      "exibir": "Granola",
+      "dica": "Mistura crocante de aveia e mel",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CEREAL",
+      "exibir": "Cereal",
+      "dica": "Alimento matinal com leite",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MINGAU",
+      "exibir": "Mingau",
+      "dica": "Papa de leite e farinha",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "POLENTA",
+      "exibir": "Polenta",
+      "dica": "Papa firme de milho",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "FUBA",
+      "exibir": "Fubá",
+      "dica": "Farinha amarela de milho",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MAISENA",
+      "exibir": "Maisena",
+      "dica": "Amido de milho para engrossar",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GOMA",
+      "exibir": "Goma",
+      "dica": "Polvilho hidratado da tapioca",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "POLVILHO",
+      "exibir": "Polvilho",
+      "dica": "Amido para pão de queijo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BEIJU",
+      "exibir": "Beiju",
+      "dica": "Massa fina de mandioca",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PIRAO",
+      "exibir": "Pirão",
+      "dica": "Papa feita do caldo do peixe",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "DENDE",
+      "exibir": "Dendê",
+      "dica": "Óleo de palma baiano",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ABARA",
+      "exibir": "Abará",
+      "dica": "Massa de feijão cozida na folha",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BOBO",
+      "exibir": "Bobó",
+      "dica": "Creme de mandioca com camarão",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SARAPATEL",
+      "exibir": "Sarapatel",
+      "dica": "Prato de miúdos de porco",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BUCHADA",
+      "exibir": "Buchada",
+      "dica": "Prato nordestino de bucho",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PACOQUINHA",
+      "exibir": "Paçoquinha",
+      "dica": "Doce de amendoim esfarelado",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MUNGUZA",
+      "exibir": "Munguzá",
+      "dica": "Mingau de milho branco nordestino",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TACACA",
+      "exibir": "Tacacá",
+      "dica": "Caldo amazônico servido em cuia",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MANICOBA",
+      "exibir": "Maniçoba",
+      "dica": "Feijoada de folha de mandioca",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PIRARUCU",
+      "exibir": "Pirarucu",
+      "dica": "Peixe gigante da Amazônia",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TAMBAQUI",
+      "exibir": "Tambaqui",
+      "dica": "Peixe das costelas amazônicas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TUCUNARE",
+      "exibir": "Tucunaré",
+      "dica": "Peixe de rio muito pescado",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TILAPIA",
+      "exibir": "Tilápia",
+      "dica": "Peixe de cultivo, comum nos filés",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SARDINHA",
+      "exibir": "Sardinha",
+      "dica": "Peixinho de lata",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SALMAO",
+      "exibir": "Salmão",
+      "dica": "Peixe rosado do sushi",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TRUTA",
+      "exibir": "Truta",
+      "dica": "Peixe de água doce e fria",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ROBALO",
+      "exibir": "Robalo",
+      "dica": "Peixe nobre de filé branco",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LINGUADO",
+      "exibir": "Linguado",
+      "dica": "Peixe achatado",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MERLUZA",
+      "exibir": "Merluza",
+      "dica": "Peixe branco de filés congelados",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PESCADA",
+      "exibir": "Pescada",
+      "dica": "Peixe de moqueca e filé",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "DOURADO",
+      "exibir": "Dourado",
+      "dica": "Peixe de rio de escamas amareladas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BADEJO",
+      "exibir": "Badejo",
+      "dica": "Peixe de carne branca firme",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ANCHOVA",
+      "exibir": "Anchova",
+      "dica": "Peixinho salgado da pizza",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LULA",
+      "exibir": "Lula",
+      "dica": "Molusco de anéis fritos",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "POLVO",
+      "exibir": "Polvo",
+      "dica": "Molusco de oito braços cozido",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MEXILHAO",
+      "exibir": "Mexilhão",
+      "dica": "Molusco de casca escura",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "OSTRA",
+      "exibir": "Ostra",
+      "dica": "Molusco servido cru com limão",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "LAGOSTA",
+      "exibir": "Lagosta",
+      "dica": "Crustáceo nobre de pinças",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CARANGUEJO",
+      "exibir": "Caranguejo",
+      "dica": "Crustáceo das patas quebradas na mesa",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "VIEIRA",
+      "exibir": "Vieira",
+      "dica": "Molusco de concha em leque",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MARISCO",
+      "exibir": "Marisco",
+      "dica": "Fruto do mar",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MOLUSCOS",
+      "exibir": "Moluscos",
+      "dica": "Mariscos em geral",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PEIXADA",
+      "exibir": "Peixada",
+      "dica": "Prato de peixe cozido",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ESCABECHE",
+      "exibir": "Escabeche",
+      "dica": "Conserva com vinagre e especiarias",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CEVICHE",
+      "exibir": "Ceviche",
+      "dica": "Peixe cru marinado no limão",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CARPACCIO",
+      "exibir": "Carpaccio",
+      "dica": "Fatias finíssimas de carne crua",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TARTARE",
+      "exibir": "Tartare",
+      "dica": "Carne crua picada e temperada",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SUKIYAKI",
+      "exibir": "Sukiyaki",
+      "dica": "Cozido japonês de carne",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TEMPURA",
+      "exibir": "Tempurá",
+      "dica": "Frito japonês de massa leve",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GYOZA",
+      "exibir": "Gyoza",
+      "dica": "Pastel japonês cozido na panela",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "RAMEN",
+      "exibir": "Ramen",
+      "dica": "Macarrão japonês em caldo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "UDON",
+      "exibir": "Udon",
+      "dica": "Macarrão japonês grosso",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "NORI",
+      "exibir": "Nori",
+      "dica": "Alga do sushi",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "GUACAMOLE",
+      "exibir": "Guacamole",
+      "dica": "Pasta mexicana de abacate",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TACO",
+      "exibir": "Taco",
+      "dica": "Tortilha dobrada com recheio",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BURRITO",
+      "exibir": "Burrito",
+      "dica": "Tortilha enrolada e recheada",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "NACHOS",
+      "exibir": "Nachos",
+      "dica": "Salgadinho de milho com queijo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TORTILHA",
+      "exibir": "Tortilha",
+      "dica": "Panqueca de milho mexicana",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PAELLA",
+      "exibir": "Paella",
+      "dica": "Arroz espanhol de frutos do mar",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TAPAS",
+      "exibir": "Tapas",
+      "dica": "Petiscos espanhóis",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CHORIZO",
+      "exibir": "Chorizo",
+      "dica": "Linguiça espanhola temperada",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SALAME",
+      "exibir": "Salame",
+      "dica": "Embutido curado",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MORTADELA",
+      "exibir": "Mortadela",
+      "dica": "Embutido de fatias grossas, o sanduíche de São Paulo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "COPA",
+      "exibir": "Copa",
+      "dica": "Embutido de pescoço suíno",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TORRESMO",
+      "exibir": "Torresmo",
+      "dica": "Pele de porco frita e crocante",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TOUCINHO",
+      "exibir": "Toucinho",
+      "dica": "Gordura suína",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BANHA",
+      "exibir": "Banha",
+      "dica": "Gordura de porco",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "COSTELINHA",
+      "exibir": "Costelinha",
+      "dica": "Carne de porco no osso",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "LOMBO",
+      "exibir": "Lombo",
+      "dica": "Corte magro do porco",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CUPIM",
+      "exibir": "Cupim",
+      "dica": "Corte de carne bovina da corcova",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "FRALDINHA",
+      "exibir": "Fraldinha",
+      "dica": "Corte bovino do churrasco",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MAMINHA",
+      "exibir": "Maminha",
+      "dica": "Corte macio da picanha vizinha",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CONTRAFILE",
+      "exibir": "Contrafilé",
+      "dica": "Corte bovino de bifes",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ACEM",
+      "exibir": "Acém",
+      "dica": "Carne bovina para moer ou cozinhar",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MUSCULO",
+      "exibir": "Músculo",
+      "dica": "Carne bovina de caldos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PATINHO",
+      "exibir": "Patinho",
+      "dica": "Corte bovino magro de bifes",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "COXAO",
+      "exibir": "Coxão",
+      "dica": "Corte bovino mole ou duro",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LAGARTO",
+      "exibir": "Lagarto",
+      "dica": "Corte bovino do recheio de assados",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "RABO",
+      "exibir": "Rabo",
+      "dica": "Corte do rabada",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "RABADA",
+      "exibir": "Rabada",
+      "dica": "Prato de rabo de boi cozido",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MOCOTO",
+      "exibir": "Mocotó",
+      "dica": "Caldo gelatinoso da pata do boi",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "DOBRADINHA",
+      "exibir": "Dobradinha",
+      "dica": "Prato de bucho com feijão branco",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MOELA",
+      "exibir": "Moela",
+      "dica": "Víscera da galinha",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "FIGADO",
+      "exibir": "Fígado",
+      "dica": "Víscera escura, de acebolado",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CORACAO",
+      "exibir": "Coração",
+      "dica": "Espetinho de churrasco de galinha",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ESPETO",
+      "exibir": "Espeto",
+      "dica": "Haste do churrasco",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "BRASA",
+      "exibir": "Brasa",
+      "dica": "Carvão aceso",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CARVAO",
+      "exibir": "Carvão",
+      "dica": "Combustível da churrasqueira",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "GRELHA",
+      "exibir": "Grelha",
+      "dica": "Assa a carne sobre as chamas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CHAPA",
+      "exibir": "Chapa",
+      "dica": "Superfície quente do sanduíche",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "DEFUMADO",
+      "exibir": "Defumado",
+      "dica": "Curado na fumaça",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CARNEIRO",
+      "exibir": "Carneiro",
+      "dica": "Animal de pernil assado",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CORDEIRO",
+      "exibir": "Cordeiro",
+      "dica": "Carne de ovelha nova",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CABRITO",
+      "exibir": "Cabrito",
+      "dica": "Carne de cabra nova",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CODORNA",
+      "exibir": "Codorna",
+      "dica": "Avezinha de ovinhos pintados",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PATO",
+      "exibir": "Pato",
+      "dica": "Ave do magret",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CHESTER",
+      "exibir": "Chester",
+      "dica": "Ave de natal",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "COXA",
+      "exibir": "Coxa",
+      "dica": "Parte do frango com osso",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ASINHA",
+      "exibir": "Asinha",
+      "dica": "Petisco de bar",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SOBRECOXA",
+      "exibir": "Sobrecoxa",
+      "dica": "Parte suculenta do frango",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "NUGGETS",
+      "exibir": "Nuggets",
+      "dica": "Empanados em pedacinhos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "EMPANADO",
+      "exibir": "Empanado",
+      "dica": "Coberto de farinha e frito",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MILANESA",
+      "exibir": "Milanesa",
+      "dica": "Bife empanado à moda",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PARMEGIANA",
+      "exibir": "Parmegiana",
+      "dica": "Empanado com molho e queijo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "STROGONOFF",
+      "exibir": "Strogonoff",
+      "dica": "Prato russo com creme de leite",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PURE",
+      "exibir": "Purê",
+      "dica": "Batata amassada cremosa",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MAIONESE",
+      "exibir": "Maionese",
+      "dica": "Molho de gema e óleo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "KETCHUP",
+      "exibir": "Ketchup",
+      "dica": "Molho vermelho de tomate",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MOSTARDA",
+      "exibir": "Mostarda",
+      "dica": "Molho amarelo picante",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "BARBECUE",
+      "exibir": "Barbecue",
+      "dica": "Molho defumado doce",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CHIMICHURRI",
+      "exibir": "Chimichurri",
+      "dica": "Molho argentino de ervas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "VINAGRETE",
+      "exibir": "Vinagrete",
+      "dica": "Molho de tomate e cebola do churrasco",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TAHINE",
+      "exibir": "Tahine",
+      "dica": "Pasta de gergelim",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BABAGANUCHE",
+      "exibir": "Babaganuche",
+      "dica": "Pasta árabe de berinjela",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ESFIRRA",
+      "exibir": "Esfirra",
+      "dica": "Pastel árabe aberto",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "KAFTA",
+      "exibir": "Kafta",
+      "dica": "Espetinho árabe de carne moída",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CHARUTO",
+      "exibir": "Charuto",
+      "dica": "Folha de repolho ou uva recheada",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PITA",
+      "exibir": "Pita",
+      "dica": "Pão árabe redondo e achatado",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FATUCHE",
+      "exibir": "Fatuche",
+      "dica": "Salada árabe com pão torrado",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BAKLAVA",
+      "exibir": "Baklava",
+      "dica": "Doce árabe folhado de nozes e mel",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LOKUM",
+      "exibir": "Lokum",
+      "dica": "Doce turco gelatinoso",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PIEROGI",
+      "exibir": "Pierogi",
+      "dica": "Pastel recheado do leste europeu",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GOULASH",
+      "exibir": "Goulash",
+      "dica": "Cozido húngaro de carne e páprica",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CHUCRUTE",
+      "exibir": "Chucrute",
+      "dica": "Repolho fermentado alemão",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SALSICHAO",
+      "exibir": "Salsichão",
+      "dica": "Embutido alemão grande",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PRETZEL",
+      "exibir": "Pretzel",
+      "dica": "Pão trançado alemão salgado",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "STRUDEL",
+      "exibir": "Strudel",
+      "dica": "Folhado de maçã austríaco",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "WAFFLE",
+      "exibir": "Waffle",
+      "dica": "Massa de ferro quadriculada",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CREPE",
+      "exibir": "Crepe",
+      "dica": "Massa fina francesa",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "QUICHE",
+      "exibir": "Quiche",
+      "dica": "Torta francesa de ovos e queijo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FONDUE",
+      "exibir": "Fondue",
+      "dica": "Queijo derretido no pote",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "RACLETE",
+      "exibir": "Raclete",
+      "dica": "Queijo derretido sobre batatas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BRIE",
+      "exibir": "Brie",
+      "dica": "Queijo francês de casca branca",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GORGONZOLA",
+      "exibir": "Gorgonzola",
+      "dica": "Queijo de veios azuis",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PARMESAO",
+      "exibir": "Parmesão",
+      "dica": "Queijo duro ralado na massa",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MUSSARELA",
+      "exibir": "Mussarela",
+      "dica": "Queijo da pizza",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PROVOLONE",
+      "exibir": "Provolone",
+      "dica": "Queijo defumado do churrasco",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CHEDDAR",
+      "exibir": "Cheddar",
+      "dica": "Queijo laranja do hambúrguer",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "RICOTA",
+      "exibir": "Ricota",
+      "dica": "Queijo fresco e macio",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "COTTAGE",
+      "exibir": "Cottage",
+      "dica": "Queijo granulado",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "REQUEIJAO",
+      "exibir": "Requeijão",
+      "dica": "Creme de queijo de pote",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "COALHO",
+      "exibir": "Coalho",
+      "dica": "Queijo que vai na brasa",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CATUPIRY",
+      "exibir": "Catupiry",
+      "dica": "Requeijão cremoso famoso nos salgados",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "NATA",
+      "exibir": "Nata",
+      "dica": "Gordura que sobe no leite",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "KEFIR",
+      "exibir": "Kefir",
+      "dica": "Leite fermentado probiótico",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LEITELHO",
+      "exibir": "Leitelho",
+      "dica": "Líquido que sobra da manteiga",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CONDENSADO",
+      "exibir": "Condensado",
+      "dica": "Leite doce em lata",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "DOCE",
+      "exibir": "Doce",
+      "dica": "Sabor oposto ao salgado",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SALGADO",
+      "exibir": "Salgado",
+      "dica": "Oposto ao doce",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "AZEDO",
+      "exibir": "Azedo",
+      "dica": "Sabor do limão",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "AMARGO",
+      "exibir": "Amargo",
+      "dica": "Sabor do jiló e do café sem açúcar",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PICANTE",
+      "exibir": "Picante",
+      "dica": "Sabor da pimenta",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "UMAMI",
+      "exibir": "Umami",
+      "dica": "Quinto gosto básico",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SABOR",
+      "exibir": "Sabor",
+      "dica": "Gosto do alimento",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "AROMA",
+      "exibir": "Aroma",
+      "dica": "Perfume da comida",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TEXTURA",
+      "exibir": "Textura",
+      "dica": "Sensação do alimento na boca",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CROCANTE",
+      "exibir": "Crocante",
+      "dica": "Que estala ao morder",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CREMOSO",
+      "exibir": "Cremoso",
+      "dica": "Macio e untuoso",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SUCULENTO",
+      "exibir": "Suculento",
+      "dica": "Cheio de caldo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MACIO",
+      "exibir": "Macio",
+      "dica": "Fácil de mastigar",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CAPRESE",
+      "exibir": "Caprese",
+      "dica": "Salada de tomate, mussarela e manjericão",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CAESAR",
+      "exibir": "Caesar",
+      "dica": "Salada de alface e croutons",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CROUTON",
+      "exibir": "Crouton",
+      "dica": "Cubo de pão torrado da salada",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TOSTEX",
+      "exibir": "Tostex",
+      "dica": "Sanduíche prensado de queijo e presunto",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MISTO",
+      "exibir": "Misto",
+      "dica": "Sanduíche quente de queijo e presunto",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "HOTDOG",
+      "exibir": "Hotdog",
+      "dica": "Cachorro-quente em inglês",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BISNAGA",
+      "exibir": "Bisnaga",
+      "dica": "Pão comprido para sanduíches",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CIABATTA",
+      "exibir": "Ciabatta",
+      "dica": "Pão italiano de miolo aberto",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FOCACCIA",
+      "exibir": "Focaccia",
+      "dica": "Pão italiano achatado e azeitado",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BAGEL",
+      "exibir": "Bagel",
+      "dica": "Pão em forma de anel",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PANINO",
+      "exibir": "Panino",
+      "dica": "Sanduíche italiano",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "INTEGRAL",
+      "exibir": "Integral",
+      "dica": "Pão ou arroz com fibras",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BROA",
+      "exibir": "Broa",
+      "dica": "Pão de milho",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SONHO",
+      "exibir": "Sonho",
+      "dica": "Massa frita recheada de creme",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ROSCA",
+      "exibir": "Rosca",
+      "dica": "Pão doce em forma de anel",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CUCA",
+      "exibir": "Cuca",
+      "dica": "Bolo alemão com farofa doce",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "STREUSEL",
+      "exibir": "Streusel",
+      "dica": "Farofa doce dos bolos alemães",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FATIA",
+      "exibir": "Fatia",
+      "dica": "Pedaço de bolo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "COBERTURA",
+      "exibir": "Cobertura",
+      "dica": "Parte de cima do bolo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "RECHEIO",
+      "exibir": "Recheio",
+      "dica": "Interior de bolos e tortas",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "GLACE",
+      "exibir": "Glacê",
+      "dica": "Cobertura branca de açúcar",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CALDA",
+      "exibir": "Calda",
+      "dica": "Líquido doce que cobre sobremesas",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MERENGUE",
+      "exibir": "Merengue",
+      "dica": "Claras batidas com açúcar assadas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SUSPIRO",
+      "exibir": "Suspiro",
+      "dica": "Doce de claras leve e crocante",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MARZIPA",
+      "exibir": "Marzipã",
+      "dica": "Doce de amêndoas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FUDGE",
+      "exibir": "Fudge",
+      "dica": "Doce macio de chocolate",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BROWNIE",
+      "exibir": "Brownie",
+      "dica": "Bolo denso de chocolate",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "COOKIE",
+      "exibir": "Cookie",
+      "dica": "Biscoito americano com gotas",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MUFFIN",
+      "exibir": "Muffin",
+      "dica": "Bolinho individual de forminha",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CUPCAKE",
+      "exibir": "Cupcake",
+      "dica": "Bolinho com cobertura bem decorada",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "DONUT",
+      "exibir": "Donut",
+      "dica": "Rosquinha frita com cobertura",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CHEESECAKE",
+      "exibir": "Cheesecake",
+      "dica": "Torta de queijo cremoso",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TORTINHA",
+      "exibir": "Tortinha",
+      "dica": "Doce pequeno de massa",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MOUSSE",
+      "exibir": "Mousse",
+      "dica": "Sobremesa aerada de chocolate ou maracujá",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PAVE",
+      "exibir": "Pavê",
+      "dica": "Sobremesa de camadas e biscoito",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MANJAR",
+      "exibir": "Manjar",
+      "dica": "Pudim branco de coco",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FLA",
+      "exibir": "Flã",
+      "dica": "Sobremesa de ovos e calda",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SORVETERIA",
+      "exibir": "Sorveteria",
+      "dica": "Loja de gelados",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PICOLE",
+      "exibir": "Picolé",
+      "dica": "Gelado no palito",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SUNDAE",
+      "exibir": "Sundae",
+      "dica": "Sorvete com calda e cobertura",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GELATO",
+      "exibir": "Gelato",
+      "dica": "Sorvete italiano artesanal",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MILKSHAKE",
+      "exibir": "Milkshake",
+      "dica": "Bebida gelada de sorvete e leite",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SMOOTHIE",
+      "exibir": "Smoothie",
+      "dica": "Bebida gelada de frutas batidas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "VITAMINA",
+      "exibir": "Vitamina",
+      "dica": "Bebida de fruta batida com leite",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "REFRESCO",
+      "exibir": "Refresco",
+      "dica": "Bebida gelada e doce",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SODA",
+      "exibir": "Soda",
+      "dica": "Bebida com gás",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TONICA",
+      "exibir": "Tônica",
+      "dica": "Água com gás e quinino",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GASOSA",
+      "exibir": "Gasosa",
+      "dica": "Água efervescente",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MATE",
+      "exibir": "Mate",
+      "dica": "Chá gelado da praia",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CHIMARRAO",
+      "exibir": "Chimarrão",
+      "dica": "Mate quente de roda gaúcha",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TERERE",
+      "exibir": "Tereré",
+      "dica": "Mate gelado do Mato Grosso do Sul",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CUIA",
+      "exibir": "Cuia",
+      "dica": "Recipiente do chimarrão",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BOMBA",
+      "exibir": "Bomba",
+      "dica": "Canudo metálico do chimarrão",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CAPUCCINO",
+      "exibir": "Capuccino",
+      "dica": "Café com leite espumado e canela",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ESPRESSO",
+      "exibir": "Espresso",
+      "dica": "Café curto e forte",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CAFEZINHO",
+      "exibir": "Cafezinho",
+      "dica": "Dose pequena de café coado",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "BULE",
+      "exibir": "Bule",
+      "dica": "Jarra de servir chá ou café",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MOEDOR",
+      "exibir": "Moedor",
+      "dica": "Triturador de grãos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CHOPE",
+      "exibir": "Chope",
+      "dica": "Cerveja gelada de barril",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "LUPULO",
+      "exibir": "Lúpulo",
+      "dica": "Planta amarga da cerveja",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MALTE",
+      "exibir": "Malte",
+      "dica": "Cevada germinada",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ESPUMANTE",
+      "exibir": "Espumante",
+      "dica": "Vinho com borbulhas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CHAMPANHE",
+      "exibir": "Champanhe",
+      "dica": "Espumante francês",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SIDRA",
+      "exibir": "Sidra",
+      "dica": "Bebida fermentada de maçã",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LICOR",
+      "exibir": "Licor",
+      "dica": "Bebida doce e alcoólica",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "VODCA",
+      "exibir": "Vodca",
+      "dica": "Destilado russo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "UISQUE",
+      "exibir": "Uísque",
+      "dica": "Destilado envelhecido em barril",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TEQUILA",
+      "exibir": "Tequila",
+      "dica": "Destilado mexicano de agave",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "RUM",
+      "exibir": "Rum",
+      "dica": "Destilado de cana do Caribe",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CONHAQUE",
+      "exibir": "Conhaque",
+      "dica": "Destilado de uva envelhecido",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SANGRIA",
+      "exibir": "Sangria",
+      "dica": "Vinho com frutas picadas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MOJITO",
+      "exibir": "Mojito",
+      "dica": "Drinque de hortelã e limão",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "COQUETEL",
+      "exibir": "Coquetel",
+      "dica": "Mistura de bebidas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "DRINQUE",
+      "exibir": "Drinque",
+      "dica": "Bebida de bar",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "GELO",
+      "exibir": "Gelo",
+      "dica": "Cubos para resfriar a bebida",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CANUDO",
+      "exibir": "Canudo",
+      "dica": "Tubo para sugar a bebida",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "GARRAFA",
+      "exibir": "Garrafa",
+      "dica": "Recipiente do vinho",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TACA",
+      "exibir": "Taça",
+      "dica": "Copo de pé do vinho",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CALICE",
+      "exibir": "Cálice",
+      "dica": "Copo de pé pequeno",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CANECA",
+      "exibir": "Caneca",
+      "dica": "Copo grande com alça",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PIRES",
+      "exibir": "Pires",
+      "dica": "Pratinho sob a xícara",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "BANDEJA",
+      "exibir": "Bandeja",
+      "dica": "Peça plana para carregar pratos",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TRAVESSA",
+      "exibir": "Travessa",
+      "dica": "Prato fundo de servir",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TERRINA",
+      "exibir": "Terrina",
+      "dica": "Vasilha de sopas e patês",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MOLHEIRA",
+      "exibir": "Molheira",
+      "dica": "Recipiente do molho à mesa",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SALEIRO",
+      "exibir": "Saleiro",
+      "dica": "Recipiente do sal",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "GUARDANAPO",
+      "exibir": "Guardanapo",
+      "dica": "Papel ou pano para limpar a boca",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TOALHA",
+      "exibir": "Toalha",
+      "dica": "Cobre a mesa",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TALHERES",
+      "exibir": "Talheres",
+      "dica": "Garfo, faca e colher",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PALITO",
+      "exibir": "Palito",
+      "dica": "Limpa os dentes",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "HASHI",
+      "exibir": "Hashi",
+      "dica": "Par de palitos japoneses",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ESPETINHO",
+      "exibir": "Espetinho",
+      "dica": "Carne no palito",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ESCUMADEIRA",
+      "exibir": "Escumadeira",
+      "dica": "Concha furada de tirar a espuma",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "COADOR",
+      "exibir": "Coador",
+      "dica": "Separa o café do pó",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PROCESSADOR",
+      "exibir": "Processador",
+      "dica": "Pica e tritura alimentos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MIXER",
+      "exibir": "Mixer",
+      "dica": "Batedor de mão elétrico",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FOUET",
+      "exibir": "Fouet",
+      "dica": "Batedor de arame manual",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TABUA",
+      "exibir": "Tábua",
+      "dica": "Superfície de cortar alimentos",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CUTELO",
+      "exibir": "Cutelo",
+      "dica": "Faca grande de açougueiro",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "DESCASCADOR",
+      "exibir": "Descascador",
+      "dica": "Retira a casca dos legumes",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SOCADOR",
+      "exibir": "Socador",
+      "dica": "Amassa alho e temperos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ASSADEIRA",
+      "exibir": "Assadeira",
+      "dica": "Bandeja de forno",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CACAROLA",
+      "exibir": "Caçarola",
+      "dica": "Panela larga com cabo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CALDEIRAO",
+      "exibir": "Caldeirão",
+      "dica": "Panela grande e funda",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "WOK",
+      "exibir": "Wok",
+      "dica": "Frigideira côncava oriental",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FREEZER",
+      "exibir": "Freezer",
+      "dica": "Congela alimentos",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "COOKTOP",
+      "exibir": "Cooktop",
+      "dica": "Fogão embutido de bancada",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "EXAUSTOR",
+      "exibir": "Exaustor",
+      "dica": "Tira a fumaça da cozinha",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PIA",
+      "exibir": "Pia",
+      "dica": "Onde se lava a louça",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TORNEIRA",
+      "exibir": "Torneira",
+      "dica": "Libera água",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "LOUCA",
+      "exibir": "Louça",
+      "dica": "Pratos e copos",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "DETERGENTE",
+      "exibir": "Detergente",
+      "dica": "Lava a gordura da louça",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ESPONJA",
+      "exibir": "Esponja",
+      "dica": "Esfrega a panela",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ESCORREDOR",
+      "exibir": "Escorredor",
+      "dica": "Seca a louça lavada",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LIXEIRA",
+      "exibir": "Lixeira",
+      "dica": "Recipiente do lixo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "DESPENSA",
+      "exibir": "Despensa",
+      "dica": "Armário de mantimentos",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ARMARIO",
+      "exibir": "Armário",
+      "dica": "Guarda panelas e mantimentos",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "GAVETA",
+      "exibir": "Gaveta",
+      "dica": "Guarda talheres",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CUMBUCA",
+      "exibir": "Cumbuca",
+      "dica": "Tigela pequena",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MARMITA",
+      "exibir": "Marmita",
+      "dica": "Comida embalada para levar",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "LANCHEIRA",
+      "exibir": "Lancheira",
+      "dica": "Bolsa da merenda",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PIQUENIQUE",
+      "exibir": "Piquenique",
+      "dica": "Refeição ao ar livre sobre a toalha",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BANQUETE",
+      "exibir": "Banquete",
+      "dica": "Refeição farta e festiva",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BUFFET",
+      "exibir": "Buffet",
+      "dica": "Mesa de comida à vontade",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "RODIZIO",
+      "exibir": "Rodízio",
+      "dica": "Serviço contínuo de pedaços de carne",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "QUILO",
+      "exibir": "Quilo",
+      "dica": "Restaurante que cobra pelo peso",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "BISTRO",
+      "exibir": "Bistrô",
+      "dica": "Restaurante francês pequeno",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LANCHONETE",
+      "exibir": "Lanchonete",
+      "dica": "Casa de sanduíches rápidos",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BOTECO",
+      "exibir": "Boteco",
+      "dica": "Bar simples de petiscos",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PETISCO",
+      "exibir": "Petisco",
+      "dica": "Comidinha de bar",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "APERITIVO",
+      "exibir": "Aperitivo",
+      "dica": "Beliscos antes da refeição",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ENTRADA",
+      "exibir": "Entrada",
+      "dica": "Prato inicial da refeição",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PRINCIPAL",
+      "exibir": "Principal",
+      "dica": "Prato maior do cardápio",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "GARCONETE",
+      "exibir": "Garçonete",
+      "dica": "Atende as mesas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MAITRE",
+      "exibir": "Maître",
+      "dica": "Chefe de salão",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SOMMELIER",
+      "exibir": "Sommelier",
+      "dica": "Especialista em vinhos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CONFEITEIRO",
+      "exibir": "Confeiteiro",
+      "dica": "Especialista em doces",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PADEIRO",
+      "exibir": "Padeiro",
+      "dica": "Faz pão de madrugada",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ACOUGUEIRO",
+      "exibir": "Açougueiro",
+      "dica": "Corta carnes",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "QUITANDEIRO",
+      "exibir": "Quitandeiro",
+      "dica": "Vende frutas e verduras",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BARISTA",
+      "exibir": "Barista",
+      "dica": "Profissional do café",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GOURMET",
+      "exibir": "Gourmet",
+      "dica": "Refinado e requintado em comida",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "GULOSO",
+      "exibir": "Guloso",
+      "dica": "Quem adora comer",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "FAMINTO",
+      "exibir": "Faminto",
+      "dica": "Com muita fome",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SACIADO",
+      "exibir": "Saciado",
+      "dica": "Sem mais fome",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "DIETA",
+      "exibir": "Dieta",
+      "dica": "Controle do que se come",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "VEGANO",
+      "exibir": "Vegano",
+      "dica": "Não come nada de origem animal",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "VEGETARIANO",
+      "exibir": "Vegetariano",
+      "dica": "Não come carne",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CRU",
+      "exibir": "Cru",
+      "dica": "Sem cozimento",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "COZIDO",
+      "exibir": "Cozido",
+      "dica": "Preparado em água fervente",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ASSADO",
+      "exibir": "Assado",
+      "dica": "Preparado no forno",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "FRITO",
+      "exibir": "Frito",
+      "dica": "Preparado no óleo quente",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "REFOGADO",
+      "exibir": "Refogado",
+      "dica": "Cebola e alho dourados no óleo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "FERVURA",
+      "exibir": "Fervura",
+      "dica": "Estado da água borbulhando",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "COZIMENTO",
+      "exibir": "Cozimento",
+      "dica": "Tempo no fogo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PONTO",
+      "exibir": "Ponto",
+      "dica": "Grau de cozimento da carne",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PORCAO",
+      "exibir": "Porção",
+      "dica": "Quantidade servida",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MEDIDA",
+      "exibir": "Medida",
+      "dica": "Xícara ou colher que mede ingredientes",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PITADA",
+      "exibir": "Pitada",
+      "dica": "Pouquinho de sal entre dois dedos",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "GOTA",
+      "exibir": "Gota",
+      "dica": "Menor quantidade de líquido",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PICAR",
+      "exibir": "Picar",
+      "dica": "Cortar em pedaços miúdos",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "RALAR",
+      "exibir": "Ralar",
+      "dica": "Desfiar no ralador",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "AMASSAR",
+      "exibir": "Amassar",
+      "dica": "Esmagar um alimento",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MISTURAR",
+      "exibir": "Misturar",
+      "dica": "Juntar ingredientes",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "BATER",
+      "exibir": "Bater",
+      "dica": "Agitar com batedeira",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SOVAR",
+      "exibir": "Sovar",
+      "dica": "Trabalhar a massa do pão com as mãos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GRATINADO",
+      "exibir": "Gratinado",
+      "dica": "Com crosta dourada no forno",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ESCORRER",
+      "exibir": "Escorrer",
+      "dica": "Tirar o líquido de uma massa",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "DESCASCAR",
+      "exibir": "Descascar",
+      "dica": "Tirar a casca da fruta",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TEMPERAR",
+      "exibir": "Temperar",
+      "dica": "Dar sabor ao prato",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SALGAR",
+      "exibir": "Salgar",
+      "dica": "Pôr sal na comida",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ADOCAR",
+      "exibir": "Adoçar",
+      "dica": "Pôr açúcar no café",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PROVAR",
+      "exibir": "Provar",
+      "dica": "Experimentar o tempero",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SERVIR",
+      "exibir": "Servir",
+      "dica": "Pôr a comida na mesa",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "BANHOMARIA",
+      "exibir": "Banhomaria",
+      "dica": "Cozimento em água quente indireto",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BRASEAR",
+      "exibir": "Brasear",
+      "dica": "Cozinhar lentamente em tacho tampado",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BLANQUEAR",
+      "exibir": "Blanquear",
+      "dica": "Escaldar rapidamente em água fervente",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CONFITAR",
+      "exibir": "Confitar",
+      "dica": "Cozinhar lentamente na própria gordura",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "POCHE",
+      "exibir": "Pochê",
+      "dica": "Ovo cozido sem casca em água quente",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GEMA",
+      "exibir": "Gema",
+      "dica": "Parte amarela do ovo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CLARA",
+      "exibir": "Clara",
+      "dica": "Parte transparente do ovo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CASCA",
+      "exibir": "Casca",
+      "dica": "Cobertura externa do ovo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TUTANO",
+      "exibir": "Tutano",
+      "dica": "Miolo do osso",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GELADO",
+      "exibir": "Gelado",
+      "dica": "Muito frio",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "GELEIA",
+      "exibir": "Geleia",
+      "dica": "Doce de fruta para pão",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "COMPOTA",
+      "exibir": "Compota",
+      "dica": "Fruta conservada em calda",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MELADO",
+      "exibir": "Melado",
+      "dica": "Caldo grosso de cana",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "RAPADURINHA",
+      "exibir": "Rapadurinha",
+      "dica": "Doce de cana em tablete",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MASCAVO",
+      "exibir": "Mascavo",
+      "dica": "Açúcar escuro e úmido",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ADOCANTE",
+      "exibir": "Adoçante",
+      "dica": "Substituto do açúcar",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ESTEVIA",
+      "exibir": "Estévia",
+      "dica": "Planta adoçante",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SACAROSE",
+      "exibir": "Sacarose",
+      "dica": "Nome químico do açúcar de mesa",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TEMPEROS",
+      "exibir": "Temperos",
+      "dica": "Ervas e especiarias",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SAZON",
+      "exibir": "Sazon",
+      "dica": "Tempero em pó de caldo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "COLORAU",
+      "exibir": "Colorau",
+      "dica": "Pó vermelho que tinge o arroz",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "URUCUM",
+      "exibir": "Urucum",
+      "dica": "Semente que dá cor ao tempero",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MALAGUETA",
+      "exibir": "Malagueta",
+      "dica": "Pimenta pequena e ardida",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "JALAPENO",
+      "exibir": "Jalapeño",
+      "dica": "Pimenta mexicana verde",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TABASCO",
+      "exibir": "Tabasco",
+      "dica": "Molho de pimenta famoso",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "RABANO",
+      "exibir": "Rábano",
+      "dica": "Raiz picante parente do wasabi",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CALDEIRADA",
+      "exibir": "Caldeirada",
+      "dica": "Cozido de peixes e mariscos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MINESTRONE",
+      "exibir": "Minestrone",
+      "dica": "Sopa italiana de legumes",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CANJA",
+      "exibir": "Canja",
+      "dica": "Sopa de galinha e arroz",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CONSOME",
+      "exibir": "Consomê",
+      "dica": "Caldo claro e coado",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TROPEIRO",
+      "exibir": "Tropeiro",
+      "dica": "Feijão com farinha, ovos e torresmo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "VIRADO",
+      "exibir": "Virado",
+      "dica": "À paulista, prato de feijão com ovo e linguiça",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GALINHADA",
+      "exibir": "Galinhada",
+      "dica": "Arroz com frango e açafrão",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CARRETEIRO",
+      "exibir": "Carreteiro",
+      "dica": "Arroz com charque",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CHARQUE",
+      "exibir": "Charque",
+      "dica": "Carne salgada e seca",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "JABA",
+      "exibir": "Jabá",
+      "dica": "Carne seca em tiras",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CURAU",
+      "exibir": "Curau",
+      "dica": "Doce cremoso de milho verde",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CARTOLA",
+      "exibir": "Cartola",
+      "dica": "Sobremesa pernambucana de banana frita e queijo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CAPIXABA",
+      "exibir": "Capixaba",
+      "dica": "Moqueca do Espírito Santo, sem dendê",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BARREADO",
+      "exibir": "Barreado",
+      "dica": "Cozido paranaense feito em panela de barro",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PINHAO",
+      "exibir": "Pinhão",
+      "dica": "Semente da araucária cozida no inverno",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MARRECO",
+      "exibir": "Marreco",
+      "dica": "Ave recheada do Sul",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CAMBUCI",
+      "exibir": "Cambuci",
+      "dica": "Fruta paulista rara e ácida",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "QUITANDA",
+      "exibir": "Quitanda",
+      "dica": "Loja de frutas e verduras",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MERCEARIA",
+      "exibir": "Mercearia",
+      "dica": "Pequeno comércio de mantimentos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CARRINHO",
+      "exibir": "Carrinho",
+      "dica": "Veículo das compras",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "LISTA",
+      "exibir": "Lista",
+      "dica": "De compras, planejamento do mercado",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "VALIDADE",
+      "exibir": "Validade",
+      "dica": "Data limite do produto",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "EMBALAGEM",
+      "exibir": "Embalagem",
+      "dica": "Envoltório do produto",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ROTULO",
+      "exibir": "Rótulo",
+      "dica": "Etiqueta com informações",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ORGANICO",
+      "exibir": "Orgânico",
+      "dica": "Cultivado sem agrotóxico",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "FRESCO",
+      "exibir": "Fresco",
+      "dica": "Recém-colhido",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MADURO",
+      "exibir": "Maduro",
+      "dica": "No ponto de comer",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "VERDE",
+      "exibir": "Verde",
+      "dica": "Fruta que ainda não amadureceu",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PODRE",
+      "exibir": "Podre",
+      "dica": "Estragado",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ESTRAGAR",
+      "exibir": "Estragar",
+      "dica": "Perder a qualidade",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CONSERVA",
+      "exibir": "Conserva",
+      "dica": "Alimento guardado em vinagre ou sal",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ENLATADO",
+      "exibir": "Enlatado",
+      "dica": "Alimento guardado em lata",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CONGELADO",
+      "exibir": "Congelado",
+      "dica": "Guardado no freezer",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "DESIDRATADO",
+      "exibir": "Desidratado",
+      "dica": "Sem água, como a banana-passa",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PAOZINHO",
+      "exibir": "Pãozinho",
+      "dica": "Pão francês da padaria",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "LANCHINHO",
+      "exibir": "Lanchinho",
+      "dica": "Refeição leve entre as principais",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CEIA",
+      "exibir": "Ceia",
+      "dica": "Refeição noturna de Natal",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "BUFE",
+      "exibir": "Bufê",
+      "dica": "Mesa de comidas variadas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "REFEICAO",
+      "exibir": "Refeição",
+      "dica": "Momento de comer",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MENU",
+      "exibir": "Menu",
+      "dica": "Cardápio em francês",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PEDIDO",
+      "exibir": "Pedido",
+      "dica": "O que o cliente solicita ao garçom",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CONTA",
+      "exibir": "Conta",
+      "dica": "O que se paga ao fim da refeição",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "RESERVA",
+      "exibir": "Reserva",
+      "dica": "Mesa guardada para o cliente",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BALCAO",
+      "exibir": "Balcão",
+      "dica": "Local de atender e comer em pé",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "COZINHAR",
+      "exibir": "Cozinhar",
+      "dica": "Preparar a comida",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PREPARO",
+      "exibir": "Preparo",
+      "dica": "Modo de fazer um prato",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "INGREDIENTE",
+      "exibir": "Ingrediente",
+      "dica": "Item da receita",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MANTIMENTO",
+      "exibir": "Mantimento",
+      "dica": "Alimento guardado em casa",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ESTOQUE",
+      "exibir": "Estoque",
+      "dica": "Reserva de alimentos",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "LATA",
+      "exibir": "Lata",
+      "dica": "Embalagem de milho e ervilha",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "POTE",
+      "exibir": "Pote",
+      "dica": "Recipiente com tampa",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SACOLA",
+      "exibir": "Sacola",
+      "dica": "Leva as compras",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CESTA",
+      "exibir": "Cesta",
+      "dica": "Recipiente trançado de frutas",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CAIXA",
+      "exibir": "Caixa",
+      "dica": "Embalagem de papelão",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PACOTE",
+      "exibir": "Pacote",
+      "dica": "Embalagem de macarrão",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "DUZIA",
+      "exibir": "Dúzia",
+      "dica": "Doze unidades",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "METADE",
+      "exibir": "Metade",
+      "dica": "Meio de um bolo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "INTEIRO",
+      "exibir": "Inteiro",
+      "dica": "Sem cortes",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PEDACO",
+      "exibir": "Pedaço",
+      "dica": "Parte de um alimento",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MIGALHA",
+      "exibir": "Migalha",
+      "dica": "Pedacinho de pão",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "FARELO",
+      "exibir": "Farelo",
+      "dica": "Resto de biscoito",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CAROCO",
+      "exibir": "Caroço",
+      "dica": "Semente dura da fruta",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SEMENTE",
+      "exibir": "Semente",
+      "dica": "Parte dura de frutas",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TALO",
+      "exibir": "Talo",
+      "dica": "Haste de legumes",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "FOLHA",
+      "exibir": "Folha",
+      "dica": "Parte verde da alface",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "RAIZ",
+      "exibir": "Raiz",
+      "dica": "Parte que cresce na terra",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "BULBO",
+      "exibir": "Bulbo",
+      "dica": "Parte da cebola e do alho",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "DENTE",
+      "exibir": "Dente",
+      "dica": "De alho, cada gomo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "GOMO",
+      "exibir": "Gomo",
+      "dica": "Parte da laranja",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "POLPA",
+      "exibir": "Polpa",
+      "dica": "Parte macia da fruta",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BAGACO",
+      "exibir": "Bagaço",
+      "dica": "Resto fibroso da fruta espremida",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ESPREMER",
+      "exibir": "Espremer",
+      "dica": "Tirar o suco",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TORANJA",
+      "exibir": "Toranja",
+      "dica": "Cítrico grande e amargo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "POMELO",
+      "exibir": "Pomelo",
+      "dica": "Cítrico grande e amargo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CAQUI",
+      "exibir": "Caqui",
+      "dica": "Fruta alaranjada e macia",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "NESPERA",
+      "exibir": "Nêspera",
+      "dica": "Fruta amarela do outono",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "JENIPAPO",
+      "exibir": "Jenipapo",
+      "dica": "Fruta escura do licor nordestino",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GRUMIXAMA",
+      "exibir": "Grumixama",
+      "dica": "Fruta roxa da Mata Atlântica",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ARACA",
+      "exibir": "Araçá",
+      "dica": "Fruta parente da goiaba",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BACABA",
+      "exibir": "Bacaba",
+      "dica": "Fruto de palmeira da Amazônia",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TUCUMA",
+      "exibir": "Tucumã",
+      "dica": "Fruto de palmeira amazônica no pão",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CAMU",
+      "exibir": "Camu",
+      "dica": "Fruta amazônica rica em vitamina C",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PISTACHE",
+      "exibir": "Pistache",
+      "dica": "Semente verde de sorvete",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "AVELA",
+      "exibir": "Avelã",
+      "dica": "Semente do creme de chocolate",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MACADAMIA",
+      "exibir": "Macadâmia",
+      "dica": "Noz de origem australiana",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "NOZES",
+      "exibir": "Nozes",
+      "dica": "Frutos secos do panetone",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "AMENDOAS",
+      "exibir": "Amêndoas",
+      "dica": "Frutos secos do marzipã",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "RALADO",
+      "exibir": "Ralado",
+      "dica": "Coco em flocos",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "GRANULADO",
+      "exibir": "Granulado",
+      "dica": "Chocolate para cobrir brigadeiro",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CONFETE",
+      "exibir": "Confete",
+      "dica": "Bolinhas coloridas de doces",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "GLITTER",
+      "exibir": "Glitter",
+      "dica": "Brilho comestível de decoração",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CORANTE",
+      "exibir": "Corante",
+      "dica": "Dá cor aos alimentos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ESSENCIA",
+      "exibir": "Essência",
+      "dica": "Aroma concentrado",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FUMACA",
+      "exibir": "Fumaça",
+      "dica": "Sai da panela quente",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "VAPOR",
+      "exibir": "Vapor",
+      "dica": "Sai da panela de arroz",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ESPUMA",
+      "exibir": "Espuma",
+      "dica": "Cobre o cappuccino",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BORBULHA",
+      "exibir": "Borbulha",
+      "dica": "Bolinha do refrigerante",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PAPA",
+      "exibir": "Papa",
+      "dica": "Comida pastosa de bebê",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CHIPS",
+      "exibir": "Chips",
+      "dica": "Fatias de batata crocantes",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SALGADINHO",
+      "exibir": "Salgadinho",
+      "dica": "Petisco de pacote",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PIPOQUEIRO",
+      "exibir": "Pipoqueiro",
+      "dica": "Quem vende milho estourado",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CHURROS",
+      "exibir": "Churros",
+      "dica": "Massa frita com doce de leite",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CHURRO",
+      "exibir": "Churro",
+      "dica": "Doce frito e comprido",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "QUINDAO",
+      "exibir": "Quindão",
+      "dica": "Doce amarelo de gemas e coco",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ROSQUINHA",
+      "exibir": "Rosquinha",
+      "dica": "Biscoito em formato de anel",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "WAFER",
+      "exibir": "Wafer",
+      "dica": "Biscoito de camadas e recheio",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "RECHEADO",
+      "exibir": "Recheado",
+      "dica": "Biscoito com creme",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BARRA",
+      "exibir": "Barra",
+      "dica": "De chocolate, tablete",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "BOMBONS",
+      "exibir": "Bombons",
+      "dica": "Chocolates individuais",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TRUFAS",
+      "exibir": "Trufas",
+      "dica": "Bombons de ganache",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ALFAJOR",
+      "exibir": "Alfajor",
+      "dica": "Doce argentino de doce de leite",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "EMPANADA",
+      "exibir": "Empanada",
+      "dica": "Salgado argentino de forno",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CHORIPAN",
+      "exibir": "Choripán",
+      "dica": "Sanduíche argentino de linguiça",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ASADO",
+      "exibir": "Asado",
+      "dica": "Churrasco argentino",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PISCO",
+      "exibir": "Pisco",
+      "dica": "Destilado peruano de uva",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "AREPA",
+      "exibir": "Arepa",
+      "dica": "Pão de milho venezuelano",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CARIOCA",
+      "exibir": "Carioca",
+      "dica": "Feijão de caldo claro",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "FRADINHO",
+      "exibir": "Fradinho",
+      "dica": "Feijão do acarajé",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GUISADO",
+      "exibir": "Guisado",
+      "dica": "Carne cozida com molho",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ENSOPADO",
+      "exibir": "Ensopado",
+      "dica": "Cozido com caldo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ESTUFADO",
+      "exibir": "Estufado",
+      "dica": "Carne cozida lentamente",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LOMBINHO",
+      "exibir": "Lombinho",
+      "dica": "Corte de porco macio",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CALABRESA",
+      "exibir": "Calabresa",
+      "dica": "Linguiça defumada da pizza",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PAIO",
+      "exibir": "Paio",
+      "dica": "Embutido curado",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CHOURICO",
+      "exibir": "Chouriço",
+      "dica": "Embutido português de sangue",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MORCELA",
+      "exibir": "Morcela",
+      "dica": "Embutido de sangue",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BIFE",
+      "exibir": "Bife",
+      "dica": "Fatia de carne frita",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MIGNON",
+      "exibir": "Mignon",
+      "dica": "Corte nobre de carne",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ENTRECOT",
+      "exibir": "Entrecot",
+      "dica": "Corte de bife alto",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BISTECA",
+      "exibir": "Bisteca",
+      "dica": "Corte de porco com osso",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "OSSOBUCO",
+      "exibir": "Ossobuco",
+      "dica": "Prato italiano de jarrete",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "OSSO",
+      "exibir": "Osso",
+      "dica": "Parte dura da carne",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "GORDURA",
+      "exibir": "Gordura",
+      "dica": "Parte branca da carne",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SEBO",
+      "exibir": "Sebo",
+      "dica": "Gordura de boi",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "OLIVA",
+      "exibir": "Oliva",
+      "dica": "Fruta do azeite",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "GIRASSOL",
+      "exibir": "Girassol",
+      "dica": "Óleo claro de sementes amarelas",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CANOLA",
+      "exibir": "Canola",
+      "dica": "Óleo claro leve",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GERGELIM",
+      "exibir": "Gergelim",
+      "dica": "Semente de pães e do tahine",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LINHACA",
+      "exibir": "Linhaça",
+      "dica": "Semente rica em ômega",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CHIA",
+      "exibir": "Chia",
+      "dica": "Semente que forma gel na água",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PAPOULA",
+      "exibir": "Papoula",
+      "dica": "Semente dos pães de hambúrguer",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SESAMO",
+      "exibir": "Sésamo",
+      "dica": "Outro nome do gergelim",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MORANGA",
+      "exibir": "Moranga",
+      "dica": "Abóbora redonda do camarão",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "JERIMUM",
+      "exibir": "Jerimum",
+      "dica": "Abóbora no Nordeste",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MACAXEIRA",
+      "exibir": "Macaxeira",
+      "dica": "Mandioca nordestina",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "AIPIM",
+      "exibir": "Aipim",
+      "dica": "Mandioca no Sudeste",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ESPAGUETE",
+      "exibir": "Espaguete",
+      "dica": "Macarrão longo e fino",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PENNE",
+      "exibir": "Penne",
+      "dica": "Macarrão em tubos cortados na diagonal",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FUSILLI",
+      "exibir": "Fusilli",
+      "dica": "Macarrão em espiral",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TALHARIM",
+      "exibir": "Talharim",
+      "dica": "Macarrão achatado e longo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CANELONE",
+      "exibir": "Canelone",
+      "dica": "Massa enrolada com recheio",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CAPELETTI",
+      "exibir": "Capeletti",
+      "dica": "Massinha recheada de sopa",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BOLONHESA",
+      "exibir": "Bolonhesa",
+      "dica": "Molho de carne moída",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CARBONARA",
+      "exibir": "Carbonara",
+      "dica": "Molho de ovos e bacon",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ALFREDO",
+      "exibir": "Alfredo",
+      "dica": "Molho cremoso de queijo e manteiga",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "POMODORO",
+      "exibir": "Pomodoro",
+      "dica": "Molho de tomate italiano",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SUGO",
+      "exibir": "Sugo",
+      "dica": "Molho de tomate, em italiano",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FUNGHI",
+      "exibir": "Funghi",
+      "dica": "Cogumelo, em italiano",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MARGHERITA",
+      "exibir": "Margherita",
+      "dica": "Pizza de tomate, mussarela e manjericão",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CALZONE",
+      "exibir": "Calzone",
+      "dica": "Pizza dobrada ao meio",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PEPPERONI",
+      "exibir": "Pepperoni",
+      "dica": "Salame apimentado da pizza americana",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BORDA",
+      "exibir": "Borda",
+      "dica": "Parte recheada da pizza",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "LENHA",
+      "exibir": "Lenha",
+      "dica": "Combustível do forno de pizza",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "FERMENTAR",
+      "exibir": "Fermentar",
+      "dica": "Crescer a massa",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CRESCER",
+      "exibir": "Crescer",
+      "dica": "Aumentar de volume",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TABULEIRO",
+      "exibir": "Tabuleiro",
+      "dica": "Bandeja do forno",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CONCHINHA",
+      "exibir": "Conchinha",
+      "dica": "Colher pequena de servir",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TALHER",
+      "exibir": "Talher",
+      "dica": "Peça de comer",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TAMPA",
+      "exibir": "Tampa",
+      "dica": "Cobre a panela",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MAMADEIRA",
+      "exibir": "Mamadeira",
+      "dica": "Garrafinha do bebê",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CHUPETA",
+      "exibir": "Chupeta",
+      "dica": "Bico de acalmar o bebê",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BABADOR",
+      "exibir": "Babador",
+      "dica": "Protege a roupa do bebê",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CADEIRAO",
+      "exibir": "Cadeirão",
+      "dica": "Assento alto do bebê à mesa",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MERENDEIRA",
+      "exibir": "Merendeira",
+      "dica": "Quem prepara o lanche escolar",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "RECREIO",
+      "exibir": "Recreio",
+      "dica": "Hora do lanche na escola",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CANTINA",
+      "exibir": "Cantina",
+      "dica": "Lanchonete da escola",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "REPETIR",
+      "exibir": "Repetir",
+      "dica": "Servir-se pela segunda vez",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SABOREAR",
+      "exibir": "Saborear",
+      "dica": "Aproveitar o gosto",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MASTIGAR",
+      "exibir": "Mastigar",
+      "dica": "Triturar com os dentes",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ENGOLIR",
+      "exibir": "Engolir",
+      "dica": "Passar o alimento para o estômago",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BELISCAR",
+      "exibir": "Beliscar",
+      "dica": "Comer aos poucos",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "DEVORAR",
+      "exibir": "Devorar",
+      "dica": "Comer com muita pressa",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "EMPANTURRAR",
+      "exibir": "Empanturrar",
+      "dica": "Comer em excesso",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "JEJUM",
+      "exibir": "Jejum",
+      "dica": "Ficar sem comer",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SEDE",
+      "exibir": "Sede",
+      "dica": "Vontade de beber",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "APETITE",
+      "exibir": "Apetite",
+      "dica": "Vontade de comer",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "GULA",
+      "exibir": "Gula",
+      "dica": "Pecado de comer demais",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FARTURA",
+      "exibir": "Fartura",
+      "dica": "Muita comida",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GOSTOSO",
+      "exibir": "Gostoso",
+      "dica": "Saboroso",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "DELICIA",
+      "exibir": "Delícia",
+      "dica": "Algo muito gostoso",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "INSOSSO",
+      "exibir": "Insosso",
+      "dica": "Sem sal",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ADOCICADO",
+      "exibir": "Adocicado",
+      "dica": "Levemente doce",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "AZEDINHO",
+      "exibir": "Azedinho",
+      "dica": "Levemente ácido",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ACIDO",
+      "exibir": "Ácido",
+      "dica": "Sabor do limão",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PICANCIA",
+      "exibir": "Picância",
+      "dica": "Grau de ardência",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "QUEIMADO",
+      "exibir": "Queimado",
+      "dica": "Passou do ponto",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PASSADO",
+      "exibir": "Passado",
+      "dica": "Carne bem cozida",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CROSTA",
+      "exibir": "Crosta",
+      "dica": "Parte dura do pão",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MIOLO",
+      "exibir": "Miolo",
+      "dica": "Parte macia do pão",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CASQUINHA",
+      "exibir": "Casquinha",
+      "dica": "Cone do sorvete",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CONE",
+      "exibir": "Cone",
+      "dica": "Casquinha do sorvete",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "RASPADINHA",
+      "exibir": "Raspadinha",
+      "dica": "Gelo moído com xarope",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SACOLE",
+      "exibir": "Sacolé",
+      "dica": "Suco congelado em saquinho",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ALGODAO",
+      "exibir": "Algodão",
+      "dica": "Doce de açúcar de feira",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BALA",
+      "exibir": "Bala",
+      "dica": "Doce embalado de mascar ou chupar",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CHICLETE",
+      "exibir": "Chiclete",
+      "dica": "Goma de mascar",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "DROPS",
+      "exibir": "Drops",
+      "dica": "Bala dura e colorida",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "JUJUBA",
+      "exibir": "Jujuba",
+      "dica": "Bala mole e colorida",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MARSHMALLOW",
+      "exibir": "Marshmallow",
+      "dica": "Doce branco e fofo de fogueira",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PASTILHA",
+      "exibir": "Pastilha",
+      "dica": "Bala pequena e redonda",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GOMAS",
+      "exibir": "Gomas",
+      "dica": "Doces de gelatina",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PASCOA",
+      "exibir": "Páscoa",
+      "dica": "Época dos ovos de chocolate",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TORRONE",
+      "exibir": "Torrone",
+      "dica": "Doce italiano de nozes",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SALPICAO",
+      "exibir": "Salpicão",
+      "dica": "Salada de frango, cenoura e maionese",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CAJUZINHO",
+      "exibir": "Cajuzinho",
+      "dica": "Docinho de amendoim em forma de caju",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CASADINHO",
+      "exibir": "Casadinho",
+      "dica": "Biscoito recheado de doce de leite",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "INFUSAO",
+      "exibir": "Infusão",
+      "dica": "Bebida de ervas em água quente",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CAMOMILA",
+      "exibir": "Camomila",
+      "dica": "Chá calmante de flor",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BOLDO",
+      "exibir": "Boldo",
+      "dica": "Chá para o estômago",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ANIS",
+      "exibir": "Anis",
+      "dica": "Semente aromática do chá",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CARDAMOMO",
+      "exibir": "Cardamomo",
+      "dica": "Especiaria perfumada da Índia",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MASALA",
+      "exibir": "Masala",
+      "dica": "Mistura de especiarias indianas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "NAAN",
+      "exibir": "Naan",
+      "dica": "Pão indiano",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SAMOSA",
+      "exibir": "Samosa",
+      "dica": "Pastel indiano triangular",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TANDOORI",
+      "exibir": "Tandoori",
+      "dica": "Frango indiano de forno de barro",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CHUTNEY",
+      "exibir": "Chutney",
+      "dica": "Conserva indiana picante",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "KEBAB",
+      "exibir": "Kebab",
+      "dica": "Espetinho turco",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SHAWARMA",
+      "exibir": "Shawarma",
+      "dica": "Carne fatiada do espeto giratório",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GYROS",
+      "exibir": "Gyros",
+      "dica": "Sanduíche grego de carne fatiada",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TZATZIKI",
+      "exibir": "Tzatziki",
+      "dica": "Molho grego de iogurte e pepino",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MOUSSAKA",
+      "exibir": "Moussaka",
+      "dica": "Prato grego de berinjela e carne",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FETA",
+      "exibir": "Feta",
+      "dica": "Queijo grego salgado",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "DIMSUM",
+      "exibir": "Dimsum",
+      "dica": "Bolinho chinês no vapor",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BAO",
+      "exibir": "Bao",
+      "dica": "Pão chinês fofo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MOCHI",
+      "exibir": "Mochi",
+      "dica": "Doce japonês de arroz",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MIOJO",
+      "exibir": "Miojo",
+      "dica": "Macarrão instantâneo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "NIGIRI",
+      "exibir": "Nigiri",
+      "dica": "Bolinho de arroz com peixe por cima",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "URAMAKI",
+      "exibir": "Uramaki",
+      "dica": "Sushi com arroz por fora",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SUNOMONO",
+      "exibir": "Sunomono",
+      "dica": "Salada japonesa de pepino",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TONKATSU",
+      "exibir": "Tonkatsu",
+      "dica": "Porco empanado japonês",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "OKONOMIYAKI",
+      "exibir": "Okonomiyaki",
+      "dica": "Panqueca japonesa",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MATCHA",
+      "exibir": "Matcha",
+      "dica": "Chá verde em pó japonês",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SAKE",
+      "exibir": "Sakê",
+      "dica": "Bebida japonesa de arroz",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BULGOGI",
+      "exibir": "Bulgogi",
+      "dica": "Carne marinada coreana",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TIKKA",
+      "exibir": "Tikka",
+      "dica": "Prato indiano de frango marinado",
+      "nivel": 3,
+      "ativa": true
     }
   ]
 }

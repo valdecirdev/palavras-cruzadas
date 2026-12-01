@@ -1478,6 +1478,4906 @@
       "dica": "Defendeu o Sol no centro do sistema",
       "nivel": 3,
       "ativa": true
+    },
+    {
+      "resposta": "CIENCIA",
+      "exibir": "Ciência",
+      "dica": "Busca organizada pelo conhecimento",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PESQUISADOR",
+      "exibir": "Pesquisador",
+      "dica": "Quem investiga e estuda",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "METODO",
+      "exibir": "Método",
+      "dica": "Passo a passo do cientista",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "OBSERVACAO",
+      "exibir": "Observação",
+      "dica": "Primeiro passo do método científico",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CONCLUSAO",
+      "exibir": "Conclusão",
+      "dica": "Resultado final da pesquisa",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "DADOS",
+      "exibir": "Dados",
+      "dica": "Informações coletadas no estudo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "GRAFICO",
+      "exibir": "Gráfico",
+      "dica": "Representação visual de números",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MEDIDA",
+      "exibir": "Medida",
+      "dica": "Valor obtido por um instrumento",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "UNIDADE",
+      "exibir": "Unidade",
+      "dica": "Padrão de medida, como o metro",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "METRO",
+      "exibir": "Metro",
+      "dica": "Unidade de comprimento",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "QUILO",
+      "exibir": "Quilo",
+      "dica": "Mil gramas",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "LITRO",
+      "exibir": "Litro",
+      "dica": "Unidade de volume do dia a dia",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SEGUNDO",
+      "exibir": "Segundo",
+      "dica": "Unidade básica de tempo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MINUTO",
+      "exibir": "Minuto",
+      "dica": "Sessenta segundos",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "HORA",
+      "exibir": "Hora",
+      "dica": "Sessenta minutos",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CELSIUS",
+      "exibir": "Celsius",
+      "dica": "Escala de temperatura comum no Brasil",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "KELVIN",
+      "exibir": "Kelvin",
+      "dica": "Escala térmica absoluta",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TEMPERATURA",
+      "exibir": "Temperatura",
+      "dica": "Grau de calor de um corpo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "FEBRE",
+      "exibir": "Febre",
+      "dica": "Aumento da temperatura do corpo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TERMOSTATO",
+      "exibir": "Termostato",
+      "dica": "Controla a temperatura",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FERVURA",
+      "exibir": "Fervura",
+      "dica": "Quando a água borbulha a 100 graus",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "NEVOA",
+      "exibir": "Névoa",
+      "dica": "Gotículas suspensas rente ao chão",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ORVALHO",
+      "exibir": "Orvalho",
+      "dica": "Gotas de água nas plantas pela manhã",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "NEVE",
+      "exibir": "Neve",
+      "dica": "Cristais de gelo que caem do céu",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "GRANIZO",
+      "exibir": "Granizo",
+      "dica": "Pedras de gelo da chuva",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "GEADA",
+      "exibir": "Geada",
+      "dica": "Gelo fino sobre a superfície no frio",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "RELAMPAGO",
+      "exibir": "Relâmpago",
+      "dica": "Clarão da descarga elétrica",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TEMPESTADE",
+      "exibir": "Tempestade",
+      "dica": "Chuva forte com trovões",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "FURACAO",
+      "exibir": "Furacão",
+      "dica": "Ciclone tropical violento",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TORNADO",
+      "exibir": "Tornado",
+      "dica": "Funil de vento destruidor",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "VENTO",
+      "exibir": "Vento",
+      "dica": "Ar em movimento",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "BRISA",
+      "exibir": "Brisa",
+      "dica": "Vento suave",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "BAROMETRO",
+      "exibir": "Barômetro",
+      "dica": "Mede a pressão do ar",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ANEMOMETRO",
+      "exibir": "Anemômetro",
+      "dica": "Mede a velocidade do vento",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PLUVIOMETRO",
+      "exibir": "Pluviômetro",
+      "dica": "Mede a quantidade de chuva",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PREVISAO",
+      "exibir": "Previsão",
+      "dica": "Anúncio do tempo de amanhã",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SOLSTICIO",
+      "exibir": "Solstício",
+      "dica": "Dia mais longo ou mais curto do ano",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "EQUINOCIO",
+      "exibir": "Equinócio",
+      "dica": "Dia e noite com a mesma duração",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ROTACAO",
+      "exibir": "Rotação",
+      "dica": "Giro da Terra em torno do próprio eixo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TRANSLACAO",
+      "exibir": "Translação",
+      "dica": "Volta da Terra ao redor do Sol",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "EIXO",
+      "exibir": "Eixo",
+      "dica": "Linha imaginária da rotação",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "POLO",
+      "exibir": "Polo",
+      "dica": "Extremidade da Terra, norte ou sul",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "EQUADOR",
+      "exibir": "Equador",
+      "dica": "Linha que divide a Terra em hemisférios",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TROPICO",
+      "exibir": "Trópico",
+      "dica": "Região quente entre os paralelos",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "LATITUDE",
+      "exibir": "Latitude",
+      "dica": "Distância ao Equador",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LONGITUDE",
+      "exibir": "Longitude",
+      "dica": "Distância ao meridiano de Greenwich",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GLOBO",
+      "exibir": "Globo",
+      "dica": "Modelo esférico da Terra",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MAPA",
+      "exibir": "Mapa",
+      "dica": "Representação plana do terreno",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CONTINENTE",
+      "exibir": "Continente",
+      "dica": "Grande massa de terra",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ILHA",
+      "exibir": "Ilha",
+      "dica": "Terra cercada de água",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PENINSULA",
+      "exibir": "Península",
+      "dica": "Terra cercada de água em três lados",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "VALE",
+      "exibir": "Vale",
+      "dica": "Depressão entre montanhas",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MONTANHA",
+      "exibir": "Montanha",
+      "dica": "Grande elevação do relevo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PLANICIE",
+      "exibir": "Planície",
+      "dica": "Terreno plano e extenso",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PLANALTO",
+      "exibir": "Planalto",
+      "dica": "Terreno elevado e relativamente plano",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CRATERA",
+      "exibir": "Cratera",
+      "dica": "Buraco de vulcão ou de meteoro",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "LAVA",
+      "exibir": "Lava",
+      "dica": "Rocha derretida que escorre do vulcão",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MAGMA",
+      "exibir": "Magma",
+      "dica": "Rocha derretida sob a terra",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PLACA",
+      "exibir": "Placa",
+      "dica": "Pedaço móvel da crosta terrestre",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CROSTA",
+      "exibir": "Crosta",
+      "dica": "Camada mais externa da Terra",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MANTO",
+      "exibir": "Manto",
+      "dica": "Camada abaixo da crosta",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SISMOGRAFO",
+      "exibir": "Sismógrafo",
+      "dica": "Registra terremotos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ABALO",
+      "exibir": "Abalo",
+      "dica": "Tremor de terra",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "EROSAO",
+      "exibir": "Erosão",
+      "dica": "Desgaste do solo pelo vento ou água",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SEDIMENTO",
+      "exibir": "Sedimento",
+      "dica": "Material depositado pela água",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GRANITO",
+      "exibir": "Granito",
+      "dica": "Rocha dura de construção",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MARMORE",
+      "exibir": "Mármore",
+      "dica": "Rocha polida de esculturas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CALCARIO",
+      "exibir": "Calcário",
+      "dica": "Rocha de conchas e corais",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "DIAMANTE",
+      "exibir": "Diamante",
+      "dica": "Pedra mais dura da natureza",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "RUBI",
+      "exibir": "Rubi",
+      "dica": "Pedra preciosa vermelha",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ESMERALDA",
+      "exibir": "Esmeralda",
+      "dica": "Pedra preciosa verde",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SAFIRA",
+      "exibir": "Safira",
+      "dica": "Pedra preciosa azul",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "QUARTZO",
+      "exibir": "Quartzo",
+      "dica": "Mineral comum dos cristais",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CRISTAL",
+      "exibir": "Cristal",
+      "dica": "Sólido de átomos ordenados",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SAL",
+      "exibir": "Sal",
+      "dica": "Cloreto de sódio",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ACUCAR",
+      "exibir": "Açúcar",
+      "dica": "Sacarose do dia a dia",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "FERRUGEM",
+      "exibir": "Ferrugem",
+      "dica": "Oxidação do ferro",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "OXIDACAO",
+      "exibir": "Oxidação",
+      "dica": "Reação com oxigênio",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "COBRE",
+      "exibir": "Cobre",
+      "dica": "Metal avermelhado dos fios",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PRATA",
+      "exibir": "Prata",
+      "dica": "Metal brilhante de joias",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ZINCO",
+      "exibir": "Zinco",
+      "dica": "Metal que protege o ferro da corrosão",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ALUMINIO",
+      "exibir": "Alumínio",
+      "dica": "Metal leve das latas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CHUMBO",
+      "exibir": "Chumbo",
+      "dica": "Metal pesado e tóxico",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SODIO",
+      "exibir": "Sódio",
+      "dica": "Metal que reage com a água",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CALCIO",
+      "exibir": "Cálcio",
+      "dica": "Mineral dos ossos e dentes",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "POTASSIO",
+      "exibir": "Potássio",
+      "dica": "Mineral das bananas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "HELIO",
+      "exibir": "Hélio",
+      "dica": "Gás leve dos balões",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "NITROGENIO",
+      "exibir": "Nitrogênio",
+      "dica": "Gás mais abundante no ar",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CLORO",
+      "exibir": "Cloro",
+      "dica": "Elemento que desinfeta a piscina",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "NEONIO",
+      "exibir": "Neônio",
+      "dica": "Gás dos letreiros luminosos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ENXOFRE",
+      "exibir": "Enxofre",
+      "dica": "Elemento amarelo de cheiro forte",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FOSFORO",
+      "exibir": "Fósforo",
+      "dica": "Elemento dos palitos de acender",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SIMBOLO",
+      "exibir": "Símbolo",
+      "dica": "Abreviação do elemento químico",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ION",
+      "exibir": "Íon",
+      "dica": "Átomo com carga elétrica",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LIGACAO",
+      "exibir": "Ligação",
+      "dica": "União entre átomos",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "FORMULA",
+      "exibir": "Fórmula",
+      "dica": "Representação química de uma substância",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SUBSTANCIA",
+      "exibir": "Substância",
+      "dica": "Tipo de matéria com composição definida",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MATERIA",
+      "exibir": "Matéria",
+      "dica": "Tudo que ocupa espaço e tem massa",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "FILTRO",
+      "exibir": "Filtro",
+      "dica": "Separa sólidos de líquidos",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "DESTILACAO",
+      "exibir": "Destilação",
+      "dica": "Separação por evaporação e condensação",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "DECANTACAO",
+      "exibir": "Decantação",
+      "dica": "Separação por repouso",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SOLUTO",
+      "exibir": "Soluto",
+      "dica": "Substância dissolvida",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ACIDEZ",
+      "exibir": "Acidez",
+      "dica": "Quanto um meio é ácido",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BASE",
+      "exibir": "Base",
+      "dica": "Oposto ao ácido na química",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "VINAGRE",
+      "exibir": "Vinagre",
+      "dica": "Ácido de cozinha",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "LIMAO",
+      "exibir": "Limão",
+      "dica": "Fruta ácida",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SABAO",
+      "exibir": "Sabão",
+      "dica": "Limpa com ajuda de base e gordura",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "DETERGENTE",
+      "exibir": "Detergente",
+      "dica": "Remove gordura da louça",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "INDICADOR",
+      "exibir": "Indicador",
+      "dica": "Muda de cor conforme o pH",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "COMBUSTAO",
+      "exibir": "Combustão",
+      "dica": "Queima com oxigênio",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CHAMA",
+      "exibir": "Chama",
+      "dica": "Parte visível do fogo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "FUMACA",
+      "exibir": "Fumaça",
+      "dica": "Resíduo visível da queima",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "EXPLOSAO",
+      "exibir": "Explosão",
+      "dica": "Liberação súbita de energia",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "POLVORA",
+      "exibir": "Pólvora",
+      "dica": "Mistura que explode",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CHEIRO",
+      "exibir": "Cheiro",
+      "dica": "Percebido pelo nariz",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "OLFATO",
+      "exibir": "Olfato",
+      "dica": "Sentido do nariz",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PALADAR",
+      "exibir": "Paladar",
+      "dica": "Sentido da língua",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TATO",
+      "exibir": "Tato",
+      "dica": "Sentido da pele",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "AUDICAO",
+      "exibir": "Audição",
+      "dica": "Sentido do ouvido",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "VISAO",
+      "exibir": "Visão",
+      "dica": "Sentido dos olhos",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "RETINA",
+      "exibir": "Retina",
+      "dica": "Camada do olho que capta a luz",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PUPILA",
+      "exibir": "Pupila",
+      "dica": "Abertura escura do olho",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "IRIS",
+      "exibir": "Íris",
+      "dica": "Parte colorida do olho",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CRISTALINO",
+      "exibir": "Cristalino",
+      "dica": "Lente natural do olho",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LAGRIMA",
+      "exibir": "Lágrima",
+      "dica": "Líquido que lubrifica o olho",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PALPEBRA",
+      "exibir": "Pálpebra",
+      "dica": "Cobre e protege o olho",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CILIO",
+      "exibir": "Cílio",
+      "dica": "Pelinho da pálpebra",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TIMPANO",
+      "exibir": "Tímpano",
+      "dica": "Membrana do ouvido",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "COCLEA",
+      "exibir": "Cóclea",
+      "dica": "Parte do ouvido interno em espiral",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ORELHA",
+      "exibir": "Orelha",
+      "dica": "Parte externa do ouvido",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "GARGANTA",
+      "exibir": "Garganta",
+      "dica": "Passagem entre boca e esôfago",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "LARINGE",
+      "exibir": "Laringe",
+      "dica": "Abriga as cordas vocais",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TRAQUEIA",
+      "exibir": "Traqueia",
+      "dica": "Tubo que leva o ar aos pulmões",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BRONQUIO",
+      "exibir": "Brônquio",
+      "dica": "Ramo da traqueia",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ALVEOLO",
+      "exibir": "Alvéolo",
+      "dica": "Saquinho de trocas gasosas no pulmão",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "DIAFRAGMA",
+      "exibir": "Diafragma",
+      "dica": "Músculo da respiração",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "COSTELA",
+      "exibir": "Costela",
+      "dica": "Osso que protege o peito",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "COLUNA",
+      "exibir": "Coluna",
+      "dica": "Eixo ósseo das costas",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "VERTEBRA",
+      "exibir": "Vértebra",
+      "dica": "Osso da coluna",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CRANIO",
+      "exibir": "Crânio",
+      "dica": "Protege o cérebro",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "FEMUR",
+      "exibir": "Fêmur",
+      "dica": "Maior osso do corpo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TIBIA",
+      "exibir": "Tíbia",
+      "dica": "Osso da perna",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "UMERO",
+      "exibir": "Úmero",
+      "dica": "Osso do braço",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "RADIO",
+      "exibir": "Rádio",
+      "dica": "Osso do antebraço",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CLAVICULA",
+      "exibir": "Clavícula",
+      "dica": "Osso do ombro",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BACIA",
+      "exibir": "Bacia",
+      "dica": "Osso do quadril",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "JOELHO",
+      "exibir": "Joelho",
+      "dica": "Articulação da perna",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "COTOVELO",
+      "exibir": "Cotovelo",
+      "dica": "Articulação do braço",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "OMBRO",
+      "exibir": "Ombro",
+      "dica": "Articulação do braço com o tronco",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ARTICULACAO",
+      "exibir": "Articulação",
+      "dica": "Junção entre ossos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MUSCULO",
+      "exibir": "Músculo",
+      "dica": "Tecido que se contrai",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TENDAO",
+      "exibir": "Tendão",
+      "dica": "Liga o músculo ao osso",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CARTILAGEM",
+      "exibir": "Cartilagem",
+      "dica": "Tecido flexível do nariz e orelha",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TECIDO",
+      "exibir": "Tecido",
+      "dica": "Conjunto de células parecidas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ORGAO",
+      "exibir": "Órgão",
+      "dica": "Parte do corpo com função específica",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SISTEMA",
+      "exibir": "Sistema",
+      "dica": "Conjunto de órgãos que trabalham juntos",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "VEIA",
+      "exibir": "Veia",
+      "dica": "Leva sangue de volta ao coração",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ARTERIA",
+      "exibir": "Artéria",
+      "dica": "Leva sangue do coração",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CAPILAR",
+      "exibir": "Capilar",
+      "dica": "Vaso sanguíneo muito fino",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PULSO",
+      "exibir": "Pulso",
+      "dica": "Batimento sentido no braço",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "BATIMENTO",
+      "exibir": "Batimento",
+      "dica": "Pulsar do coração",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "HEMACIA",
+      "exibir": "Hemácia",
+      "dica": "Célula vermelha do sangue",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PLAQUETA",
+      "exibir": "Plaqueta",
+      "dica": "Ajuda o sangue a coagular",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PLASMA",
+      "exibir": "Plasma",
+      "dica": "Parte líquida do sangue",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GLOBULO",
+      "exibir": "Glóbulo",
+      "dica": "Célula do sangue",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ANTICORPO",
+      "exibir": "Anticorpo",
+      "dica": "Proteína que combate invasores",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "IMUNIDADE",
+      "exibir": "Imunidade",
+      "dica": "Defesa do corpo contra doenças",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "INFECCAO",
+      "exibir": "Infecção",
+      "dica": "Invasão por micróbios",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PARASITA",
+      "exibir": "Parasita",
+      "dica": "Vive às custas de outro ser",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "VERME",
+      "exibir": "Verme",
+      "dica": "Parasita alongado",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MOSQUITO",
+      "exibir": "Mosquito",
+      "dica": "Transmissor da dengue",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "DENGUE",
+      "exibir": "Dengue",
+      "dica": "Doença transmitida pelo Aedes",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MALARIA",
+      "exibir": "Malária",
+      "dica": "Doença transmitida por mosquito",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "GRIPE",
+      "exibir": "Gripe",
+      "dica": "Doença viral comum no inverno",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "RESFRIADO",
+      "exibir": "Resfriado",
+      "dica": "Doença leve de nariz entupido",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PILULA",
+      "exibir": "Pílula",
+      "dica": "Remédio em forma de comprimido",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "DOSE",
+      "exibir": "Dose",
+      "dica": "Quantidade de remédio",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SERINGA",
+      "exibir": "Seringa",
+      "dica": "Aplica injeções",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "AGULHA",
+      "exibir": "Agulha",
+      "dica": "Ponta da seringa",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CURATIVO",
+      "exibir": "Curativo",
+      "dica": "Protege o machucado",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "FERIDA",
+      "exibir": "Ferida",
+      "dica": "Corte na pele",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MELANINA",
+      "exibir": "Melanina",
+      "dica": "Pigmento da pele",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "EPIDERME",
+      "exibir": "Epiderme",
+      "dica": "Camada externa da pele",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SUOR",
+      "exibir": "Suor",
+      "dica": "Líquido que esfria o corpo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "GLANDULA",
+      "exibir": "Glândula",
+      "dica": "Produz substâncias no corpo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "HORMONIO",
+      "exibir": "Hormônio",
+      "dica": "Mensageiro químico do corpo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "INSULINA",
+      "exibir": "Insulina",
+      "dica": "Hormônio que regula o açúcar no sangue",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "DIABETES",
+      "exibir": "Diabetes",
+      "dica": "Doença do excesso de açúcar no sangue",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PANCREAS",
+      "exibir": "Pâncreas",
+      "dica": "Produz insulina",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "VESICULA",
+      "exibir": "Vesícula",
+      "dica": "Guarda a bile",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BILE",
+      "exibir": "Bile",
+      "dica": "Líquido que ajuda a digerir gordura",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ESOFAGO",
+      "exibir": "Esôfago",
+      "dica": "Tubo da garganta ao estômago",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SALIVA",
+      "exibir": "Saliva",
+      "dica": "Líquido que começa a digestão",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ESMALTE",
+      "exibir": "Esmalte",
+      "dica": "Cobertura dura do dente",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CARIE",
+      "exibir": "Cárie",
+      "dica": "Buraco no dente",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "NUTRIENTE",
+      "exibir": "Nutriente",
+      "dica": "Substância que alimenta o corpo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "GORDURA",
+      "exibir": "Gordura",
+      "dica": "Reserva de energia do corpo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CARBOIDRATO",
+      "exibir": "Carboidrato",
+      "dica": "Fonte de energia do macarrão",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "METABOLISMO",
+      "exibir": "Metabolismo",
+      "dica": "Conjunto de reações do corpo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SONO",
+      "exibir": "Sono",
+      "dica": "Descanso necessário ao corpo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SONHO",
+      "exibir": "Sonho",
+      "dica": "Imagens vividas dormindo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MEMORIA",
+      "exibir": "Memória",
+      "dica": "Capacidade de lembrar",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SINAPSE",
+      "exibir": "Sinapse",
+      "dica": "Comunicação entre neurônios",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "EMOCAO",
+      "exibir": "Emoção",
+      "dica": "Reação como alegria ou medo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MEDULA",
+      "exibir": "Medula",
+      "dica": "Cordão nervoso dentro da coluna",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MEMBRANA",
+      "exibir": "Membrana",
+      "dica": "Envoltório da célula",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CITOPLASMA",
+      "exibir": "Citoplasma",
+      "dica": "Gel dentro da célula",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "RIBOSSOMO",
+      "exibir": "Ribossomo",
+      "dica": "Fabrica proteínas na célula",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "HEREDITARIO",
+      "exibir": "Hereditário",
+      "dica": "Passado dos pais para os filhos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "HERANCA",
+      "exibir": "Herança",
+      "dica": "O que se recebe dos pais, no gene",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "GEMEO",
+      "exibir": "Gêmeo",
+      "dica": "Um de dois irmãos do mesmo parto",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "EMBRIAO",
+      "exibir": "Embrião",
+      "dica": "Fase inicial do desenvolvimento",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "OVULO",
+      "exibir": "Óvulo",
+      "dica": "Célula reprodutora feminina",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "FECUNDACAO",
+      "exibir": "Fecundação",
+      "dica": "União do óvulo com o espermatozoide",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GESTACAO",
+      "exibir": "Gestação",
+      "dica": "Tempo em que o bebê se forma",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "NASCIMENTO",
+      "exibir": "Nascimento",
+      "dica": "Chegada ao mundo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CRESCIMENTO",
+      "exibir": "Crescimento",
+      "dica": "Aumento de tamanho",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ENVELHECER",
+      "exibir": "Envelhecer",
+      "dica": "Passar pelos anos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "REINO",
+      "exibir": "Reino",
+      "dica": "Maior categoria da classificação",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "GENERO",
+      "exibir": "Gênero",
+      "dica": "Categoria acima da espécie",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TAXONOMIA",
+      "exibir": "Taxonomia",
+      "dica": "Ciência da classificação",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MAMIFERO",
+      "exibir": "Mamífero",
+      "dica": "Animal que amamenta",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "REPTIL",
+      "exibir": "Réptil",
+      "dica": "Animal de pele escamosa",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ANFIBIO",
+      "exibir": "Anfíbio",
+      "dica": "Animal como sapo e rã",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "AVE",
+      "exibir": "Ave",
+      "dica": "Animal de penas",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PEIXE",
+      "exibir": "Peixe",
+      "dica": "Animal de brânquias",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "INSETO",
+      "exibir": "Inseto",
+      "dica": "Animal de seis patas",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ARACNIDEO",
+      "exibir": "Aracnídeo",
+      "dica": "Animal de oito patas como a aranha",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MOLUSCO",
+      "exibir": "Molusco",
+      "dica": "Animal de corpo mole como o polvo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CRUSTACEO",
+      "exibir": "Crustáceo",
+      "dica": "Animal como caranguejo e camarão",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "VERTEBRADO",
+      "exibir": "Vertebrado",
+      "dica": "Animal com coluna",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PATA",
+      "exibir": "Pata",
+      "dica": "Membro de animal",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ASA",
+      "exibir": "Asa",
+      "dica": "Permite o voo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "NADADEIRA",
+      "exibir": "Nadadeira",
+      "dica": "Membro do peixe",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BRANQUIA",
+      "exibir": "Brânquia",
+      "dica": "Respiração do peixe",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ESCAMA",
+      "exibir": "Escama",
+      "dica": "Cobertura do peixe",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PENA",
+      "exibir": "Pena",
+      "dica": "Cobertura da ave",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PELO",
+      "exibir": "Pelo",
+      "dica": "Cobertura do mamífero",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CASCO",
+      "exibir": "Casco",
+      "dica": "Proteção da tartaruga",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CONCHA",
+      "exibir": "Concha",
+      "dica": "Proteção do molusco",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "OVO",
+      "exibir": "Ovo",
+      "dica": "Onde se desenvolve a ave",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "LARVA",
+      "exibir": "Larva",
+      "dica": "Fase jovem do inseto",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PUPA",
+      "exibir": "Pupa",
+      "dica": "Casulo do inseto em transformação",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CASULO",
+      "exibir": "Casulo",
+      "dica": "Abrigo da lagarta",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "METAMORFOSE",
+      "exibir": "Metamorfose",
+      "dica": "Transformação da lagarta em borboleta",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LAGARTA",
+      "exibir": "Lagarta",
+      "dica": "Fase antes da borboleta",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ABELHA",
+      "exibir": "Abelha",
+      "dica": "Produz mel",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "COLMEIA",
+      "exibir": "Colmeia",
+      "dica": "Casa das abelhas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CUPIM",
+      "exibir": "Cupim",
+      "dica": "Inseto que come madeira",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "HIBERNAR",
+      "exibir": "Hibernar",
+      "dica": "Dormir durante o inverno",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MIGRACAO",
+      "exibir": "Migração",
+      "dica": "Viagem sazonal de animais",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CAMUFLAGEM",
+      "exibir": "Camuflagem",
+      "dica": "Disfarce na natureza",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TEIA",
+      "exibir": "Teia",
+      "dica": "Armadilha da aranha",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "VENENO",
+      "exibir": "Veneno",
+      "dica": "Toxina de cobra",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ANTIDOTO",
+      "exibir": "Antídoto",
+      "dica": "Contraveneno",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "EXTINCAO",
+      "exibir": "Extinção",
+      "dica": "Desaparecimento de uma espécie",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "AMEACADO",
+      "exibir": "Ameaçado",
+      "dica": "Em risco de desaparecer",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "RESERVA",
+      "exibir": "Reserva",
+      "dica": "Área de proteção ambiental",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PRESERVACAO",
+      "exibir": "Preservação",
+      "dica": "Cuidado com a natureza",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "QUEIMADA",
+      "exibir": "Queimada",
+      "dica": "Fogo que destrói a vegetação",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SECA",
+      "exibir": "Seca",
+      "dica": "Falta prolongada de chuva",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ENCHENTE",
+      "exibir": "Enchente",
+      "dica": "Cheia que invade as ruas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ESTUFA",
+      "exibir": "Estufa",
+      "dica": "Abrigo de plantas que retém calor",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "COMBUSTIVEL",
+      "exibir": "Combustível",
+      "dica": "Fonte de energia queimada",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PETROLEO",
+      "exibir": "Petróleo",
+      "dica": "Óleo bruto que origina a gasolina",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "GASOLINA",
+      "exibir": "Gasolina",
+      "dica": "Combustível do carro",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ETANOL",
+      "exibir": "Etanol",
+      "dica": "Combustível da cana",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BIODIESEL",
+      "exibir": "Biodiesel",
+      "dica": "Combustível de origem vegetal",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "EOLICA",
+      "exibir": "Eólica",
+      "dica": "Energia que vem do vento",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SOLAR",
+      "exibir": "Solar",
+      "dica": "Energia que vem do Sol",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "USINA",
+      "exibir": "Usina",
+      "dica": "Fábrica de energia",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "REATOR",
+      "exibir": "Reator",
+      "dica": "Onde ocorre a reação nuclear",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TURBINA",
+      "exibir": "Turbina",
+      "dica": "Gira para gerar energia",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "GERADOR",
+      "exibir": "Gerador",
+      "dica": "Produz eletricidade",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CORRENTE",
+      "exibir": "Corrente",
+      "dica": "Fluxo de elétrons",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TENSAO",
+      "exibir": "Tensão",
+      "dica": "Volts de uma tomada",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "VOLT",
+      "exibir": "Volt",
+      "dica": "Unidade da tensão",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "WATT",
+      "exibir": "Watt",
+      "dica": "Unidade da potência",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "POTENCIA",
+      "exibir": "Potência",
+      "dica": "Energia por tempo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "RESISTENCIA",
+      "exibir": "Resistência",
+      "dica": "Dificulta a passagem da corrente",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FUSIVEL",
+      "exibir": "Fusível",
+      "dica": "Queima para proteger o circuito",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FIO",
+      "exibir": "Fio",
+      "dica": "Condutor de eletricidade",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TOMADA",
+      "exibir": "Tomada",
+      "dica": "Ponto de ligar aparelhos",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "INTERRUPTOR",
+      "exibir": "Interruptor",
+      "dica": "Liga e desliga a luz",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CHOQUE",
+      "exibir": "Choque",
+      "dica": "Descarga elétrica no corpo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ESTATICA",
+      "exibir": "Estática",
+      "dica": "Eletricidade que dá faísca no cabelo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "FAISCA",
+      "exibir": "Faísca",
+      "dica": "Pequena descarga luminosa",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "POLARIDADE",
+      "exibir": "Polaridade",
+      "dica": "Característica dos polos de um ímã",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ELETROIMA",
+      "exibir": "Eletroímã",
+      "dica": "Ímã feito com corrente",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ENGRENAGEM",
+      "exibir": "Engrenagem",
+      "dica": "Roda dentada",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PARAFUSO",
+      "exibir": "Parafuso",
+      "dica": "Fixa peças em espiral",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CUNHA",
+      "exibir": "Cunha",
+      "dica": "Máquina simples de ponta",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ROLDANA",
+      "exibir": "Roldana",
+      "dica": "Roda com corda que ajuda a levantar",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GANGORRA",
+      "exibir": "Gangorra",
+      "dica": "Brinquedo que ilustra a alavanca",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PESO",
+      "exibir": "Peso",
+      "dica": "Força que a gravidade exerce",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "EQUILIBRIO",
+      "exibir": "Equilíbrio",
+      "dica": "Estado em que as forças se anulam",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "FORCA",
+      "exibir": "Força",
+      "dica": "Empurra ou puxa",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MOVIMENTO",
+      "exibir": "Movimento",
+      "dica": "Mudança de posição",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "REPOUSO",
+      "exibir": "Repouso",
+      "dica": "Sem se mover",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "IMPULSO",
+      "exibir": "Impulso",
+      "dica": "Empurrão inicial",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "COLISAO",
+      "exibir": "Colisão",
+      "dica": "Choque entre corpos",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TRAJETORIA",
+      "exibir": "Trajetória",
+      "dica": "Caminho de um corpo em movimento",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "QUEDA",
+      "exibir": "Queda",
+      "dica": "Movimento causado pela gravidade",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PENDULO",
+      "exibir": "Pêndulo",
+      "dica": "Corpo que balança preso a um fio",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "VIBRACAO",
+      "exibir": "Vibração",
+      "dica": "Movimento de vai e vem",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "RESSONANCIA",
+      "exibir": "Ressonância",
+      "dica": "Vibração que se amplifica",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "RUIDO",
+      "exibir": "Ruído",
+      "dica": "Som desagradável",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "DECIBEL",
+      "exibir": "Decibel",
+      "dica": "Unidade do volume do som",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "AGUDO",
+      "exibir": "Agudo",
+      "dica": "Som fino",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "GRAVE",
+      "exibir": "Grave",
+      "dica": "Som grosso",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ESPELHO",
+      "exibir": "Espelho",
+      "dica": "Reflete a luz",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "LENTE",
+      "exibir": "Lente",
+      "dica": "Peça de vidro que desvia a luz",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SOMBRA",
+      "exibir": "Sombra",
+      "dica": "Região sem luz",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PENUMBRA",
+      "exibir": "Penumbra",
+      "dica": "Sombra parcial",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "COR",
+      "exibir": "Cor",
+      "dica": "Percepção da luz refletida",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "VERMELHO",
+      "exibir": "Vermelho",
+      "dica": "Cor de menor frequência do arco-íris",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "VIOLETA",
+      "exibir": "Violeta",
+      "dica": "Cor de maior frequência do arco-íris",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "HOLOGRAMA",
+      "exibir": "Holograma",
+      "dica": "Imagem em três dimensões criada por laser",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CAMERA",
+      "exibir": "Câmera",
+      "dica": "Registra imagens com lente",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "FOTOGRAFIA",
+      "exibir": "Fotografia",
+      "dica": "Imagem gravada pela luz",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "RADAR",
+      "exibir": "Radar",
+      "dica": "Detecta objetos por ondas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ANTENA",
+      "exibir": "Antena",
+      "dica": "Capta sinais",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SINAL",
+      "exibir": "Sinal",
+      "dica": "Informação transmitida",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SONDA",
+      "exibir": "Sonda",
+      "dica": "Nave não tripulada de exploração",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CONSTELACAO",
+      "exibir": "Constelação",
+      "dica": "Grupo de estrelas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ORION",
+      "exibir": "Órion",
+      "dica": "Constelação das Três Marias",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ESTRELAS",
+      "exibir": "Estrelas",
+      "dica": "Pontos luminosos da noite",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SUPERNOVA",
+      "exibir": "Supernova",
+      "dica": "Explosão final de estrela gigante",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "QUASAR",
+      "exibir": "Quasar",
+      "dica": "Núcleo brilhante de galáxia distante",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "NEBULOSA",
+      "exibir": "Nebulosa",
+      "dica": "Nuvem de gás e poeira no espaço",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LACTEA",
+      "exibir": "Láctea",
+      "dica": "Galáxia da Terra",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "COSMOS",
+      "exibir": "Cosmos",
+      "dica": "Outro nome para universo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ELIPSE",
+      "exibir": "Elipse",
+      "dica": "Formato da órbita dos planetas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LUNAR",
+      "exibir": "Lunar",
+      "dica": "Relativo à Lua",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "FASE",
+      "exibir": "Fase",
+      "dica": "Aspecto da Lua em cada dia",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MINGUANTE",
+      "exibir": "Minguante",
+      "dica": "Fase da Lua que diminui",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CRESCENTE",
+      "exibir": "Crescente",
+      "dica": "Fase da Lua que aumenta",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MARE",
+      "exibir": "Maré",
+      "dica": "Sobe e desce do mar causado pela Lua",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "METEORITO",
+      "exibir": "Meteorito",
+      "dica": "Rocha espacial que atinge o solo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CERES",
+      "exibir": "Ceres",
+      "dica": "Planeta anão do cinturão de asteroides",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CINTURAO",
+      "exibir": "Cinturão",
+      "dica": "Faixa de asteroides entre Marte e Júpiter",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "APOLO",
+      "exibir": "Apolo",
+      "dica": "Programa espacial que levou à Lua",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "GAGARIN",
+      "exibir": "Gagarin",
+      "dica": "Primeiro homem no espaço",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ARMSTRONG",
+      "exibir": "Armstrong",
+      "dica": "Primeiro homem na Lua",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LAIKA",
+      "exibir": "Laika",
+      "dica": "Cadela enviada ao espaço",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "NASA",
+      "exibir": "Nasa",
+      "dica": "Agência espacial americana",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SKYLAB",
+      "exibir": "Skylab",
+      "dica": "Estação espacial americana antiga",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CAPSULA",
+      "exibir": "Cápsula",
+      "dica": "Veículo que retorna ao solo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ESCAFANDRO",
+      "exibir": "Escafandro",
+      "dica": "Roupa de mergulho antiga",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SUBMARINO",
+      "exibir": "Submarino",
+      "dica": "Navega debaixo d'água",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "RECIFE",
+      "exibir": "Recife",
+      "dica": "Formação de corais",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CORAL",
+      "exibir": "Coral",
+      "dica": "Animal marinho que forma recifes",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ALGA",
+      "exibir": "Alga",
+      "dica": "Planta aquática",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PLANCTON",
+      "exibir": "Plâncton",
+      "dica": "Seres minúsculos do mar",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BALEIA",
+      "exibir": "Baleia",
+      "dica": "Maior mamífero do planeta",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "GOLFINHO",
+      "exibir": "Golfinho",
+      "dica": "Mamífero marinho inteligente",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "LULA",
+      "exibir": "Lula",
+      "dica": "Molusco de tentáculos",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "POLVO",
+      "exibir": "Polvo",
+      "dica": "Molusco de oito braços",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MEDUSA",
+      "exibir": "Medusa",
+      "dica": "Água-viva",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SEIVA",
+      "exibir": "Seiva",
+      "dica": "Líquido que circula na planta",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "RAIZ",
+      "exibir": "Raiz",
+      "dica": "Parte da planta que fixa e absorve água",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CAULE",
+      "exibir": "Caule",
+      "dica": "Sustenta a planta",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "FOLHA",
+      "exibir": "Folha",
+      "dica": "Faz a fotossíntese",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "FLOR",
+      "exibir": "Flor",
+      "dica": "Parte reprodutiva da planta",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PETALA",
+      "exibir": "Pétala",
+      "dica": "Parte colorida da flor",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "POLEN",
+      "exibir": "Pólen",
+      "dica": "Pó fértil da flor",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SEMENTE",
+      "exibir": "Semente",
+      "dica": "Origem de uma nova planta",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "GERMINACAO",
+      "exibir": "Germinação",
+      "dica": "Início do crescimento da semente",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FRUTO",
+      "exibir": "Fruto",
+      "dica": "Parte que envolve a semente",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "POLINIZACAO",
+      "exibir": "Polinização",
+      "dica": "Transporte do pólen",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ESTOMATO",
+      "exibir": "Estômato",
+      "dica": "Poro das folhas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MUSGO",
+      "exibir": "Musgo",
+      "dica": "Planta pequena de lugares úmidos",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SAMAMBAIA",
+      "exibir": "Samambaia",
+      "dica": "Planta de folhas recortadas sem flores",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CACTO",
+      "exibir": "Cacto",
+      "dica": "Planta do deserto",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ORQUIDEA",
+      "exibir": "Orquídea",
+      "dica": "Flor exótica",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BAMBU",
+      "exibir": "Bambu",
+      "dica": "Planta de caule oco que cresce rápido",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BROMELIA",
+      "exibir": "Bromélia",
+      "dica": "Planta que acumula água",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "COGUMELO",
+      "exibir": "Cogumelo",
+      "dica": "Fungo comestível",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "LEVEDURA",
+      "exibir": "Levedura",
+      "dica": "Fungo que faz o pão crescer",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BOLOR",
+      "exibir": "Bolor",
+      "dica": "Fungo do pão velho",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MOFO",
+      "exibir": "Mofo",
+      "dica": "Bolor",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "FERMENTO",
+      "exibir": "Fermento",
+      "dica": "Faz a massa crescer",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "FERMENTACAO",
+      "exibir": "Fermentação",
+      "dica": "Processo de transformar açúcar",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BACTERIAS",
+      "exibir": "Bactérias",
+      "dica": "Seres de uma só célula, no plural",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "VACINACAO",
+      "exibir": "Vacinação",
+      "dica": "Aplicação de imunizantes",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "QUARENTENA",
+      "exibir": "Quarentena",
+      "dica": "Isolamento para conter doenças",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "EPIDEMIA",
+      "exibir": "Epidemia",
+      "dica": "Doença que se espalha numa região",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PANDEMIA",
+      "exibir": "Pandemia",
+      "dica": "Doença espalhada pelo mundo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CONTAGIO",
+      "exibir": "Contágio",
+      "dica": "Transmissão da doença",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MASCARA",
+      "exibir": "Máscara",
+      "dica": "Barreira contra o vírus",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ALCOOL",
+      "exibir": "Álcool",
+      "dica": "Gel que higieniza as mãos",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "HIGIENE",
+      "exibir": "Higiene",
+      "dica": "Hábitos de limpeza",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SANEAMENTO",
+      "exibir": "Saneamento",
+      "dica": "Água tratada e esgoto",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ESGOTO",
+      "exibir": "Esgoto",
+      "dica": "Água usada que vai embora",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "LIXO",
+      "exibir": "Lixo",
+      "dica": "Resto descartado",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ATERRO",
+      "exibir": "Aterro",
+      "dica": "Local de despejo do lixo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "COMPOSTAGEM",
+      "exibir": "Compostagem",
+      "dica": "Transformar restos em adubo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ADUBO",
+      "exibir": "Adubo",
+      "dica": "Alimento da terra",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "HUMUS",
+      "exibir": "Húmus",
+      "dica": "Matéria orgânica do solo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MINHOCA",
+      "exibir": "Minhoca",
+      "dica": "Animal que ara a terra",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "AGRICULTURA",
+      "exibir": "Agricultura",
+      "dica": "Cultivo da terra",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TRANSGENICO",
+      "exibir": "Transgênico",
+      "dica": "Organismo com gene alterado",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ROBOTICA",
+      "exibir": "Robótica",
+      "dica": "Ciência dos robôs",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ROBO",
+      "exibir": "Robô",
+      "dica": "Máquina programável",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ALGORITMO",
+      "exibir": "Algoritmo",
+      "dica": "Sequência de instruções",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PROGRAMA",
+      "exibir": "Programa",
+      "dica": "Conjunto de comandos do computador",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CODIGO",
+      "exibir": "Código",
+      "dica": "Texto de quem programa",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SOFTWARE",
+      "exibir": "Software",
+      "dica": "Parte lógica do computador",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "HARDWARE",
+      "exibir": "Hardware",
+      "dica": "Parte física do computador",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PROCESSADOR",
+      "exibir": "Processador",
+      "dica": "Cérebro do computador",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BIT",
+      "exibir": "Bit",
+      "dica": "Menor unidade de informação",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BYTE",
+      "exibir": "Byte",
+      "dica": "Oito bits",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BINARIO",
+      "exibir": "Binário",
+      "dica": "Sistema de zeros e uns",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "REDE",
+      "exibir": "Rede",
+      "dica": "Computadores conectados",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SITE",
+      "exibir": "Site",
+      "dica": "Página da internet",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PIXEL",
+      "exibir": "Pixel",
+      "dica": "Pontinho da imagem digital",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TELA",
+      "exibir": "Tela",
+      "dica": "Mostra a imagem do aparelho",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TECLADO",
+      "exibir": "Teclado",
+      "dica": "Digita letras",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MOUSE",
+      "exibir": "Mouse",
+      "dica": "Aponta e clica",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "IMPRESSORA",
+      "exibir": "Impressora",
+      "dica": "Imprime documentos",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CELULAR",
+      "exibir": "Celular",
+      "dica": "Telefone móvel",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TELEFONE",
+      "exibir": "Telefone",
+      "dica": "Aparelho de falar à distância",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TELEVISAO",
+      "exibir": "Televisão",
+      "dica": "Transmite imagem e som",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BELL",
+      "exibir": "Bell",
+      "dica": "Inventor do telefone",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MARCONI",
+      "exibir": "Marconi",
+      "dica": "Pioneiro do rádio",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GUTENBERG",
+      "exibir": "Gutenberg",
+      "dica": "Inventor da prensa de tipos móveis",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "AVIAO",
+      "exibir": "Avião",
+      "dica": "Veículo voador do 14-Bis",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PAPIRO",
+      "exibir": "Papiro",
+      "dica": "Papel dos antigos egípcios",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "IMPRENSA",
+      "exibir": "Imprensa",
+      "dica": "Reprodução de textos em massa",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ABACO",
+      "exibir": "Ábaco",
+      "dica": "Antigo instrumento de cálculo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CALCULADORA",
+      "exibir": "Calculadora",
+      "dica": "Faz contas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SOMA",
+      "exibir": "Soma",
+      "dica": "Operação de juntar",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "DIVISAO",
+      "exibir": "Divisão",
+      "dica": "Operação de repartir",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "FRACAO",
+      "exibir": "Fração",
+      "dica": "Parte de um inteiro",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "DECIMAL",
+      "exibir": "Decimal",
+      "dica": "Número com vírgula",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PORCENTAGEM",
+      "exibir": "Porcentagem",
+      "dica": "Parte em cem",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MEDIA",
+      "exibir": "Média",
+      "dica": "Valor típico de um grupo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "GEOMETRIA",
+      "exibir": "Geometria",
+      "dica": "Estudo das formas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TRIANGULO",
+      "exibir": "Triângulo",
+      "dica": "Figura de três lados",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CIRCULO",
+      "exibir": "Círculo",
+      "dica": "Figura redonda",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ESFERA",
+      "exibir": "Esfera",
+      "dica": "Sólido redondo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CUBO",
+      "exibir": "Cubo",
+      "dica": "Sólido de seis faces quadradas",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ANGULO",
+      "exibir": "Ângulo",
+      "dica": "Abertura entre duas linhas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PITAGORAS",
+      "exibir": "Pitágoras",
+      "dica": "Grego do teorema dos catetos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "EUCLIDES",
+      "exibir": "Euclides",
+      "dica": "Pai da geometria",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ARQUIMEDES",
+      "exibir": "Arquimedes",
+      "dica": "Gritou \"Eureca!\" no banho",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "EURECA",
+      "exibir": "Eureca",
+      "dica": "Grito de Arquimedes ao descobrir algo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ARISTOTELES",
+      "exibir": "Aristóteles",
+      "dica": "Filósofo grego que estudou a natureza",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "HIPOCRATES",
+      "exibir": "Hipócrates",
+      "dica": "Pai da medicina",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LINNE",
+      "exibir": "Linné",
+      "dica": "Pai da classificação das espécies",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LAMARCK",
+      "exibir": "Lamarck",
+      "dica": "Antes de Darwin, falou de evolução",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "HUMBOLDT",
+      "exibir": "Humboldt",
+      "dica": "Naturalista que explorou a América do Sul",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BUTANTAN",
+      "exibir": "Butantan",
+      "dica": "Instituto paulista de soros e vacinas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FIOCRUZ",
+      "exibir": "Fiocruz",
+      "dica": "Instituição de pesquisa em saúde no Rio",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CHAGAS",
+      "exibir": "Chagas",
+      "dica": "Carlos, descobridor da doença que leva seu nome",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "NOBEL",
+      "exibir": "Nobel",
+      "dica": "Prêmio mais importante da ciência",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ROSALIND",
+      "exibir": "Rosalind",
+      "dica": "Franklin, pesquisadora do DNA",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CRICK",
+      "exibir": "Crick",
+      "dica": "Descobridor da dupla hélice",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BOHR",
+      "exibir": "Bohr",
+      "dica": "Físico do modelo atômico",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PLANCK",
+      "exibir": "Planck",
+      "dica": "Pai da física quântica",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "QUANTICA",
+      "exibir": "Quântica",
+      "dica": "Física das partículas minúsculas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PAVLOV",
+      "exibir": "Pavlov",
+      "dica": "Cientista do cão que salivava",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FREUD",
+      "exibir": "Freud",
+      "dica": "Pai da psicanálise",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PIAGET",
+      "exibir": "Piaget",
+      "dica": "Estudioso do desenvolvimento infantil",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TURING",
+      "exibir": "Turing",
+      "dica": "Pai da computação",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LOVELACE",
+      "exibir": "Lovelace",
+      "dica": "Primeira programadora da história",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PTOLOMEU",
+      "exibir": "Ptolomeu",
+      "dica": "Defendia a Terra no centro do universo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BRAHE",
+      "exibir": "Brahe",
+      "dica": "Astrônomo de nariz de metal",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "HALLEY",
+      "exibir": "Halley",
+      "dica": "Cometa que passa a cada 76 anos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SAGAN",
+      "exibir": "Sagan",
+      "dica": "Apresentador de \"Cosmos\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LISTER",
+      "exibir": "Lister",
+      "dica": "Pai da cirurgia asséptica",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "JENNER",
+      "exibir": "Jenner",
+      "dica": "Criador da primeira vacina",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BANTING",
+      "exibir": "Banting",
+      "dica": "Descobridor da insulina",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "KOCH",
+      "exibir": "Koch",
+      "dica": "Descobridor do bacilo da tuberculose",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "OHM",
+      "exibir": "Ohm",
+      "dica": "Unidade de resistência",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "JOULE",
+      "exibir": "Joule",
+      "dica": "Unidade de energia",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PASCAL",
+      "exibir": "Pascal",
+      "dica": "Unidade de pressão",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "HERTZ",
+      "exibir": "Hertz",
+      "dica": "Unidade de frequência",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "INVENTOR",
+      "exibir": "Inventor",
+      "dica": "Quem cria uma novidade útil",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "INVENCAO",
+      "exibir": "Invenção",
+      "dica": "Criação nova e útil",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "DESCOBERTA",
+      "exibir": "Descoberta",
+      "dica": "Achado de algo que já existia",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TESTE",
+      "exibir": "Teste",
+      "dica": "Prova que checa uma ideia",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PROVA",
+      "exibir": "Prova",
+      "dica": "Evidência de uma teoria",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "EVIDENCIA",
+      "exibir": "Evidência",
+      "dica": "Sinal que apoia uma ideia",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FATO",
+      "exibir": "Fato",
+      "dica": "Algo comprovado",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PERGUNTA",
+      "exibir": "Pergunta",
+      "dica": "Início de toda investigação",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "RESPOSTA",
+      "exibir": "Resposta",
+      "dica": "Resultado da dúvida",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "DUVIDA",
+      "exibir": "Dúvida",
+      "dica": "Motor da curiosidade científica",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CURIOSIDADE",
+      "exibir": "Curiosidade",
+      "dica": "Vontade de saber mais",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ESTUDO",
+      "exibir": "Estudo",
+      "dica": "Pesquisa sobre um assunto",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "AULA",
+      "exibir": "Aula",
+      "dica": "Momento de aprender na escola",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ESCOLA",
+      "exibir": "Escola",
+      "dica": "Lugar onde se aprende",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "LIVRO",
+      "exibir": "Livro",
+      "dica": "Fonte de conhecimento",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "BIBLIOTECA",
+      "exibir": "Biblioteca",
+      "dica": "Casa dos livros",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CIENCIAS",
+      "exibir": "Ciências",
+      "dica": "Matéria da escola sobre a natureza",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "GEOGRAFIA",
+      "exibir": "Geografia",
+      "dica": "Ciência dos lugares",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "HISTORIA",
+      "exibir": "História",
+      "dica": "Ciência do passado",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "FISIOLOGIA",
+      "exibir": "Fisiologia",
+      "dica": "Estudo do funcionamento do corpo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PSICOLOGIA",
+      "exibir": "Psicologia",
+      "dica": "Estudo da mente",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SOCIOLOGIA",
+      "exibir": "Sociologia",
+      "dica": "Estudo da sociedade",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ARQUEOLOGIA",
+      "exibir": "Arqueologia",
+      "dica": "Estudo de civilizações antigas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ELETRONICA",
+      "exibir": "Eletrônica",
+      "dica": "Ciência dos circuitos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MECANICA",
+      "exibir": "Mecânica",
+      "dica": "Ciência das máquinas e do movimento",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "OPTICA",
+      "exibir": "Óptica",
+      "dica": "Ciência da luz",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ACUSTICA",
+      "exibir": "Acústica",
+      "dica": "Ciência do som",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TERMICA",
+      "exibir": "Térmica",
+      "dica": "Relativa ao calor",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "DINAMICA",
+      "exibir": "Dinâmica",
+      "dica": "Parte da física que estuda forças",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CINEMATICA",
+      "exibir": "Cinemática",
+      "dica": "Estudo do movimento sem as causas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "COSMOLOGIA",
+      "exibir": "Cosmologia",
+      "dica": "Estudo da origem do universo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "QUARK",
+      "exibir": "Quark",
+      "dica": "Partícula dentro do próton",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "NEUTRINO",
+      "exibir": "Neutrino",
+      "dica": "Partícula quase sem massa",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ANTIMATERIA",
+      "exibir": "Antimatéria",
+      "dica": "Oposto da matéria comum",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GASOSO",
+      "exibir": "Gasoso",
+      "dica": "Estado do vapor",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ESTADO",
+      "exibir": "Estado",
+      "dica": "Forma da matéria",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "FLUTUAR",
+      "exibir": "Flutuar",
+      "dica": "Ficar sobre a água",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "AFUNDAR",
+      "exibir": "Afundar",
+      "dica": "Ir ao fundo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "EMPUXO",
+      "exibir": "Empuxo",
+      "dica": "Força que faz o barco flutuar",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "VACUO",
+      "exibir": "Vácuo",
+      "dica": "Espaço sem matéria",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "AREA",
+      "exibir": "Área",
+      "dica": "Medida de superfície",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PERIMETRO",
+      "exibir": "Perímetro",
+      "dica": "Contorno de uma figura",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "DIAMETRO",
+      "exibir": "Diâmetro",
+      "dica": "Linha que passa pelo centro do círculo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "NUMERO",
+      "exibir": "Número",
+      "dica": "Quantidade em símbolo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PRIMO",
+      "exibir": "Primo",
+      "dica": "Número divisível só por um e por si mesmo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "INFINITO",
+      "exibir": "Infinito",
+      "dica": "Sem fim",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "EQUACAO",
+      "exibir": "Equação",
+      "dica": "Igualdade com incógnita",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "INCOGNITA",
+      "exibir": "Incógnita",
+      "dica": "Valor desconhecido",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ALGEBRA",
+      "exibir": "Álgebra",
+      "dica": "Ramo da matemática com letras",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ARITMETICA",
+      "exibir": "Aritmética",
+      "dica": "Ramo das contas básicas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CALCULO",
+      "exibir": "Cálculo",
+      "dica": "Ramo de derivadas e integrais",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ESTATISTICA",
+      "exibir": "Estatística",
+      "dica": "Ciência dos dados e probabilidades",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LOGICA",
+      "exibir": "Lógica",
+      "dica": "Raciocínio ordenado",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TEOREMA",
+      "exibir": "Teorema",
+      "dica": "Afirmação demonstrada",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "AXIOMA",
+      "exibir": "Axioma",
+      "dica": "Verdade aceita sem prova",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FUSO",
+      "exibir": "Fuso",
+      "dica": "Divisão do globo por horas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CALENDARIO",
+      "exibir": "Calendário",
+      "dica": "Organiza os dias do ano",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BISSEXTO",
+      "exibir": "Bissexto",
+      "dica": "Ano de 366 dias",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SECULO",
+      "exibir": "Século",
+      "dica": "Cem anos",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "DECADA",
+      "exibir": "Década",
+      "dica": "Dez anos",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MILENIO",
+      "exibir": "Milênio",
+      "dica": "Mil anos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GLACIAL",
+      "exibir": "Glacial",
+      "dica": "Era de muito gelo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MAMUTE",
+      "exibir": "Mamute",
+      "dica": "Elefante peludo extinto",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "DODO",
+      "exibir": "Dodô",
+      "dica": "Ave extinta que não voava",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TRILOBITA",
+      "exibir": "Trilobita",
+      "dica": "Fóssil marinho antigo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "AMMONITE",
+      "exibir": "Ammonite",
+      "dica": "Fóssil de concha espiralada",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "AMBAR",
+      "exibir": "Âmbar",
+      "dica": "Resina fossilizada que prende insetos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PTERODATILO",
+      "exibir": "Pterodátilo",
+      "dica": "Réptil voador extinto",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TRICERATOPS",
+      "exibir": "Triceratops",
+      "dica": "Dinossauro de três chifres",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "RASTRO",
+      "exibir": "Rastro",
+      "dica": "Pegada deixada por animais antigos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ADAPTACAO",
+      "exibir": "Adaptação",
+      "dica": "Ajuste ao ambiente",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "RNA",
+      "exibir": "RNA",
+      "dica": "Molécula que copia o DNA",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "AMINOACIDO",
+      "exibir": "Aminoácido",
+      "dica": "Bloco que forma as proteínas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GLICOSE",
+      "exibir": "Glicose",
+      "dica": "Açúcar usado pelas células",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "AMIDO",
+      "exibir": "Amido",
+      "dica": "Reserva de energia das plantas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CLOROPLASTO",
+      "exibir": "Cloroplasto",
+      "dica": "Parte da célula que faz fotossíntese",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MITOSE",
+      "exibir": "Mitose",
+      "dica": "Divisão celular que gera cópias",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MEIOSE",
+      "exibir": "Meiose",
+      "dica": "Divisão que gera gametas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GAMETA",
+      "exibir": "Gameta",
+      "dica": "Célula reprodutiva",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ZIGOTO",
+      "exibir": "Zigoto",
+      "dica": "Primeira célula do novo ser",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MUSCULAR",
+      "exibir": "Muscular",
+      "dica": "Tecido que se contrai",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "NERVOSO",
+      "exibir": "Nervoso",
+      "dica": "Tecido que conduz impulsos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "OSSEO",
+      "exibir": "Ósseo",
+      "dica": "Tecido dos ossos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SANGUINEO",
+      "exibir": "Sanguíneo",
+      "dica": "Tecido líquido do corpo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BEXIGA",
+      "exibir": "Bexiga",
+      "dica": "Guarda a urina",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BACO",
+      "exibir": "Baço",
+      "dica": "Órgão que filtra o sangue",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TIREOIDE",
+      "exibir": "Tireoide",
+      "dica": "Glândula do pescoço",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CORTEX",
+      "exibir": "Córtex",
+      "dica": "Camada externa do cérebro",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SENTIDO",
+      "exibir": "Sentido",
+      "dica": "Visão, audição ou tato",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "POSTURA",
+      "exibir": "Postura",
+      "dica": "Posição do corpo ao sentar",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "RESPIRAR",
+      "exibir": "Respirar",
+      "dica": "Trocar gases com o ambiente",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "INSPIRAR",
+      "exibir": "Inspirar",
+      "dica": "Puxar o ar",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "EXPIRAR",
+      "exibir": "Expirar",
+      "dica": "Soltar o ar",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "DIGERIR",
+      "exibir": "Digerir",
+      "dica": "Transformar o alimento",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ABSORVER",
+      "exibir": "Absorver",
+      "dica": "Captar nutrientes",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "EXCRETAR",
+      "exibir": "Excretar",
+      "dica": "Eliminar resíduos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SUAR",
+      "exibir": "Suar",
+      "dica": "Liberar suor",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TOSSIR",
+      "exibir": "Tossir",
+      "dica": "Reflexo para limpar a garganta",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ESPIRRO",
+      "exibir": "Espirro",
+      "dica": "Reflexo do nariz",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "BOCEJO",
+      "exibir": "Bocejo",
+      "dica": "Abertura da boca de sono",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SOLUCO",
+      "exibir": "Soluço",
+      "dica": "Contração do diafragma",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ARREPIO",
+      "exibir": "Arrepio",
+      "dica": "Reação da pele ao frio",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CALAFRIO",
+      "exibir": "Calafrio",
+      "dica": "Tremor súbito",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "DOR",
+      "exibir": "Dor",
+      "dica": "Sinal de alerta do corpo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PULSACAO",
+      "exibir": "Pulsação",
+      "dica": "Batida do coração sentida no pulso",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SORO",
+      "exibir": "Soro",
+      "dica": "Antídoto contra veneno",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ANESTESIA",
+      "exibir": "Anestesia",
+      "dica": "Elimina a dor na cirurgia",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CIRURGIA",
+      "exibir": "Cirurgia",
+      "dica": "Operação médica",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BISTURI",
+      "exibir": "Bisturi",
+      "dica": "Faca do cirurgião",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TOMOGRAFIA",
+      "exibir": "Tomografia",
+      "dica": "Exame de imagens em cortes",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "HEMOGRAMA",
+      "exibir": "Hemograma",
+      "dica": "Exame de sangue completo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "DIAGNOSTICO",
+      "exibir": "Diagnóstico",
+      "dica": "Descoberta da doença",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SINTOMA",
+      "exibir": "Sintoma",
+      "dica": "Sinal da doença",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "DOENCA",
+      "exibir": "Doença",
+      "dica": "Estado de mal-estar do corpo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CURA",
+      "exibir": "Cura",
+      "dica": "Fim de uma doença",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "POMADA",
+      "exibir": "Pomada",
+      "dica": "Remédio de passar na pele",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "XAROPE",
+      "exibir": "Xarope",
+      "dica": "Remédio líquido contra a tosse",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "COMPRIMIDO",
+      "exibir": "Comprimido",
+      "dica": "Remédio em pastilha",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "RECEITA",
+      "exibir": "Receita",
+      "dica": "Prescrição do médico",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "FARMACIA",
+      "exibir": "Farmácia",
+      "dica": "Loja de remédios",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "HOSPITAL",
+      "exibir": "Hospital",
+      "dica": "Local de tratamento",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ENFERMEIRO",
+      "exibir": "Enfermeiro",
+      "dica": "Cuida dos pacientes",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MEDICO",
+      "exibir": "Médico",
+      "dica": "Profissional que trata doentes",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "DENTISTA",
+      "exibir": "Dentista",
+      "dica": "Cuida dos dentes",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PEDIATRA",
+      "exibir": "Pediatra",
+      "dica": "Médico de crianças",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ORTOPEDISTA",
+      "exibir": "Ortopedista",
+      "dica": "Médico dos ossos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "VETERINARIO",
+      "exibir": "Veterinário",
+      "dica": "Médico de animais",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BIOLOGO",
+      "exibir": "Biólogo",
+      "dica": "Cientista da vida",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "QUIMICO",
+      "exibir": "Químico",
+      "dica": "Cientista das substâncias",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "FISICO",
+      "exibir": "Físico",
+      "dica": "Cientista da matéria e da energia",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "GEOLOGO",
+      "exibir": "Geólogo",
+      "dica": "Cientista das rochas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BOTANICO",
+      "exibir": "Botânico",
+      "dica": "Cientista das plantas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ENGENHEIRO",
+      "exibir": "Engenheiro",
+      "dica": "Projeta pontes e prédios",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ARQUITETO",
+      "exibir": "Arquiteto",
+      "dica": "Projeta casas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PROGRAMADOR",
+      "exibir": "Programador",
+      "dica": "Escreve códigos",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ARTIFICIAL",
+      "exibir": "Artificial",
+      "dica": "Feito pelo homem, não natural",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SENHA",
+      "exibir": "Senha",
+      "dica": "Segredo de acesso",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ARQUIVO",
+      "exibir": "Arquivo",
+      "dica": "Documento digital",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PASTA",
+      "exibir": "Pasta",
+      "dica": "Organiza arquivos no computador",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TOQUE",
+      "exibir": "Toque",
+      "dica": "Gesto na tela do celular",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CARREGADOR",
+      "exibir": "Carregador",
+      "dica": "Recarrega a bateria",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CABO",
+      "exibir": "Cabo",
+      "dica": "Fio de conexão",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "WIFI",
+      "exibir": "Wifi",
+      "dica": "Internet sem fio",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "BLUETOOTH",
+      "exibir": "Bluetooth",
+      "dica": "Conexão sem fio de curta distância",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "DRONE",
+      "exibir": "Drone",
+      "dica": "Aeronave sem piloto",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SCANNER",
+      "exibir": "Scanner",
+      "dica": "Digitaliza papéis",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SENSOR",
+      "exibir": "Sensor",
+      "dica": "Detecta mudanças no ambiente",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CHIP",
+      "exibir": "Chip",
+      "dica": "Circuito minúsculo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TRANSISTOR",
+      "exibir": "Transistor",
+      "dica": "Peça básica dos chips",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SILICIO",
+      "exibir": "Silício",
+      "dica": "Elemento da areia e dos chips",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LITIO",
+      "exibir": "Lítio",
+      "dica": "Metal das baterias",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GRAFENO",
+      "exibir": "Grafeno",
+      "dica": "Material fino feito de carbono",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ACO",
+      "exibir": "Aço",
+      "dica": "Liga de ferro e carbono",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BRONZE",
+      "exibir": "Bronze",
+      "dica": "Liga de cobre e estanho",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "LATAO",
+      "exibir": "Latão",
+      "dica": "Liga de cobre e zinco",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LIGA",
+      "exibir": "Liga",
+      "dica": "Mistura de metais",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TITANIO",
+      "exibir": "Titânio",
+      "dica": "Metal leve e resistente",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "NIQUEL",
+      "exibir": "Níquel",
+      "dica": "Metal das moedas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PLATINA",
+      "exibir": "Platina",
+      "dica": "Metal nobre mais raro que o ouro",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ESTANHO",
+      "exibir": "Estanho",
+      "dica": "Metal das latas antigas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "COBALTO",
+      "exibir": "Cobalto",
+      "dica": "Metal que dá cor azul",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "URANIO",
+      "exibir": "Urânio",
+      "dica": "Combustível nuclear",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "RADIOATIVO",
+      "exibir": "Radioativo",
+      "dica": "Que emite radiação",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ISOTOPO",
+      "exibir": "Isótopo",
+      "dica": "Átomo com número diferente de nêutrons",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FISSAO",
+      "exibir": "Fissão",
+      "dica": "Divisão do núcleo atômico",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ACELERADOR",
+      "exibir": "Acelerador",
+      "dica": "Máquina que lança partículas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BOSON",
+      "exibir": "Bóson",
+      "dica": "Partícula de Higgs",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "HIGGS",
+      "exibir": "Higgs",
+      "dica": "Cientista da partícula que dá massa",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TEMPO",
+      "exibir": "Tempo",
+      "dica": "Quarta dimensão de Einstein",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "DIMENSAO",
+      "exibir": "Dimensão",
+      "dica": "Direção do espaço",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PARADOXO",
+      "exibir": "Paradoxo",
+      "dica": "Contradição aparente",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LEI",
+      "exibir": "Lei",
+      "dica": "Regra científica",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MODELO",
+      "exibir": "Modelo",
+      "dica": "Representação simplificada",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PROTOTIPO",
+      "exibir": "Protótipo",
+      "dica": "Primeiro exemplar de um invento",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PATENTE",
+      "exibir": "Patente",
+      "dica": "Registro de uma invenção",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BEQUER",
+      "exibir": "Béquer",
+      "dica": "Copo de laboratório",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PROVETA",
+      "exibir": "Proveta",
+      "dica": "Tubo graduado de medir líquidos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PIPETA",
+      "exibir": "Pipeta",
+      "dica": "Tubo de pingar líquido",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ENSAIO",
+      "exibir": "Ensaio",
+      "dica": "Experimento em laboratório",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "FUNIL",
+      "exibir": "Funil",
+      "dica": "Passa líquidos para frascos",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "JALECO",
+      "exibir": "Jaleco",
+      "dica": "Roupa branca do laboratório",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LUVAS",
+      "exibir": "Luvas",
+      "dica": "Protegem as mãos no laboratório",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "LAMINA",
+      "exibir": "Lâmina",
+      "dica": "Vidro fino do microscópio",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "AMOSTRA",
+      "exibir": "Amostra",
+      "dica": "Pedaço para análise",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ANALISE",
+      "exibir": "Análise",
+      "dica": "Exame detalhado",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "RESULTADO",
+      "exibir": "Resultado",
+      "dica": "Fim do experimento",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CONTROLE",
+      "exibir": "Controle",
+      "dica": "Grupo de comparação do experimento",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "VARIAVEL",
+      "exibir": "Variável",
+      "dica": "Fator que muda no experimento",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CONSTANTE",
+      "exibir": "Constante",
+      "dica": "Valor que não muda",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "DOLLY",
+      "exibir": "Dolly",
+      "dica": "Ovelha clonada em 1996",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TRANSPLANTE",
+      "exibir": "Transplante",
+      "dica": "Troca de órgão",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PROTESE",
+      "exibir": "Prótese",
+      "dica": "Peça que substitui parte do corpo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MARCAPASSO",
+      "exibir": "Marcapasso",
+      "dica": "Aparelho que regula o coração",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "OCULOS",
+      "exibir": "Óculos",
+      "dica": "Ajudam a enxergar",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MULETA",
+      "exibir": "Muleta",
+      "dica": "Apoio para andar",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BRAILLE",
+      "exibir": "Braille",
+      "dica": "Escrita em relevo para cegos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LIBRAS",
+      "exibir": "Libras",
+      "dica": "Língua de sinais brasileira",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "DEFICIENCIA",
+      "exibir": "Deficiência",
+      "dica": "Limitação física ou sensorial",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "INCLUSAO",
+      "exibir": "Inclusão",
+      "dica": "Acolher a todos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CICLO",
+      "exibir": "Ciclo",
+      "dica": "Sequência que se repete",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "EVAPORAR",
+      "exibir": "Evaporar",
+      "dica": "Passar de líquido a gás",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CONDENSAR",
+      "exibir": "Condensar",
+      "dica": "Passar de gás a líquido",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "INFILTRAR",
+      "exibir": "Infiltrar",
+      "dica": "Penetrar no solo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "AQUIFERO",
+      "exibir": "Aquífero",
+      "dica": "Reservatório natural de água subterrânea",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GUARANI",
+      "exibir": "Guarani",
+      "dica": "Aquífero gigante da América do Sul",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "REPRESA",
+      "exibir": "Represa",
+      "dica": "Acumula água de rio",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "POTAVEL",
+      "exibir": "Potável",
+      "dica": "Água boa para beber",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "POLUENTE",
+      "exibir": "Poluente",
+      "dica": "Substância que contamina",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "RECICLAR",
+      "exibir": "Reciclar",
+      "dica": "Dar nova vida ao material",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "COLETA",
+      "exibir": "Coleta",
+      "dica": "Seleção do lixo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SELETIVA",
+      "exibir": "Seletiva",
+      "dica": "Tipo de coleta que separa o lixo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "COMPOSTAR",
+      "exibir": "Compostar",
+      "dica": "Transformar sobra em adubo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "RENOVAVEL",
+      "exibir": "Renovável",
+      "dica": "Energia que se recupera",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CARVAO",
+      "exibir": "Carvão",
+      "dica": "Combustível mineral negro",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "BIOMASSA",
+      "exibir": "Biomassa",
+      "dica": "Energia de resíduos orgânicos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GEOTERMICA",
+      "exibir": "Geotérmica",
+      "dica": "Energia do calor da Terra",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "HIBRIDO",
+      "exibir": "Híbrido",
+      "dica": "Carro que usa dois tipos de energia",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ELETRICO",
+      "exibir": "Elétrico",
+      "dica": "Carro movido a bateria",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TREM",
+      "exibir": "Trem",
+      "dica": "Veículo sobre trilhos",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "BALAO",
+      "exibir": "Balão",
+      "dica": "Veículo que sobe com ar quente",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PARAQUEDAS",
+      "exibir": "Paraquedas",
+      "dica": "Reduz a velocidade da queda",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PLANADOR",
+      "exibir": "Planador",
+      "dica": "Aeronave sem motor",
+      "nivel": 3,
+      "ativa": true
     }
   ]
 }

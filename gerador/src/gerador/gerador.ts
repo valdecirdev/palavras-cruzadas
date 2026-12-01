@@ -64,7 +64,8 @@ export function escolherCandidatas(
   const doNivel = banco.palavras.filter((w) => w.ativa && p.niveisPalavra.includes(w.nivel));
   const corte = somarDias(data, -JANELA_DIAS);
   const livres = doNivel.filter((w) => !historico[w.resposta] || historico[w.resposta] <= corte);
-  const minimo = p.max * 2;
+  // pool mínimo: grande o bastante para o encaixe achar cruzamentos, pequeno o bastante para só entrar o que está "descansado"
+  const minimo = Math.max(p.max * 4, 40);
   if (livres.length >= minimo) return livres;
   // banco pequeno: a janela efetiva encolhe, reaproveitando primeiro o que foi usado há mais tempo
   const usadas = doNivel
@@ -277,21 +278,30 @@ export function gerarGrade(entrada: EntradaGerador): Grade {
     : entrada;
   const p = PARAMETROS[e.nivel];
   const historico = e.historico ?? {};
-  const candidatas = escolherCandidatas(e.banco, p, e.data, historico);
   const tentativas = e.tentativas ?? TENTATIVAS;
-
-  const grade = tentar(e, p, candidatas, tentativas);
-  if (grade) return grade;
-
-  // plano B (bancos pequenos ou grades difíceis de encaixar): pesos da seção 6, sem o passo de densidade
   const basico: Parametros = { ...p, pesoCruzamento: 10, pesoCruzamentoTentativa: 20, densificar: false };
-  const reserva = tentar(e, basico, candidatas, tentativas);
-  if (reserva) return reserva;
 
-  // último recurso: ignora a janela do histórico e usa todas as palavras ativas do nível
-  const todas = e.banco.palavras.filter((w) => w.ativa && p.niveisPalavra.includes(w.nivel));
-  const ultima = tentar(e, basico, todas, tentativas);
-  if (ultima) return ultima;
+  // Pool em degraus: começa só com o que está "descansado" (fora da janela do histórico) e, se o encaixe
+  // não fechar a grade, vai incluindo as palavras usadas há mais tempo antes das usadas há pouco.
+  // Assim a palavra de ontem só entra em último caso, em vez de o gerador ignorar o histórico de uma vez.
+  const doNivel = e.banco.palavras.filter((w) => w.ativa && p.niveisPalavra.includes(w.nivel));
+  const maisAntigasPrimeiro = [...doNivel].sort(
+    (a, b) =>
+      (historico[a.resposta] ?? '').localeCompare(historico[b.resposta] ?? '') || a.resposta.localeCompare(b.resposta),
+  );
+  const inicial = escolherCandidatas(e.banco, p, e.data, historico);
+  const degraus = [inicial.length, Math.ceil(inicial.length * 1.5), inicial.length * 3, doNivel.length]
+    .map((n) => Math.min(n, doNivel.length))
+    .filter((n, i, todos) => i === 0 || n > todos[i - 1]);
+
+  for (const [i, tamanho] of degraus.entries()) {
+    const candidatas = i === 0 ? inicial : maisAntigasPrimeiro.slice(0, tamanho);
+    const grade = tentar(e, p, candidatas, tentativas);
+    if (grade) return grade;
+    // plano B (grades difíceis de encaixar): pesos da seção 6, sem o passo de densidade
+    const reserva = tentar(e, basico, candidatas, tentativas);
+    if (reserva) return reserva;
+  }
   throw new ErroGerador(`Não foi possível gerar ${e.tema} em ${e.data} com ${tentativas} tentativas`);
 }
 

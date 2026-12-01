@@ -1051,6 +1051,3982 @@
       "dica": "Ginasta americana de saltos incríveis",
       "nivel": 3,
       "ativa": true
+    },
+    {
+      "resposta": "ESPORTE",
+      "exibir": "Esporte",
+      "dica": "Atividade física com regras e disputa",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "JOGADOR",
+      "exibir": "Jogador",
+      "dica": "Quem joga uma partida",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "EQUIPE",
+      "exibir": "Equipe",
+      "dica": "Grupo que compete junto",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ADVERSARIO",
+      "exibir": "Adversário",
+      "dica": "Quem está do outro lado da disputa",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "RIVAL",
+      "exibir": "Rival",
+      "dica": "Oponente de longa data",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CLASSICO",
+      "exibir": "Clássico",
+      "dica": "Jogo entre grandes rivais",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PARTIDA",
+      "exibir": "Partida",
+      "dica": "Disputa entre dois times",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TEMPO",
+      "exibir": "Tempo",
+      "dica": "Cada metade do jogo de futebol",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "INTERVALO",
+      "exibir": "Intervalo",
+      "dica": "Pausa entre os dois tempos",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ACRESCIMO",
+      "exibir": "Acréscimo",
+      "dica": "Minutos extras dados pelo árbitro",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PRORROGACAO",
+      "exibir": "Prorrogação",
+      "dica": "Tempo extra em jogo empatado",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "DECISAO",
+      "exibir": "Decisão",
+      "dica": "Jogo que define o campeão",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SEMIFINAL",
+      "exibir": "Semifinal",
+      "dica": "Fase anterior à decisão",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "OITAVAS",
+      "exibir": "Oitavas",
+      "dica": "Fase com dezesseis times",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "QUARTAS",
+      "exibir": "Quartas",
+      "dica": "Fase com oito times",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "GRUPO",
+      "exibir": "Grupo",
+      "dica": "Divisão inicial de uma copa",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ACESSO",
+      "exibir": "Acesso",
+      "dica": "Subida para a divisão superior",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "LIGA",
+      "exibir": "Liga",
+      "dica": "Conjunto de clubes numa competição",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TORNEIO",
+      "exibir": "Torneio",
+      "dica": "Competição com várias fases",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MUNDIAL",
+      "exibir": "Mundial",
+      "dica": "Campeonato entre os melhores do mundo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "BRASILEIRAO",
+      "exibir": "Brasileirão",
+      "dica": "Campeonato nacional de futebol",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PAULISTAO",
+      "exibir": "Paulistão",
+      "dica": "Estadual de São Paulo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CARIOCA",
+      "exibir": "Carioca",
+      "dica": "Estadual do Rio de Janeiro",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "FLAMENGO",
+      "exibir": "Flamengo",
+      "dica": "Rubro-negro mais popular do país",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CORINTHIANS",
+      "exibir": "Corinthians",
+      "dica": "Timão de São Paulo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PALMEIRAS",
+      "exibir": "Palmeiras",
+      "dica": "Verdão paulista",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SANTOS",
+      "exibir": "Santos",
+      "dica": "Time do Peixe, de Pelé",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "VASCO",
+      "exibir": "Vasco",
+      "dica": "Gigante da Colina",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "FLUMINENSE",
+      "exibir": "Fluminense",
+      "dica": "Tricolor das Laranjeiras",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BOTAFOGO",
+      "exibir": "Botafogo",
+      "dica": "Estrela solitária carioca",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "GREMIO",
+      "exibir": "Grêmio",
+      "dica": "Tricolor gaúcho",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CRUZEIRO",
+      "exibir": "Cruzeiro",
+      "dica": "Raposa de Minas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ATLETICO",
+      "exibir": "Atlético",
+      "dica": "Galo de Minas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BAHIA",
+      "exibir": "Bahia",
+      "dica": "Esquadrão de Aço",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SPORT",
+      "exibir": "Sport",
+      "dica": "Leão da Ilha do Retiro",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FORTALEZA",
+      "exibir": "Fortaleza",
+      "dica": "Leão do Pici",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "JUVENTUS",
+      "exibir": "Juventus",
+      "dica": "Velha Senhora da Itália",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BARCELONA",
+      "exibir": "Barcelona",
+      "dica": "Time catalão de Messi",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PELE",
+      "exibir": "Pelé",
+      "dica": "Rei do futebol",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MARADONA",
+      "exibir": "Maradona",
+      "dica": "Ídolo argentino da mão de Deus",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CRUYFF",
+      "exibir": "Cruyff",
+      "dica": "Craque holandês do carrossel",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ZIDANE",
+      "exibir": "Zidane",
+      "dica": "Craque francês da cabeçada em 2006",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ROMARIO",
+      "exibir": "Romário",
+      "dica": "Baixinho artilheiro do tetra",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "RIVALDO",
+      "exibir": "Rivaldo",
+      "dica": "Craque pentacampeão de canhota",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "KAKA",
+      "exibir": "Kaká",
+      "dica": "Meia brasileiro eleito melhor do mundo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CAFU",
+      "exibir": "Cafu",
+      "dica": "Lateral capitão do penta",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TAFFAREL",
+      "exibir": "Taffarel",
+      "dica": "Goleiro do tetra",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CASILLAS",
+      "exibir": "Casillas",
+      "dica": "Goleiro espanhol campeão do mundo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BUFFON",
+      "exibir": "Buffon",
+      "dica": "Goleiro lendário italiano",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MBAPPE",
+      "exibir": "Mbappé",
+      "dica": "Atacante francês veloz",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "HAALAND",
+      "exibir": "Haaland",
+      "dica": "Artilheiro norueguês gigante",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "RODRYGO",
+      "exibir": "Rodrygo",
+      "dica": "Atacante brasileiro do Real",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CRISTIANO",
+      "exibir": "Cristiano",
+      "dica": "Ronaldo, o CR7",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "VOLEIO",
+      "exibir": "Voleio",
+      "dica": "Chute sem deixar a bola quicar",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "COBRANCA",
+      "exibir": "Cobrança",
+      "dica": "Chute de falta ou pênalti",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ZAGA",
+      "exibir": "Zaga",
+      "dica": "Defesa do time",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MEIO",
+      "exibir": "Meio",
+      "dica": "Campo, setor entre defesa e ataque",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "LATERAL",
+      "exibir": "Lateral",
+      "dica": "Jogador que corre pelas beiradas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "VOLANTE",
+      "exibir": "Volante",
+      "dica": "Meio-campista que protege a defesa",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PONTA",
+      "exibir": "Ponta",
+      "dica": "Atacante que joga pela beirada",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "NUMERO",
+      "exibir": "Número",
+      "dica": "O que a camisa traz nas costas",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "FAIXA",
+      "exibir": "Faixa",
+      "dica": "Do capitão no braço",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MEIAO",
+      "exibir": "Meião",
+      "dica": "Peça que cobre a canela",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LUVA",
+      "exibir": "Luva",
+      "dica": "Calça as mãos do goleiro",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TRAVE",
+      "exibir": "Trave",
+      "dica": "Poste lateral do gol",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TRAVESSAO",
+      "exibir": "Travessão",
+      "dica": "Barra horizontal do gol",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "GRAMADO",
+      "exibir": "Gramado",
+      "dica": "Piso do estádio",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "GRAMA",
+      "exibir": "Grama",
+      "dica": "Cobre o campo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "IMPEDIDO",
+      "exibir": "Impedido",
+      "dica": "Posição irregular do atacante",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "EXPULSAO",
+      "exibir": "Expulsão",
+      "dica": "Saída definitiva de um jogador",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ADVERTENCIA",
+      "exibir": "Advertência",
+      "dica": "Aviso do árbitro",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "VAR",
+      "exibir": "VAR",
+      "dica": "Tecnologia que revê lances",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TREINADOR",
+      "exibir": "Treinador",
+      "dica": "Quem comanda o time",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ESCALACAO",
+      "exibir": "Escalação",
+      "dica": "Lista dos titulares",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TITULAR",
+      "exibir": "Titular",
+      "dica": "Jogador que começa jogando",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CRAQUE",
+      "exibir": "Craque",
+      "dica": "Jogador excepcional",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ESTREANTE",
+      "exibir": "Estreante",
+      "dica": "Quem joga a primeira vez",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "VETERANO",
+      "exibir": "Veterano",
+      "dica": "Jogador com muita experiência",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PROMESSA",
+      "exibir": "Promessa",
+      "dica": "Jovem talento esperado",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CABECEIO",
+      "exibir": "Cabeceio",
+      "dica": "Toque na bola com a testa",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CARRINHO",
+      "exibir": "Carrinho",
+      "dica": "Entrada deslizando no gramado",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CHAPEU",
+      "exibir": "Chapéu",
+      "dica": "Drible por cima do adversário",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CANETA",
+      "exibir": "Caneta",
+      "dica": "Drible entre as pernas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PEDALADA",
+      "exibir": "Pedalada",
+      "dica": "Drible de passar o pé sobre a bola",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ELASTICO",
+      "exibir": "Elástico",
+      "dica": "Drible de Rivellino",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LENCOL",
+      "exibir": "Lençol",
+      "dica": "Passe por cima, sem deixar chance ao rival",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GOLACO",
+      "exibir": "Golaço",
+      "dica": "Gol espetacular",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ASSISTENCIA",
+      "exibir": "Assistência",
+      "dica": "Passe para gol",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CRUZAMENTO",
+      "exibir": "Cruzamento",
+      "dica": "Bola levantada para a área",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "AREA",
+      "exibir": "Área",
+      "dica": "Região onde o goleiro pega com a mão",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MARCACAO",
+      "exibir": "Marcação",
+      "dica": "Ato de vigiar o rival",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CONTRA",
+      "exibir": "Contra",
+      "dica": "Ataque rápido após recuperar a bola",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PRESSAO",
+      "exibir": "Pressão",
+      "dica": "Marcação alta sobre o rival",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TATICA",
+      "exibir": "Tática",
+      "dica": "Estratégia do técnico",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ESQUEMA",
+      "exibir": "Esquema",
+      "dica": "Formação do time em campo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "RETRANCA",
+      "exibir": "Retranca",
+      "dica": "Defesa exagerada",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GOLEADA",
+      "exibir": "Goleada",
+      "dica": "Vitória com muitos gols de diferença",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "RESULTADO",
+      "exibir": "Resultado",
+      "dica": "Fim da conta do jogo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ZEBRA",
+      "exibir": "Zebra",
+      "dica": "Resultado improvável",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "VIRADA",
+      "exibir": "Virada",
+      "dica": "Quando o time perde e depois vence",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "REMONTADA",
+      "exibir": "Remontada",
+      "dica": "Reação histórica após grande desvantagem",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "INVICTO",
+      "exibir": "Invicto",
+      "dica": "Sem nenhuma derrota",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TRICAMPEAO",
+      "exibir": "Tricampeão",
+      "dica": "Campeão três vezes",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PENTA",
+      "exibir": "Penta",
+      "dica": "Quinto título do Brasil",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TETRA",
+      "exibir": "Tetra",
+      "dica": "Quarto título do Brasil",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "HEXA",
+      "exibir": "Hexa",
+      "dica": "Sexto título, sonho do torcedor",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "HINO",
+      "exibir": "Hino",
+      "dica": "Música cantada antes do jogo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ORGANIZADA",
+      "exibir": "Organizada",
+      "dica": "Tipo de torcida de camisa uniforme",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BATERIA",
+      "exibir": "Bateria",
+      "dica": "Instrumentos da torcida",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CANTICO",
+      "exibir": "Cântico",
+      "dica": "Música da arquibancada",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FANATICO",
+      "exibir": "Fanático",
+      "dica": "Torcedor apaixonado",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "INGRESSO",
+      "exibir": "Ingresso",
+      "dica": "Bilhete para entrar",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "AMBULANTE",
+      "exibir": "Ambulante",
+      "dica": "Vendedor nas redondezas do estádio",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MORUMBI",
+      "exibir": "Morumbi",
+      "dica": "Estádio do São Paulo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PACAEMBU",
+      "exibir": "Pacaembu",
+      "dica": "Estádio paulistano histórico",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MINEIRAO",
+      "exibir": "Mineirão",
+      "dica": "Gigante de Belo Horizonte",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "WEMBLEY",
+      "exibir": "Wembley",
+      "dica": "Estádio inglês histórico",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "OLIMPICO",
+      "exibir": "Olímpico",
+      "dica": "Adjetivo dos Jogos antigos",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "JOGOS",
+      "exibir": "Jogos",
+      "dica": "Disputa dos Pan-Americanos",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PAN",
+      "exibir": "Pan",
+      "dica": "Americano, competição continental",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PARALIMPICO",
+      "exibir": "Paralímpico",
+      "dica": "Atleta do evento adaptado",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CHAMA",
+      "exibir": "Chama",
+      "dica": "Fogo da tocha olímpica",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ARGOLA",
+      "exibir": "Argola",
+      "dica": "Símbolo de cada continente nas Olimpíadas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ANEIS",
+      "exibir": "Anéis",
+      "dica": "Cinco círculos olímpicos",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "OURO",
+      "exibir": "Ouro",
+      "dica": "Medalha do primeiro lugar",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PRATA",
+      "exibir": "Prata",
+      "dica": "Medalha do segundo lugar",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "BRONZE",
+      "exibir": "Bronze",
+      "dica": "Medalha do terceiro lugar",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "RECORDE",
+      "exibir": "Recorde",
+      "dica": "Marca nunca antes alcançada",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MARCA",
+      "exibir": "Marca",
+      "dica": "Resultado numérico do atleta",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CRONOMETRO",
+      "exibir": "Cronômetro",
+      "dica": "Mede o tempo da prova",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SPRINT",
+      "exibir": "Sprint",
+      "dica": "Corrida de velocidade",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "VELOCISTA",
+      "exibir": "Velocista",
+      "dica": "Corredor de cem metros",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "FUNDISTA",
+      "exibir": "Fundista",
+      "dica": "Corredor de longas distâncias",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "OBSTACULO",
+      "exibir": "Obstáculo",
+      "dica": "Item da corrida de barreiras",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "VARA",
+      "exibir": "Vara",
+      "dica": "Instrumento do salto de altura máxima",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TRIPLO",
+      "exibir": "Triplo",
+      "dica": "Salto em três etapas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ALTURA",
+      "exibir": "Altura",
+      "dica": "Medida do salto da barra",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PESO",
+      "exibir": "Peso",
+      "dica": "Arremesso de bola de ferro",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ARREMESSO",
+      "exibir": "Arremesso",
+      "dica": "Lançamento da bola ou do peso",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "DECATLO",
+      "exibir": "Decatlo",
+      "dica": "Dez provas num só atleta",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "HEPTATLO",
+      "exibir": "Heptatlo",
+      "dica": "Sete provas de atletismo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PENTATLO",
+      "exibir": "Pentatlo",
+      "dica": "Cinco modalidades num só esporte",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MARCHA",
+      "exibir": "Marcha",
+      "dica": "Corrida sem correr de verdade",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "NADO",
+      "exibir": "Nado",
+      "dica": "Estilo de natação",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CRAWL",
+      "exibir": "Crawl",
+      "dica": "Estilo livre na piscina",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BORBOLETA",
+      "exibir": "Borboleta",
+      "dica": "Nado de braços simultâneos",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "COSTAS",
+      "exibir": "Costas",
+      "dica": "Nado de barriga para cima",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PEITO",
+      "exibir": "Peito",
+      "dica": "Nado do sapinho",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MEDLEY",
+      "exibir": "Medley",
+      "dica": "Revezamento de estilos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TRAMPOLIM",
+      "exibir": "Trampolim",
+      "dica": "Prancha dos saltos ornamentais",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PLATAFORMA",
+      "exibir": "Plataforma",
+      "dica": "Altura dos saltos ornamentais",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MERGULHADOR",
+      "exibir": "Mergulhador",
+      "dica": "Quem explora o fundo do mar",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SURFISTA",
+      "exibir": "Surfista",
+      "dica": "Quem cavalga as ondas",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ONDA",
+      "exibir": "Onda",
+      "dica": "Terreno do surfista",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PRANCHA",
+      "exibir": "Prancha",
+      "dica": "Equipamento do surfista",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "QUILHA",
+      "exibir": "Quilha",
+      "dica": "Parte de baixo da prancha",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MARE",
+      "exibir": "Maré",
+      "dica": "Variação do nível do mar",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BODYBOARD",
+      "exibir": "Bodyboard",
+      "dica": "Surfe deitado numa prancha curta",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "WINDSURFE",
+      "exibir": "Windsurfe",
+      "dica": "Prancha com vela",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CAIAQUE",
+      "exibir": "Caiaque",
+      "dica": "Barco leve de remo duplo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "REMADOR",
+      "exibir": "Remador",
+      "dica": "Quem usa os remos",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "REGATA",
+      "exibir": "Regata",
+      "dica": "Corrida de barcos",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "VELEIRO",
+      "exibir": "Veleiro",
+      "dica": "Barco de vela",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SKATISTA",
+      "exibir": "Skatista",
+      "dica": "Quem anda de skate",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "RAMPA",
+      "exibir": "Rampa",
+      "dica": "Estrutura do skate",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MANOBRA",
+      "exibir": "Manobra",
+      "dica": "Truque de skate ou patins",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "KICKFLIP",
+      "exibir": "Kickflip",
+      "dica": "Manobra com giro da prancha",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PATINS",
+      "exibir": "Patins",
+      "dica": "Calçado com rodinhas",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ROLLER",
+      "exibir": "Roller",
+      "dica": "Patins em inglês",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BMX",
+      "exibir": "BMX",
+      "dica": "Bicicleta de manobras",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CICLISTA",
+      "exibir": "Ciclista",
+      "dica": "Quem pedala",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PEDAL",
+      "exibir": "Pedal",
+      "dica": "Peça que move a bicicleta",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "BIKE",
+      "exibir": "Bike",
+      "dica": "Bicicleta em inglês",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TOUR",
+      "exibir": "Tour",
+      "dica": "De France, famosa volta ciclística",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CAPACETE",
+      "exibir": "Capacete",
+      "dica": "Protege a cabeça do ciclista",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PELOTAO",
+      "exibir": "Pelotão",
+      "dica": "Grupo de ciclistas juntos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ESCALADA",
+      "exibir": "Escalada",
+      "dica": "Subida de paredões",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ALPINISMO",
+      "exibir": "Alpinismo",
+      "dica": "Subida de montanhas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TRILHA",
+      "exibir": "Trilha",
+      "dica": "Caminho natural percorrido a pé",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CAMINHADA",
+      "exibir": "Caminhada",
+      "dica": "Marcha leve",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CORREDOR",
+      "exibir": "Corredor",
+      "dica": "Quem pratica corrida",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SET",
+      "exibir": "Set",
+      "dica": "Parte do jogo de tênis ou vôlei",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "GAME",
+      "exibir": "Game",
+      "dica": "Parte de um set no tênis",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "DEUCE",
+      "exibir": "Deuce",
+      "dica": "Empate em 40 no tênis",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ACE",
+      "exibir": "Ace",
+      "dica": "Saque que o adversário nem toca",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SMASH",
+      "exibir": "Smash",
+      "dica": "Golpe forte do alto no tênis",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BACKHAND",
+      "exibir": "Backhand",
+      "dica": "Golpe de costas da mão",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FOREHAND",
+      "exibir": "Forehand",
+      "dica": "Golpe de frente da mão",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SAIBRO",
+      "exibir": "Saibro",
+      "dica": "Piso de terra de Roland Garros",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "WIMBLEDON",
+      "exibir": "Wimbledon",
+      "dica": "Torneio inglês de grama",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "KUERTEN",
+      "exibir": "Kuerten",
+      "dica": "Sobrenome do Guga",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SERENA",
+      "exibir": "Serena",
+      "dica": "Williams, estrela do tênis feminino",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "DJOKOVIC",
+      "exibir": "Djokovic",
+      "dica": "Tenista sérvio campeão",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PINGPONG",
+      "exibir": "Pingpong",
+      "dica": "Tênis de mesa",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ENTERRADA",
+      "exibir": "Enterrada",
+      "dica": "Cesta em que se bate a bola no aro",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "GARRAFAO",
+      "exibir": "Garrafão",
+      "dica": "Área pintada perto da cesta",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "REBOTE",
+      "exibir": "Rebote",
+      "dica": "Bola que volta da tabela",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BANDEJA",
+      "exibir": "Bandeja",
+      "dica": "Cesta com um passo de arremesso",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ARMADOR",
+      "exibir": "Armador",
+      "dica": "Organizador do basquete",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PIVO",
+      "exibir": "Pivô",
+      "dica": "Jogador alto perto do garrafão",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "NBA",
+      "exibir": "NBA",
+      "dica": "Liga americana de basquete",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "LAKERS",
+      "exibir": "Lakers",
+      "dica": "Time de Los Angeles de LeBron",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BULLS",
+      "exibir": "Bulls",
+      "dica": "Time de Michael Jordan",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CURRY",
+      "exibir": "Curry",
+      "dica": "Astro dos arremessos de três",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LEBRON",
+      "exibir": "LeBron",
+      "dica": "Rei de Los Angeles",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "OSCAR",
+      "exibir": "Oscar",
+      "dica": "Schmidt, o Mão Santa",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "HORTENCIA",
+      "exibir": "Hortência",
+      "dica": "Rainha do basquete brasileiro",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BLOQUEIO",
+      "exibir": "Bloqueio",
+      "dica": "Defesa na rede do vôlei",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "LEVANTADOR",
+      "exibir": "Levantador",
+      "dica": "Armador do vôlei",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LIBERO",
+      "exibir": "Líbero",
+      "dica": "Defensor de uniforme diferente no vôlei",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "RODIZIO",
+      "exibir": "Rodízio",
+      "dica": "Troca de posições no vôlei",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MANCHETE",
+      "exibir": "Manchete",
+      "dica": "Toque com os antebraços",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TOQUE",
+      "exibir": "Toque",
+      "dica": "Passe com a ponta dos dedos",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PRAIA",
+      "exibir": "Praia",
+      "dica": "Cenário do vôlei de areia",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "AREIA",
+      "exibir": "Areia",
+      "dica": "Piso do vôlei de praia",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "DUPLA",
+      "exibir": "Dupla",
+      "dica": "Formato do vôlei de praia",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "FRESCOBOL",
+      "exibir": "Frescobol",
+      "dica": "Raquetes de praia sem rede",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ALTINHA",
+      "exibir": "Altinha",
+      "dica": "Jogo de manter a bola no ar",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FUTVOLEI",
+      "exibir": "Futvôlei",
+      "dica": "Futebol sobre a rede",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PENALTIS",
+      "exibir": "Pênaltis",
+      "dica": "Disputa para desempatar",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "COBRADOR",
+      "exibir": "Cobrador",
+      "dica": "Quem bate o pênalti",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "LUVAS",
+      "exibir": "Luvas",
+      "dica": "Equipamento do guarda-meta",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "FRANGO",
+      "exibir": "Frango",
+      "dica": "Gol fácil que o goleiro engole",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PAREDAO",
+      "exibir": "Paredão",
+      "dica": "Goleiro intransponível",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BOXEADOR",
+      "exibir": "Boxeador",
+      "dica": "Lutador de luvas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "RINGUE",
+      "exibir": "Ringue",
+      "dica": "Quadrilátero do boxe",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SOCO",
+      "exibir": "Soco",
+      "dica": "Golpe do boxe",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "GANCHO",
+      "exibir": "Gancho",
+      "dica": "Golpe curvo do boxe",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CRUZADO",
+      "exibir": "Cruzado",
+      "dica": "Golpe lateral do boxe",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "NOCAUTE",
+      "exibir": "Nocaute",
+      "dica": "Derrota por queda sem levantar",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ROUND",
+      "exibir": "Round",
+      "dica": "Cada rodada de uma luta",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "GONGO",
+      "exibir": "Gongo",
+      "dica": "Soa para marcar o fim do round",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CINTURAO",
+      "exibir": "Cinturão",
+      "dica": "Prêmio do campeão de luta",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ALI",
+      "exibir": "Ali",
+      "dica": "Muhammad, o maior de todos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TYSON",
+      "exibir": "Tyson",
+      "dica": "Mike, o peso-pesado de orelhas mordidas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ANDERSON",
+      "exibir": "Anderson",
+      "dica": "Silva, o Spider do MMA",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MMA",
+      "exibir": "MMA",
+      "dica": "Artes marciais mistas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "UFC",
+      "exibir": "UFC",
+      "dica": "Maior evento de MMA",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "KIMONO",
+      "exibir": "Kimono",
+      "dica": "Roupa de judô e karatê",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TATAME",
+      "exibir": "Tatame",
+      "dica": "Colchonete das artes marciais",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "LUTADOR",
+      "exibir": "Lutador",
+      "dica": "Quem sobe no ringue ou tatame",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SENSEI",
+      "exibir": "Sensei",
+      "dica": "Mestre das artes marciais",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "DOJO",
+      "exibir": "Dojo",
+      "dica": "Local de treino das artes marciais",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CHAVE",
+      "exibir": "Chave",
+      "dica": "De braço, golpe de imobilização",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ESGRIMISTA",
+      "exibir": "Esgrimista",
+      "dica": "Lutador de espada leve",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FLORETE",
+      "exibir": "Florete",
+      "dica": "Espada leve da esgrima",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SABRE",
+      "exibir": "Sabre",
+      "dica": "Espada de esgrima",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ARCO",
+      "exibir": "Arco",
+      "dica": "Instrumento do tiro com flechas",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "FLECHA",
+      "exibir": "Flecha",
+      "dica": "Disparada pelo arco",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ALVO",
+      "exibir": "Alvo",
+      "dica": "Mira do arqueiro",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MIRA",
+      "exibir": "Mira",
+      "dica": "Ponto de pontaria",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CARABINA",
+      "exibir": "Carabina",
+      "dica": "Arma do tiro esportivo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "HALTERE",
+      "exibir": "Haltere",
+      "dica": "Peso levantado na musculação",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SUPINO",
+      "exibir": "Supino",
+      "dica": "Exercício deitado de empurrar a barra",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "AGACHAMENTO",
+      "exibir": "Agachamento",
+      "dica": "Exercício que flexiona os joelhos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BARRA",
+      "exibir": "Barra",
+      "dica": "Instrumento do exercício de puxar o corpo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ESTEIRA",
+      "exibir": "Esteira",
+      "dica": "Aparelho para correr na academia",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SPINNING",
+      "exibir": "Spinning",
+      "dica": "Aula de bicicleta ergométrica",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ZUMBA",
+      "exibir": "Zumba",
+      "dica": "Aula de dança aeróbica",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "AEROBICA",
+      "exibir": "Aeróbica",
+      "dica": "Ginástica de ritmo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "DIETA",
+      "exibir": "Dieta",
+      "dica": "Controle de alimentação do atleta",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "HIDRATACAO",
+      "exibir": "Hidratação",
+      "dica": "Beber água durante o esforço",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LESAO",
+      "exibir": "Lesão",
+      "dica": "Machucado do atleta",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MACA",
+      "exibir": "Maca",
+      "dica": "Transporta o jogador machucado",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "DOPING",
+      "exibir": "Doping",
+      "dica": "Uso proibido de substâncias",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ARGOLAS",
+      "exibir": "Argolas",
+      "dica": "Aparelho da ginástica masculina",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CAVALO",
+      "exibir": "Cavalo",
+      "dica": "Aparelho com alças da ginástica",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PARALELAS",
+      "exibir": "Paralelas",
+      "dica": "Barras do ginasta",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SOLO",
+      "exibir": "Solo",
+      "dica": "Prova de coreografia da ginástica",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ARTHUR",
+      "exibir": "Arthur",
+      "dica": "Zanetti, campeão olímpico das argolas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "DAIANE",
+      "exibir": "Daiane",
+      "dica": "Dos Santos, ginasta do duplo twist",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "REBECA",
+      "exibir": "Rebeca",
+      "dica": "Andrade, ginasta de várias medalhas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "DIEGO",
+      "exibir": "Diego",
+      "dica": "Hypolito, ginasta do solo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "HAMILTON",
+      "exibir": "Hamilton",
+      "dica": "Heptacampeão da Fórmula 1",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SCHUMACHER",
+      "exibir": "Schumacher",
+      "dica": "Alemão heptacampeão da F1",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PROST",
+      "exibir": "Prost",
+      "dica": "Professor da Fórmula 1",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PIQUET",
+      "exibir": "Piquet",
+      "dica": "Tricampeão brasileiro de F1",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FITTIPALDI",
+      "exibir": "Fittipaldi",
+      "dica": "Primeiro campeão brasileiro de F1",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BARRICHELLO",
+      "exibir": "Barrichello",
+      "dica": "Rubinho, piloto brasileiro",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PNEU",
+      "exibir": "Pneu",
+      "dica": "Parte que encosta no asfalto",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "BANDEIRADA",
+      "exibir": "Bandeirada",
+      "dica": "Fim da corrida",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "POLE",
+      "exibir": "Pole",
+      "dica": "Largada em primeiro lugar",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "KART",
+      "exibir": "Kart",
+      "dica": "Veículo pequeno de corrida",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "RALI",
+      "exibir": "Rali",
+      "dica": "Corrida em estradas de terra",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MOTOCROSS",
+      "exibir": "Motocross",
+      "dica": "Corrida de moto na terra",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "RODEIO",
+      "exibir": "Rodeio",
+      "dica": "Prova de montaria em touros",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PEAO",
+      "exibir": "Peão",
+      "dica": "Quem monta no touro",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "LACO",
+      "exibir": "Laço",
+      "dica": "Instrumento do vaqueiro",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "VAQUEJADA",
+      "exibir": "Vaquejada",
+      "dica": "Disputa nordestina com bois",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TACO",
+      "exibir": "Taco",
+      "dica": "Instrumento de golfe e sinuca",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SINUCA",
+      "exibir": "Sinuca",
+      "dica": "Esporte de mesa e tacos",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "BOLICHE",
+      "exibir": "Boliche",
+      "dica": "Esporte de derrubar pinos",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PINO",
+      "exibir": "Pino",
+      "dica": "Alvo do boliche",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "DARDOS",
+      "exibir": "Dardos",
+      "dica": "Jogo de arremesso em alvo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "XEQUE",
+      "exibir": "Xeque",
+      "dica": "Ameaça ao rei no xadrez",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MATE",
+      "exibir": "Mate",
+      "dica": "Fim da partida de xadrez",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "BISPO",
+      "exibir": "Bispo",
+      "dica": "Peça que anda na diagonal",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TORRE",
+      "exibir": "Torre",
+      "dica": "Peça que anda em linha reta",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "DAMA",
+      "exibir": "Dama",
+      "dica": "Peça mais poderosa do xadrez",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "REI",
+      "exibir": "Rei",
+      "dica": "Peça que não pode ser capturada",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ROQUE",
+      "exibir": "Roque",
+      "dica": "Jogada com rei e torre",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GAMBITO",
+      "exibir": "Gambito",
+      "dica": "Abertura com sacrifício de peça",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TABULEIRO",
+      "exibir": "Tabuleiro",
+      "dica": "Campo de xadrez",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "DAMAS",
+      "exibir": "Damas",
+      "dica": "Jogo de peças redondas em casas escuras",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MARATONISTA",
+      "exibir": "Maratonista",
+      "dica": "Corredor de 42 km",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TRIATLETA",
+      "exibir": "Triatleta",
+      "dica": "Atleta de natação, bicicleta e corrida",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "IRONMAN",
+      "exibir": "Ironman",
+      "dica": "Triatlo de longuíssima duração",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PATINADOR",
+      "exibir": "Patinador",
+      "dica": "Quem desliza no gelo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CURLING",
+      "exibir": "Curling",
+      "dica": "Esporte de pedras no gelo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BOBSLED",
+      "exibir": "Bobsled",
+      "dica": "Trenó em pista de gelo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LUGE",
+      "exibir": "Luge",
+      "dica": "Trenó deitado",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SLALOM",
+      "exibir": "Slalom",
+      "dica": "Esqui em zigue-zague",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BIATLO",
+      "exibir": "Biatlo",
+      "dica": "Esqui com tiro",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TOUCHDOWN",
+      "exibir": "Touchdown",
+      "dica": "Pontuação do futebol americano",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "QUARTERBACK",
+      "exibir": "Quarterback",
+      "dica": "Armador do futebol americano",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BEISEBOL",
+      "exibir": "Beisebol",
+      "dica": "Esporte de bastão e home run",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CRIQUETE",
+      "exibir": "Críquete",
+      "dica": "Esporte inglês de bastão",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LACROSSE",
+      "exibir": "Lacrosse",
+      "dica": "Esporte de redes nas varas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SOCIETY",
+      "exibir": "Society",
+      "dica": "Futebol em campo pequeno",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PELADA",
+      "exibir": "Pelada",
+      "dica": "Futebol entre amigos",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "VARZEA",
+      "exibir": "Várzea",
+      "dica": "Futebol amador",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "AMADOR",
+      "exibir": "Amador",
+      "dica": "Quem não vive do esporte",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CONTRATO",
+      "exibir": "Contrato",
+      "dica": "Documento que vincula o atleta ao clube",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "EMPRESTIMO",
+      "exibir": "Empréstimo",
+      "dica": "Cessão temporária de jogador",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "DIRIGENTE",
+      "exibir": "Dirigente",
+      "dica": "Quem administra o clube",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PRESIDENTE",
+      "exibir": "Presidente",
+      "dica": "Chefe do clube",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PATROCINIO",
+      "exibir": "Patrocínio",
+      "dica": "Apoio financeiro de uma marca",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CAMPEA",
+      "exibir": "Campeã",
+      "dica": "Vencedora do torneio",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "VICE",
+      "exibir": "Vice",
+      "dica": "Segundo colocado",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "LANTERNA",
+      "exibir": "Lanterna",
+      "dica": "Último colocado da tabela",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LIDER",
+      "exibir": "Líder",
+      "dica": "Primeiro colocado",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ARTILHARIA",
+      "exibir": "Artilharia",
+      "dica": "Ranking dos goleadores",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "VENCEDOR",
+      "exibir": "Vencedor",
+      "dica": "Quem ganha a disputa",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PERDEDOR",
+      "exibir": "Perdedor",
+      "dica": "Quem sai derrotado",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "COMPETICAO",
+      "exibir": "Competição",
+      "dica": "Disputa organizada entre atletas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "DISPUTA",
+      "exibir": "Disputa",
+      "dica": "Briga pela vitória",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "DESAFIO",
+      "exibir": "Desafio",
+      "dica": "Prova que testa o atleta",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TORCER",
+      "exibir": "Torcer",
+      "dica": "Apoiar seu time na arquibancada",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "APLAUSO",
+      "exibir": "Aplauso",
+      "dica": "Palmas da plateia",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "GRITO",
+      "exibir": "Grito",
+      "dica": "Festa da torcida no gol",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "COMEMORACAO",
+      "exibir": "Comemoração",
+      "dica": "Festa depois do gol",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ABRACO",
+      "exibir": "Abraço",
+      "dica": "Gesto de alegria entre companheiros",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CHORO",
+      "exibir": "Choro",
+      "dica": "Reação de emoção após a derrota ou a vitória",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SORRISO",
+      "exibir": "Sorriso",
+      "dica": "Reação do campeão",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ESFORCO",
+      "exibir": "Esforço",
+      "dica": "Dedicação do atleta",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "VONTADE",
+      "exibir": "Vontade",
+      "dica": "Garra para vencer",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "GARRA",
+      "exibir": "Garra",
+      "dica": "Raça dentro de campo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "RACA",
+      "exibir": "Raça",
+      "dica": "Determinação em campo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TALENTO",
+      "exibir": "Talento",
+      "dica": "Habilidade natural do craque",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "HABILIDADE",
+      "exibir": "Habilidade",
+      "dica": "Destreza com a bola",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "VELOCIDADE",
+      "exibir": "Velocidade",
+      "dica": "Rapidez do corredor",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "FORCA",
+      "exibir": "Força",
+      "dica": "Potência dos músculos",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "RESISTENCIA",
+      "exibir": "Resistência",
+      "dica": "Fôlego para correr muito",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "AGILIDADE",
+      "exibir": "Agilidade",
+      "dica": "Rapidez de movimentos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "EQUILIBRIO",
+      "exibir": "Equilíbrio",
+      "dica": "Não cair durante a prova",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "FLEXIVEL",
+      "exibir": "Flexível",
+      "dica": "Que dobra o corpo com facilidade",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "REFLEXO",
+      "exibir": "Reflexo",
+      "dica": "Reação rápida do goleiro",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "COORDENACAO",
+      "exibir": "Coordenação",
+      "dica": "Harmonia entre os movimentos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PREPARO",
+      "exibir": "Preparo",
+      "dica": "Condição física do atleta",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "DESCANSO",
+      "exibir": "Descanso",
+      "dica": "Pausa entre os treinos",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "RECUPERACAO",
+      "exibir": "Recuperação",
+      "dica": "Volta à forma depois da lesão",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CAIBRA",
+      "exibir": "Cãibra",
+      "dica": "Contração dolorosa do músculo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "DISTENSAO",
+      "exibir": "Distensão",
+      "dica": "Lesão muscular comum nos jogadores",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ENTORSE",
+      "exibir": "Entorse",
+      "dica": "Torção do tornozelo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TORNOZELO",
+      "exibir": "Tornozelo",
+      "dica": "Articulação do pé que torce",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "JOELHO",
+      "exibir": "Joelho",
+      "dica": "Articulação que sofre ligamentos rompidos",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TENDAO",
+      "exibir": "Tendão",
+      "dica": "Estrutura que liga músculo ao osso",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BANDAGEM",
+      "exibir": "Bandagem",
+      "dica": "Faixa que protege a articulação",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GELO",
+      "exibir": "Gelo",
+      "dica": "Compressa para aliviar a pancada",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MASSAGEM",
+      "exibir": "Massagem",
+      "dica": "Alívio muscular depois do jogo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BANHO",
+      "exibir": "Banho",
+      "dica": "Relaxamento depois do treino",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "VESTIARIO",
+      "exibir": "Vestiário",
+      "dica": "Sala onde os jogadores se trocam",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CHUVEIRO",
+      "exibir": "Chuveiro",
+      "dica": "Onde o atleta toma banho",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MOCHILA",
+      "exibir": "Mochila",
+      "dica": "Guarda a roupa de treino",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "GARRAFINHA",
+      "exibir": "Garrafinha",
+      "dica": "Hidrata o atleta",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ISOTONICO",
+      "exibir": "Isotônico",
+      "dica": "Bebida de reposição de sais",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BANANA",
+      "exibir": "Banana",
+      "dica": "Fruta de energia do atleta",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ALIMENTACAO",
+      "exibir": "Alimentação",
+      "dica": "Dieta de quem treina",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BALANCA",
+      "exibir": "Balança",
+      "dica": "Instrumento de pesar",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CATEGORIA",
+      "exibir": "Categoria",
+      "dica": "Divisão por peso nas lutas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PESAGEM",
+      "exibir": "Pesagem",
+      "dica": "Conferência do peso antes da luta",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PROTETOR",
+      "exibir": "Protetor",
+      "dica": "Peça que resguarda a boca do lutador",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "DUELO",
+      "exibir": "Duelo",
+      "dica": "Confronto direto",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CONFRONTO",
+      "exibir": "Confronto",
+      "dica": "Encontro entre adversários",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "REVANCHE",
+      "exibir": "Revanche",
+      "dica": "Nova chance de enfrentar o rival",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "RETORNO",
+      "exibir": "Retorno",
+      "dica": "Volta aos jogos após uma pausa",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "DESPEDIDA",
+      "exibir": "Despedida",
+      "dica": "Último jogo da carreira",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "HOMENAGEM",
+      "exibir": "Homenagem",
+      "dica": "Tributo a um grande ídolo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ESTATUA",
+      "exibir": "Estátua",
+      "dica": "Monumento do ídolo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MUSEU",
+      "exibir": "Museu",
+      "dica": "Guarda a história do clube",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MEDALHISTA",
+      "exibir": "Medalhista",
+      "dica": "Atleta que subiu ao pódio",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TURNO",
+      "exibir": "Turno",
+      "dica": "Primeira ou segunda metade do campeonato",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "RETURNO",
+      "exibir": "Returno",
+      "dica": "Segunda metade do campeonato",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CALENDARIO",
+      "exibir": "Calendário",
+      "dica": "Datas dos jogos da temporada",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TEMPORADA",
+      "exibir": "Temporada",
+      "dica": "Período de uma competição",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "REBAIXADO",
+      "exibir": "Rebaixado",
+      "dica": "Time que caiu de divisão",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PROMOVIDO",
+      "exibir": "Promovido",
+      "dica": "Time que subiu de divisão",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "VAGA",
+      "exibir": "Vaga",
+      "dica": "Lugar na próxima fase",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PONTOS",
+      "exibir": "Pontos",
+      "dica": "Quantidade que define a classificação",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SALDO",
+      "exibir": "Saldo",
+      "dica": "Diferença entre gols marcados e sofridos",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CRITERIO",
+      "exibir": "Critério",
+      "dica": "Regra de desempate",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SORTEIO",
+      "exibir": "Sorteio",
+      "dica": "Define os grupos da copa",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "REDONDA",
+      "exibir": "Redonda",
+      "dica": "Forma da bola de futebol",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "OVAL",
+      "exibir": "Oval",
+      "dica": "Forma da bola do rúgbi",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PELOTA",
+      "exibir": "Pelota",
+      "dica": "Bola, em espanhol",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GOMO",
+      "exibir": "Gomo",
+      "dica": "Pedaço colorido da bola de futebol",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "COSTURA",
+      "exibir": "Costura",
+      "dica": "Une as partes da bola",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MURCHA",
+      "exibir": "Murcha",
+      "dica": "Bola sem ar",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BOMBA",
+      "exibir": "Bomba",
+      "dica": "Aparelho de encher a bola",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TRAVA",
+      "exibir": "Trava",
+      "dica": "Pino da chuteira",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CADARCO",
+      "exibir": "Cadarço",
+      "dica": "Amarra o calçado",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SHORT",
+      "exibir": "Short",
+      "dica": "Peça de roupa do jogador",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "BERMUDA",
+      "exibir": "Bermuda",
+      "dica": "Calção de treino",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CALCAO",
+      "exibir": "Calção",
+      "dica": "Peça de baixo do uniforme",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CAMISETA",
+      "exibir": "Camiseta",
+      "dica": "Roupa de treino",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "COLETE",
+      "exibir": "Colete",
+      "dica": "Peça colorida que separa os times no treino",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CONE",
+      "exibir": "Cone",
+      "dica": "Marcador do treino de dribles",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "COLCHONETE",
+      "exibir": "Colchonete",
+      "dica": "Tapete de ginástica",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PLINTO",
+      "exibir": "Plinto",
+      "dica": "Aparelho de saltos da escola",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MERGULHAR",
+      "exibir": "Mergulhar",
+      "dica": "Entrar na água de cabeça",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "RAIA",
+      "exibir": "Raia",
+      "dica": "Corredor da piscina",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TOUCA",
+      "exibir": "Touca",
+      "dica": "Protege o cabelo na natação",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "OCULOS",
+      "exibir": "Óculos",
+      "dica": "Protegem os olhos na piscina",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MAIO",
+      "exibir": "Maiô",
+      "dica": "Roupa de natação feminina",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SUNGA",
+      "exibir": "Sunga",
+      "dica": "Roupa de natação masculina",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "NADADEIRA",
+      "exibir": "Nadadeira",
+      "dica": "Pé de pato do mergulho",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CILINDRO",
+      "exibir": "Cilindro",
+      "dica": "Reservatório de ar do mergulho",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SNORKEL",
+      "exibir": "Snorkel",
+      "dica": "Tubo de respirar na superfície",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BOIA",
+      "exibir": "Boia",
+      "dica": "Ajuda a flutuar",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "LEME",
+      "exibir": "Leme",
+      "dica": "Direciona o barco",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MASTRO",
+      "exibir": "Mastro",
+      "dica": "Poste do veleiro",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ANCORA",
+      "exibir": "Âncora",
+      "dica": "Fixa o barco",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MARINHEIRO",
+      "exibir": "Marinheiro",
+      "dica": "Quem navega",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TIMONEIRO",
+      "exibir": "Timoneiro",
+      "dica": "Quem comanda o leme",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SURFAR",
+      "exibir": "Surfar",
+      "dica": "Deslizar sobre as ondas",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TUBO",
+      "exibir": "Tubo",
+      "dica": "Onda curvada que o surfista enfrenta",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MEDINA",
+      "exibir": "Medina",
+      "dica": "Surfista brasileiro tricampeão mundial",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FADINHA",
+      "exibir": "Fadinha",
+      "dica": "Apelido da skatista Rayssa Leal",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CIELO",
+      "exibir": "Cielo",
+      "dica": "Cesar, ouro dos 50 metros livres em Pequim",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "POPOV",
+      "exibir": "Popov",
+      "dica": "Nadador russo rival de Gustavo Borges",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BORGES",
+      "exibir": "Borges",
+      "dica": "Gustavo, nadador medalhista olímpico",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BRAZ",
+      "exibir": "Braz",
+      "dica": "Thiago, campeão olímpico do salto com vara",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MAGGI",
+      "exibir": "Maggi",
+      "dica": "Maurren, campeã olímpica do salto em distância",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ADHEMAR",
+      "exibir": "Adhemar",
+      "dica": "Ferreira da Silva, bicampeão olímpico do triplo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ISAQUIAS",
+      "exibir": "Isaquias",
+      "dica": "Queiroz, medalhista da canoagem",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CALDERANO",
+      "exibir": "Calderano",
+      "dica": "Hugo, mesa-tenista brasileiro de elite",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BERNARDINHO",
+      "exibir": "Bernardinho",
+      "dica": "Técnico campeão olímpico do vôlei",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GIBA",
+      "exibir": "Giba",
+      "dica": "Ídolo do vôlei brasileiro",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FABI",
+      "exibir": "Fabi",
+      "dica": "Libero brasileira do vôlei",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SHEILLA",
+      "exibir": "Sheilla",
+      "dica": "Ponteira campeã olímpica do vôlei",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FOFAO",
+      "exibir": "Fofão",
+      "dica": "Levantadora lendária do vôlei",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "DIDA",
+      "exibir": "Dida",
+      "dica": "Goleiro brasileiro campeão do mundo em 2002",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ZAGALLO",
+      "exibir": "Zagallo",
+      "dica": "Velho Lobo, campeão como jogador e técnico",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FELIPAO",
+      "exibir": "Felipão",
+      "dica": "Técnico do penta em 2002",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TITE",
+      "exibir": "Tite",
+      "dica": "Técnico da seleção em duas Copas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PARREIRA",
+      "exibir": "Parreira",
+      "dica": "Técnico do tetra",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "DUNGA",
+      "exibir": "Dunga",
+      "dica": "Capitão do tetra",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BEBETO",
+      "exibir": "Bebeto",
+      "dica": "Atacante do tetra que embalou o bebê",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CARECA",
+      "exibir": "Careca",
+      "dica": "Centroavante dos anos 80",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SOCRATES",
+      "exibir": "Sócrates",
+      "dica": "Doutor da Democracia Corinthiana",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FALCAO",
+      "exibir": "Falcão",
+      "dica": "Rei de Roma, meia brasileiro dos anos 80",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "RIVELINO",
+      "exibir": "Rivelino",
+      "dica": "Craque da canhota e do elástico",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TOSTAO",
+      "exibir": "Tostão",
+      "dica": "Craque da seleção de 70",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "JAIRZINHO",
+      "exibir": "Jairzinho",
+      "dica": "Furacão da Copa de 70",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GERSON",
+      "exibir": "Gérson",
+      "dica": "Canhotinha de Ouro",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "DIDI",
+      "exibir": "Didi",
+      "dica": "Mestre da folha seca",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "NILTON",
+      "exibir": "Nilton",
+      "dica": "Santos, a Enciclopédia do futebol",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ZIZINHO",
+      "exibir": "Zizinho",
+      "dica": "Craque brasileiro dos anos 50",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ADEMIR",
+      "exibir": "Ademir",
+      "dica": "Menino de Ouro, artilheiro de 1950",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BARBOSA",
+      "exibir": "Barbosa",
+      "dica": "Goleiro do Maracanazo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MARACANAZO",
+      "exibir": "Maracanazo",
+      "dica": "Derrota brasileira na final de 1950",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "URUGUAI",
+      "exibir": "Uruguai",
+      "dica": "Vencedor da Copa de 1950",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ALEMANHA",
+      "exibir": "Alemanha",
+      "dica": "Tetracampeã mundial de futebol",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ITALIA",
+      "exibir": "Itália",
+      "dica": "Tetracampeã mundial, casa de Pirlo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ARGENTINA",
+      "exibir": "Argentina",
+      "dica": "Tricampeã mundial de Messi",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "FRANCA",
+      "exibir": "França",
+      "dica": "Bicampeã mundial de Mbappé",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ESPANHA",
+      "exibir": "Espanha",
+      "dica": "Campeã mundial em 2010",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "INGLATERRA",
+      "exibir": "Inglaterra",
+      "dica": "Campeã mundial de 1966",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "HOLANDA",
+      "exibir": "Holanda",
+      "dica": "Laranja mecânica",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PORTUGAL",
+      "exibir": "Portugal",
+      "dica": "Pátria de Cristiano Ronaldo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "JAPAO",
+      "exibir": "Japão",
+      "dica": "País do sol nascente e do judô",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CROACIA",
+      "exibir": "Croácia",
+      "dica": "Vice-campeã mundial de 2018",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MARROCOS",
+      "exibir": "Marrocos",
+      "dica": "Semifinalista surpresa de 2022",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PIRLO",
+      "exibir": "Pirlo",
+      "dica": "Maestro italiano de barba",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "XAVI",
+      "exibir": "Xavi",
+      "dica": "Meia do Barcelona e da Espanha",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "INIESTA",
+      "exibir": "Iniesta",
+      "dica": "Autor do gol do título espanhol de 2010",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MODRIC",
+      "exibir": "Modric",
+      "dica": "Meia croata melhor do mundo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MALDINI",
+      "exibir": "Maldini",
+      "dica": "Zagueiro e capitão histórico do Milan",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BAGGIO",
+      "exibir": "Baggio",
+      "dica": "Ídolo italiano do rabo de cavalo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PLATINI",
+      "exibir": "Platini",
+      "dica": "Craque francês de 1984",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "EUSEBIO",
+      "exibir": "Eusébio",
+      "dica": "Pantera Negra de Portugal",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PUSKAS",
+      "exibir": "Puskás",
+      "dica": "Craque húngaro de canhota mágica",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BECKENBAUER",
+      "exibir": "Beckenbauer",
+      "dica": "Kaiser do futebol alemão",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LEWANDOWSKI",
+      "exibir": "Lewandowski",
+      "dica": "Artilheiro polonês do Barcelona",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SALAH",
+      "exibir": "Salah",
+      "dica": "Egípcio ídolo do Liverpool",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "KANE",
+      "exibir": "Kane",
+      "dica": "Artilheiro inglês",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TOTTI",
+      "exibir": "Totti",
+      "dica": "Capitão romano de uma vida só em um clube",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ZANETTI",
+      "exibir": "Zanetti",
+      "dica": "Argentino capitão da Inter",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GABIGOL",
+      "exibir": "Gabigol",
+      "dica": "Atacante rubro-negro de gols decisivos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "HULK",
+      "exibir": "Hulk",
+      "dica": "Atacante brasileiro do Atlético Mineiro",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ARRASCAETA",
+      "exibir": "Arrascaeta",
+      "dica": "Meia uruguaio do Flamengo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CASSIO",
+      "exibir": "Cássio",
+      "dica": "Goleiro corintiano do Mundial de 2012",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CENI",
+      "exibir": "Ceni",
+      "dica": "Goleiro que marcou mais de cem gols",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "DINAMITE",
+      "exibir": "Dinamite",
+      "dica": "Apelido do maior artilheiro do Vasco",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "RONALDINHO",
+      "exibir": "Ronaldinho",
+      "dica": "Craque brasileiro de sorriso largo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "GAUCHO",
+      "exibir": "Gaúcho",
+      "dica": "Apelido de Ronaldinho",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ROBINHO",
+      "exibir": "Robinho",
+      "dica": "Atacante das pedaladas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ADRIANO",
+      "exibir": "Adriano",
+      "dica": "Imperador, atacante da Inter e do Flamengo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "IMPERADOR",
+      "exibir": "Imperador",
+      "dica": "Apelido de Adriano",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LUIZAO",
+      "exibir": "Luizão",
+      "dica": "Atacante do penta",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "KLEBERSON",
+      "exibir": "Kléberson",
+      "dica": "Meia do penta em 2002",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LUCIO",
+      "exibir": "Lúcio",
+      "dica": "Zagueiro do penta e da Inter",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ALISSON",
+      "exibir": "Alisson",
+      "dica": "Goleiro brasileiro do Liverpool",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "EDERSON",
+      "exibir": "Ederson",
+      "dica": "Goleiro brasileiro do City",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CASEMIRO",
+      "exibir": "Casemiro",
+      "dica": "Volante brasileiro do Real e do United",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MARQUINHOS",
+      "exibir": "Marquinhos",
+      "dica": "Zagueiro e capitão do PSG",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "RAPHINHA",
+      "exibir": "Raphinha",
+      "dica": "Ponta brasileiro do Barcelona",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "RICHARLISON",
+      "exibir": "Richarlison",
+      "dica": "Atacante que comemora como pombo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ANTONY",
+      "exibir": "Antony",
+      "dica": "Ponta brasileiro de giros",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PAQUETA",
+      "exibir": "Paquetá",
+      "dica": "Meia brasileiro do West Ham",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ENDRICK",
+      "exibir": "Endrick",
+      "dica": "Jovem atacante do Real Madrid",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ESTEVAO",
+      "exibir": "Estêvão",
+      "dica": "Jovem talento do Palmeiras e do Chelsea",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SAVINHO",
+      "exibir": "Savinho",
+      "dica": "Ponta brasileiro do City",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "COBRAR",
+      "exibir": "Cobrar",
+      "dica": "Bater uma falta",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "LINHA",
+      "exibir": "Linha",
+      "dica": "Marca o limite do campo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CIRCULO",
+      "exibir": "Círculo",
+      "dica": "Marca central do gramado",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BANDEIRINHA",
+      "exibir": "Bandeirinha",
+      "dica": "Auxiliar do árbitro",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FISCAL",
+      "exibir": "Fiscal",
+      "dica": "Verifica as regras do jogo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SUMULA",
+      "exibir": "Súmula",
+      "dica": "Documento do árbitro com o relato da partida",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "REGRA",
+      "exibir": "Regra",
+      "dica": "Norma do jogo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "VERMELHO",
+      "exibir": "Vermelho",
+      "dica": "Cartão de expulsão",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "AMARELO",
+      "exibir": "Amarelo",
+      "dica": "Cartão de advertência",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "EXPULSO",
+      "exibir": "Expulso",
+      "dica": "Jogador que saiu do jogo por falta grave",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SUSPENSO",
+      "exibir": "Suspenso",
+      "dica": "Jogador impedido de jogar o próximo jogo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MAO",
+      "exibir": "Mão",
+      "dica": "Toque proibido ao jogador de linha",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TABELINHA",
+      "exibir": "Tabelinha",
+      "dica": "Passe e volta entre dois jogadores",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CRUZAR",
+      "exibir": "Cruzar",
+      "dica": "Levantar a bola na área",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "DOMINAR",
+      "exibir": "Dominar",
+      "dica": "Controlar a bola",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MATAR",
+      "exibir": "Matar",
+      "dica": "No peito, controlar a bola no ar",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "GIRAR",
+      "exibir": "Girar",
+      "dica": "Mudar a direção com a bola",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "FINTA",
+      "exibir": "Finta",
+      "dica": "Gingado para enganar o marcador",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GINGADO",
+      "exibir": "Gingado",
+      "dica": "Balanço do corpo do craque",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MALICIA",
+      "exibir": "Malícia",
+      "dica": "Esperteza em campo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "COLETIVO",
+      "exibir": "Coletivo",
+      "dica": "Treino dividido em dois times",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PRELECAO",
+      "exibir": "Preleção",
+      "dica": "Conversa do técnico antes do jogo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "VIAGEM",
+      "exibir": "Viagem",
+      "dica": "Deslocamento para jogar fora",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "HOTEL",
+      "exibir": "Hotel",
+      "dica": "Hospedagem do time visitante",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ONIBUS",
+      "exibir": "Ônibus",
+      "dica": "Transporta a delegação",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "DELEGACAO",
+      "exibir": "Delegação",
+      "dica": "Comitiva do clube em viagem",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "IMPRENSA",
+      "exibir": "Imprensa",
+      "dica": "Jornalistas que cobrem o jogo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "COLETIVA",
+      "exibir": "Coletiva",
+      "dica": "Entrevista do técnico à imprensa",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "NARRADOR",
+      "exibir": "Narrador",
+      "dica": "Voz da transmissão",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "LOCUTOR",
+      "exibir": "Locutor",
+      "dica": "Quem narra o jogo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "RADIO",
+      "exibir": "Rádio",
+      "dica": "Meio de acompanhar o jogo no carro",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TRANSMISSAO",
+      "exibir": "Transmissão",
+      "dica": "Exibição ao vivo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "REPLAY",
+      "exibir": "Replay",
+      "dica": "Nova exibição do lance",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CAMERA",
+      "exibir": "Câmera",
+      "dica": "Registra o jogo para a TV",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CADEIRA",
+      "exibir": "Cadeira",
+      "dica": "Assento do estádio",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CAMAROTE",
+      "exibir": "Camarote",
+      "dica": "Espaço VIP",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BILHETERIA",
+      "exibir": "Bilheteria",
+      "dica": "Venda de ingressos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CATRACA",
+      "exibir": "Catraca",
+      "dica": "Passagem de entrada no estádio",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PORTAO",
+      "exibir": "Portão",
+      "dica": "Entrada do estádio",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ALAMBRADO",
+      "exibir": "Alambrado",
+      "dica": "Grade que separa torcida e campo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "REFLETOR",
+      "exibir": "Refletor",
+      "dica": "Ilumina o jogo noturno",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "HOLOFOTE",
+      "exibir": "Holofote",
+      "dica": "Foco de luz do estádio",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "DRENAGEM",
+      "exibir": "Drenagem",
+      "dica": "Escoamento da água do campo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PINTURA",
+      "exibir": "Pintura",
+      "dica": "Marcação das linhas do campo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CAL",
+      "exibir": "Cal",
+      "dica": "Pó branco que demarca o campo",
+      "nivel": 3,
+      "ativa": true
     }
   ]
 }

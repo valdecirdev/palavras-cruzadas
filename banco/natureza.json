@@ -1373,6 +1373,4073 @@
       "dica": "Ilha de coral em forma de anel",
       "nivel": 3,
       "ativa": true
+    },
+    {
+      "resposta": "ANIMAL",
+      "exibir": "Animal",
+      "dica": "Ser vivo que se move e se alimenta de outros",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PLANTA",
+      "exibir": "Planta",
+      "dica": "Ser vivo que faz fotossíntese",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "BICHO",
+      "exibir": "Bicho",
+      "dica": "Palavra popular para animal",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "FERA",
+      "exibir": "Fera",
+      "dica": "Animal selvagem e perigoso",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "FILHOTE",
+      "exibir": "Filhote",
+      "dica": "Animal recém-nascido",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "NINHO",
+      "exibir": "Ninho",
+      "dica": "Casa das aves",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TOCA",
+      "exibir": "Toca",
+      "dica": "Casa de coelhos e raposas",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "COVIL",
+      "exibir": "Covil",
+      "dica": "Abrigo de feras",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "COLONIA",
+      "exibir": "Colônia",
+      "dica": "Grupo grande de formigas ou abelhas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BANDO",
+      "exibir": "Bando",
+      "dica": "Grupo de aves",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MATILHA",
+      "exibir": "Matilha",
+      "dica": "Grupo de lobos",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "REBANHO",
+      "exibir": "Rebanho",
+      "dica": "Grupo de ovelhas ou bois",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CARDUME",
+      "exibir": "Cardume",
+      "dica": "Grupo de peixes",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MANADA",
+      "exibir": "Manada",
+      "dica": "Grupo de elefantes ou búfalos",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ENXAME",
+      "exibir": "Enxame",
+      "dica": "Grupo de abelhas em voo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "REVOADA",
+      "exibir": "Revoada",
+      "dica": "Voo de muitos pássaros juntos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "VOO",
+      "exibir": "Voo",
+      "dica": "Deslocamento pelo ar",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ASAS",
+      "exibir": "Asas",
+      "dica": "Membros que permitem voar",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "BICO",
+      "exibir": "Bico",
+      "dica": "Boca das aves",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PATA",
+      "exibir": "Pata",
+      "dica": "Pé do animal",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "GARRA",
+      "exibir": "Garra",
+      "dica": "Unha afiada de felinos e aves",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PRESA",
+      "exibir": "Presa",
+      "dica": "Dente comprido ou vítima do predador",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CAUDA",
+      "exibir": "Cauda",
+      "dica": "Rabo do animal",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CHIFRE",
+      "exibir": "Chifre",
+      "dica": "Ponta dura na cabeça do boi",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "GALHADA",
+      "exibir": "Galhada",
+      "dica": "Chifres ramificados do cervo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "JUBA",
+      "exibir": "Juba",
+      "dica": "Pelagem do pescoço do leão",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "LISTRAS",
+      "exibir": "Listras",
+      "dica": "Marcas da zebra e do tigre",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MANCHAS",
+      "exibir": "Manchas",
+      "dica": "Marcas da onça e da girafa",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PELAGEM",
+      "exibir": "Pelagem",
+      "dica": "Conjunto dos pelos do animal",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PLUMAGEM",
+      "exibir": "Plumagem",
+      "dica": "Conjunto das penas da ave",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CARAPACA",
+      "exibir": "Carapaça",
+      "dica": "Casco duro de tartaruga ou tatu",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FERRAO",
+      "exibir": "Ferrão",
+      "dica": "Ponta da abelha que injeta veneno",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PECONHA",
+      "exibir": "Peçonha",
+      "dica": "Veneno de cobra",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ZUMBIDO",
+      "exibir": "Zumbido",
+      "dica": "Som das abelhas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "RUGIDO",
+      "exibir": "Rugido",
+      "dica": "Som do leão",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "UIVO",
+      "exibir": "Uivo",
+      "dica": "Som do lobo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "LATIDO",
+      "exibir": "Latido",
+      "dica": "Som do cachorro",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CANTO",
+      "exibir": "Canto",
+      "dica": "Som melodioso do pássaro",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "COAXAR",
+      "exibir": "Coaxar",
+      "dica": "Voz do sapo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CAO",
+      "exibir": "Cão",
+      "dica": "Melhor amigo do homem",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CACHORRO",
+      "exibir": "Cachorro",
+      "dica": "Animal doméstico que late",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "GATO",
+      "exibir": "Gato",
+      "dica": "Felino doméstico",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "HAMSTER",
+      "exibir": "Hamster",
+      "dica": "Roedor de estimação que corre na roda",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "COELHINHO",
+      "exibir": "Coelhinho",
+      "dica": "Animal de orelhas longas e Páscoa",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PORCO",
+      "exibir": "Porco",
+      "dica": "Animal da lama",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "OVELHA",
+      "exibir": "Ovelha",
+      "dica": "Fornece a lã",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CARNEIRO",
+      "exibir": "Carneiro",
+      "dica": "Macho da ovelha",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CABRA",
+      "exibir": "Cabra",
+      "dica": "Animal que dá leite e sobe pedras",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "BODE",
+      "exibir": "Bode",
+      "dica": "Macho da cabra",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "BOI",
+      "exibir": "Boi",
+      "dica": "Animal do campo que muge",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TOURO",
+      "exibir": "Touro",
+      "dica": "Macho bravo do gado",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "BUFALO",
+      "exibir": "Búfalo",
+      "dica": "Boi selvagem de grandes chifres",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BISAO",
+      "exibir": "Bisão",
+      "dica": "Boi selvagem americano",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "JUMENTO",
+      "exibir": "Jumento",
+      "dica": "Animal de carga parente do cavalo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BURRO",
+      "exibir": "Burro",
+      "dica": "Cruza de égua e jumento",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "EGUA",
+      "exibir": "Égua",
+      "dica": "Fêmea do cavalo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "POTRO",
+      "exibir": "Potro",
+      "dica": "Cavalo novo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ZEBRA",
+      "exibir": "Zebra",
+      "dica": "Cavalo de listras",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CAMELO",
+      "exibir": "Camelo",
+      "dica": "Animal de uma ou duas corcovas",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "DROMEDARIO",
+      "exibir": "Dromedário",
+      "dica": "Camelo de uma só corcova",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LHAMA",
+      "exibir": "Lhama",
+      "dica": "Animal andino de lã",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ALPACA",
+      "exibir": "Alpaca",
+      "dica": "Animal andino de lã macia",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "RINOCERONTE",
+      "exibir": "Rinoceronte",
+      "dica": "Animal de um ou dois chifres no nariz",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "HIPOPOTAMO",
+      "exibir": "Hipopótamo",
+      "dica": "Animal enorme de rios africanos",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "HIENA",
+      "exibir": "Hiena",
+      "dica": "Animal que parece rir",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CHACAL",
+      "exibir": "Chacal",
+      "dica": "Canídeo africano",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "COIOTE",
+      "exibir": "Coiote",
+      "dica": "Canídeo da América do Norte",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LEOPARDO",
+      "exibir": "Leopardo",
+      "dica": "Felino de manchas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "GUEPARDO",
+      "exibir": "Guepardo",
+      "dica": "Felino mais veloz",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PUMA",
+      "exibir": "Puma",
+      "dica": "Felino das Américas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "LINCE",
+      "exibir": "Lince",
+      "dica": "Felino de orelhas com tufos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "JAGUAR",
+      "exibir": "Jaguar",
+      "dica": "Nome da onça em inglês",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PANTERA",
+      "exibir": "Pantera",
+      "dica": "Felino negro",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SUCUARANA",
+      "exibir": "Suçuarana",
+      "dica": "Outro nome da onça-parda",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GUARA",
+      "exibir": "Guará",
+      "dica": "Ave vermelha dos manguezais",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TEXUGO",
+      "exibir": "Texugo",
+      "dica": "Animal escavador de listras",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "DONINHA",
+      "exibir": "Doninha",
+      "dica": "Pequeno mamífero ágil",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FURAO",
+      "exibir": "Furão",
+      "dica": "Mamífero longo e magro",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CASTOR",
+      "exibir": "Castor",
+      "dica": "Roedor que constrói represas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "RATO",
+      "exibir": "Rato",
+      "dica": "Roedor de cauda longa",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CAMUNDONGO",
+      "exibir": "Camundongo",
+      "dica": "Pequeno roedor",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PACA",
+      "exibir": "Paca",
+      "dica": "Roedor de manchas brancas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BUGIO",
+      "exibir": "Bugio",
+      "dica": "Macaco que ruge na mata",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SAGUI",
+      "exibir": "Sagui",
+      "dica": "Macaquinho pequeno",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MICO",
+      "exibir": "Mico",
+      "dica": "Macaco pequeno",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ORANGOTANGO",
+      "exibir": "Orangotango",
+      "dica": "Primata de pelos alaranjados",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GORILA",
+      "exibir": "Gorila",
+      "dica": "Primata gigante da África",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CHIMPANZE",
+      "exibir": "Chimpanzé",
+      "dica": "Primata inteligente africano",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "LEMURE",
+      "exibir": "Lêmure",
+      "dica": "Primata de Madagascar",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PANDA",
+      "exibir": "Panda",
+      "dica": "Urso de preto e branco que come bambu",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "COALA",
+      "exibir": "Coala",
+      "dica": "Animal da Austrália que come eucalipto",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CANGURU",
+      "exibir": "Canguru",
+      "dica": "Animal que carrega filhote na bolsa",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "EQUIDNA",
+      "exibir": "Equidna",
+      "dica": "Mamífero espinhoso que põe ovos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "WOMBAT",
+      "exibir": "Wombat",
+      "dica": "Marsupial escavador da Austrália",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "VAMPIRO",
+      "exibir": "Vampiro",
+      "dica": "Morcego que se alimenta de sangue",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ORCA",
+      "exibir": "Orca",
+      "dica": "Baleia assassina",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CACHALOTE",
+      "exibir": "Cachalote",
+      "dica": "Baleia de cabeça enorme",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "NARVAL",
+      "exibir": "Narval",
+      "dica": "Baleia de longa presa",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BELUGA",
+      "exibir": "Beluga",
+      "dica": "Baleia branca",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MORSA",
+      "exibir": "Morsa",
+      "dica": "Mamífero marinho de presas longas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "RENA",
+      "exibir": "Rena",
+      "dica": "Veado que puxa o trenó",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ALCE",
+      "exibir": "Alce",
+      "dica": "Cervo gigante do norte",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CERVO",
+      "exibir": "Cervo",
+      "dica": "Animal de chifres ramificados",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "GAZELA",
+      "exibir": "Gazela",
+      "dica": "Antílope ágil",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ANTILOPE",
+      "exibir": "Antílope",
+      "dica": "Mamífero veloz de chifres",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "IMPALA",
+      "exibir": "Impala",
+      "dica": "Antílope africano",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GNU",
+      "exibir": "Gnu",
+      "dica": "Antílope africano de migrações",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "AVESTRUZ",
+      "exibir": "Avestruz",
+      "dica": "Maior ave do mundo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "EMA",
+      "exibir": "Ema",
+      "dica": "Ave corredora brasileira",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "EMU",
+      "exibir": "Emu",
+      "dica": "Ave corredora australiana",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "KIWI",
+      "exibir": "Kiwi",
+      "dica": "Ave neozelandesa que não voa",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CONDOR",
+      "exibir": "Condor",
+      "dica": "Ave gigante dos Andes",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "URUBU",
+      "exibir": "Urubu",
+      "dica": "Ave escura que come carniça",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "HARPIA",
+      "exibir": "Harpia",
+      "dica": "Maior águia brasileira",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CORVO",
+      "exibir": "Corvo",
+      "dica": "Ave negra e inteligente",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "GRALHA",
+      "exibir": "Gralha",
+      "dica": "Ave de grasnar alto",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TORDO",
+      "exibir": "Tordo",
+      "dica": "Ave canora",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ROUXINOL",
+      "exibir": "Rouxinol",
+      "dica": "Ave canora de canto lindo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CANARIO",
+      "exibir": "Canário",
+      "dica": "Ave de canto amarela",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CALOPSITA",
+      "exibir": "Calopsita",
+      "dica": "Ave de crista amarela",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CACATUA",
+      "exibir": "Cacatua",
+      "dica": "Ave de crista branca",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "POMBO",
+      "exibir": "Pombo",
+      "dica": "Ave das praças",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ROLINHA",
+      "exibir": "Rolinha",
+      "dica": "Pombinha comum de quintal",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "JURITI",
+      "exibir": "Juriti",
+      "dica": "Pomba do mato",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SANHACO",
+      "exibir": "Sanhaço",
+      "dica": "Pássaro azulado das frutas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CURIO",
+      "exibir": "Curió",
+      "dica": "Pássaro canoro marrom",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MARITACA",
+      "exibir": "Maritaca",
+      "dica": "Pequeno papagaio verde",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "JANDAIA",
+      "exibir": "Jandaia",
+      "dica": "Ave amarela e verde",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GAIVOTA",
+      "exibir": "Gaivota",
+      "dica": "Ave do mar",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ATOBA",
+      "exibir": "Atobá",
+      "dica": "Ave marinha de bico longo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FRAGATA",
+      "exibir": "Fragata",
+      "dica": "Ave marinha de bolsa vermelha",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BIGUA",
+      "exibir": "Biguá",
+      "dica": "Ave mergulhadora de pescoço longo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SOCO",
+      "exibir": "Socó",
+      "dica": "Ave pernalta de pântanos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "JABURU",
+      "exibir": "Jaburu",
+      "dica": "Ave símbolo do Pantanal",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TUIUIU",
+      "exibir": "Tuiuiú",
+      "dica": "Ave símbolo do Pantanal",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SERIEMA",
+      "exibir": "Seriema",
+      "dica": "Ave de crista do campo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ZABELE",
+      "exibir": "Zabelê",
+      "dica": "Ave rasteira do sertão",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CISNE",
+      "exibir": "Cisne",
+      "dica": "Ave elegante de pescoço curvo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "GANSO",
+      "exibir": "Ganso",
+      "dica": "Ave de lagos que grasna",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MARRECO",
+      "exibir": "Marreco",
+      "dica": "Pato pequeno",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PERU",
+      "exibir": "Peru",
+      "dica": "Ave grande de papo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "GALINHA",
+      "exibir": "Galinha",
+      "dica": "Ave que põe ovos",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "GALO",
+      "exibir": "Galo",
+      "dica": "Macho que canta de manhã",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PAVAO",
+      "exibir": "Pavão",
+      "dica": "Ave de cauda colorida em leque",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "FAISAO",
+      "exibir": "Faisão",
+      "dica": "Ave de plumas vistosas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PERDIZ",
+      "exibir": "Perdiz",
+      "dica": "Ave de caça",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CODORNA",
+      "exibir": "Codorna",
+      "dica": "Pequena ave de ovinhos",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MUTUM",
+      "exibir": "Mutum",
+      "dica": "Ave do chão da floresta",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CARDEAL",
+      "exibir": "Cardeal",
+      "dica": "Pássaro de crista vermelha",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ANDORINHA",
+      "exibir": "Andorinha",
+      "dica": "Ave migratória de cauda em V",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MOCHO",
+      "exibir": "Mocho",
+      "dica": "Coruja pequena",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ABUTRE",
+      "exibir": "Abutre",
+      "dica": "Ave que come animais mortos",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MILHAFRE",
+      "exibir": "Milhafre",
+      "dica": "Ave de rapina de cauda aberta",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CARCARA",
+      "exibir": "Carcará",
+      "dica": "Ave de rapina do sertão",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LAGARTIXA",
+      "exibir": "Lagartixa",
+      "dica": "Réptil pequeno de paredes",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TEIU",
+      "exibir": "Teiú",
+      "dica": "Grande lagarto brasileiro",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CALANGO",
+      "exibir": "Calango",
+      "dica": "Lagarto de terrenos secos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SALAMANDRA",
+      "exibir": "Salamandra",
+      "dica": "Anfíbio de cauda comprida",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PERERECA",
+      "exibir": "Perereca",
+      "dica": "Anfíbio de dedos que grudam",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CURURU",
+      "exibir": "Cururu",
+      "dica": "Sapo grande",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GIRINO",
+      "exibir": "Girino",
+      "dica": "Filhote de sapo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "NAJA",
+      "exibir": "Naja",
+      "dica": "Cobra de capelo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "JARARACA",
+      "exibir": "Jararaca",
+      "dica": "Cobra venenosa brasileira",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SURUCUCU",
+      "exibir": "Surucucu",
+      "dica": "Maior cobra venenosa das Américas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ANACONDA",
+      "exibir": "Anaconda",
+      "dica": "Cobra gigante das águas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PITON",
+      "exibir": "Píton",
+      "dica": "Cobra constritora",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CROCODILO",
+      "exibir": "Crocodilo",
+      "dica": "Réptil de rios e pântanos africanos",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ALIGATOR",
+      "exibir": "Aligátor",
+      "dica": "Réptil parecido com o crocodilo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CAGADO",
+      "exibir": "Cágado",
+      "dica": "Tartaruga de água doce",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TRACAJA",
+      "exibir": "Tracajá",
+      "dica": "Tartaruga da Amazônia",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PIRACEMA",
+      "exibir": "Piracema",
+      "dica": "Subida dos peixes para desovar",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "DESOVA",
+      "exibir": "Desova",
+      "dica": "Postura de ovos dos peixes",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PIABA",
+      "exibir": "Piaba",
+      "dica": "Peixinho de rio",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LAMBARI",
+      "exibir": "Lambari",
+      "dica": "Peixinho prateado",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BAGRE",
+      "exibir": "Bagre",
+      "dica": "Peixe de bigodes",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PACU",
+      "exibir": "Pacu",
+      "dica": "Peixe de rio de dentes humanos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ARRAIA",
+      "exibir": "Arraia",
+      "dica": "Peixe achatado de cauda com ferrão",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "RAIA",
+      "exibir": "Raia",
+      "dica": "Peixe de nadadeiras largas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MOREIA",
+      "exibir": "Moreia",
+      "dica": "Peixe longo que vive nas pedras",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ENGUIA",
+      "exibir": "Enguia",
+      "dica": "Peixe elétrico e alongado",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ATUM",
+      "exibir": "Atum",
+      "dica": "Peixe grande do oceano",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SARDINHA",
+      "exibir": "Sardinha",
+      "dica": "Peixinho do mar",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "BAIACU",
+      "exibir": "Baiacu",
+      "dica": "Peixe que incha",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BARRACUDA",
+      "exibir": "Barracuda",
+      "dica": "Peixe de dentes afiados",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CAVALA",
+      "exibir": "Cavala",
+      "dica": "Peixe veloz do mar",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TAINHA",
+      "exibir": "Tainha",
+      "dica": "Peixe de manguezais",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ANEMONA",
+      "exibir": "Anêmona",
+      "dica": "Animal do mar que parece flor",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ESPONJA",
+      "exibir": "Esponja",
+      "dica": "Animal marinho poroso",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SIRI",
+      "exibir": "Siri",
+      "dica": "Crustáceo nadador",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "LAGOSTIM",
+      "exibir": "Lagostim",
+      "dica": "Pequeno crustáceo de água doce",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CAMARAO",
+      "exibir": "Camarão",
+      "dica": "Crustáceo do mar",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CRACA",
+      "exibir": "Craca",
+      "dica": "Crustáceo grudado em rochas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "OSTRA",
+      "exibir": "Ostra",
+      "dica": "Molusco que produz pérolas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PEROLA",
+      "exibir": "Pérola",
+      "dica": "Joia formada na ostra",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MEXILHAO",
+      "exibir": "Mexilhão",
+      "dica": "Molusco de duas conchas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LULA",
+      "exibir": "Lula",
+      "dica": "Molusco de tentáculos",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "NAUTILO",
+      "exibir": "Náutilo",
+      "dica": "Molusco de concha espiralada",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CARAMUJO",
+      "exibir": "Caramujo",
+      "dica": "Molusco terrestre de concha",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CENTOPEIA",
+      "exibir": "Centopeia",
+      "dica": "Animal de muitas patas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "LACRAIA",
+      "exibir": "Lacraia",
+      "dica": "Centopeia grande",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CARRAPATO",
+      "exibir": "Carrapato",
+      "dica": "Aracnídeo parasita",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BARATA",
+      "exibir": "Barata",
+      "dica": "Inseto doméstico noturno",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MOSCA",
+      "exibir": "Mosca",
+      "dica": "Inseto de duas asas",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PERNILONGO",
+      "exibir": "Pernilongo",
+      "dica": "Mosquito que zumbe",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "VESPA",
+      "exibir": "Vespa",
+      "dica": "Inseto que ferroa",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MARIMBONDO",
+      "exibir": "Marimbondo",
+      "dica": "Vespa grande",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ZANGAO",
+      "exibir": "Zangão",
+      "dica": "Macho da abelha",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "RAINHA",
+      "exibir": "Rainha",
+      "dica": "Líder da colmeia",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "OPERARIA",
+      "exibir": "Operária",
+      "dica": "Trabalhadora da colmeia",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SAUVA",
+      "exibir": "Saúva",
+      "dica": "Formiga cortadeira",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TERMITA",
+      "exibir": "Térmita",
+      "dica": "Inseto que constrói cupinzeiros",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ESCARAVELHO",
+      "exibir": "Escaravelho",
+      "dica": "Besouro sagrado do Egito",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "EFEMERA",
+      "exibir": "Efêmera",
+      "dica": "Inseto que vive um dia",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PERCEVEJO",
+      "exibir": "Percevejo",
+      "dica": "Inseto que fede",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PULGA",
+      "exibir": "Pulga",
+      "dica": "Inseto que salta e pica",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PIOLHO",
+      "exibir": "Piolho",
+      "dica": "Parasita do cabelo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "LAGARTA",
+      "exibir": "Lagarta",
+      "dica": "Larva da borboleta",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CASULO",
+      "exibir": "Casulo",
+      "dica": "Abrigo da lagarta",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MATA",
+      "exibir": "Mata",
+      "dica": "Floresta nativa",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "BOSQUE",
+      "exibir": "Bosque",
+      "dica": "Pequena floresta",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PRADARIA",
+      "exibir": "Pradaria",
+      "dica": "Campo extenso de gramíneas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ESTEPE",
+      "exibir": "Estepe",
+      "dica": "Planície seca e fria da Ásia",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TAIGA",
+      "exibir": "Taiga",
+      "dica": "Floresta fria de coníferas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "POLO",
+      "exibir": "Polo",
+      "dica": "Região mais fria do planeta",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ARTICO",
+      "exibir": "Ártico",
+      "dica": "Polo norte do planeta",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ANTARTIDA",
+      "exibir": "Antártida",
+      "dica": "Continente gelado do sul",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ICEBERG",
+      "exibir": "Iceberg",
+      "dica": "Bloco de gelo flutuante",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "GLACIAR",
+      "exibir": "Glaciar",
+      "dica": "Massa de gelo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "OASIS",
+      "exibir": "Oásis",
+      "dica": "Ponto de água no deserto",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SAHARA",
+      "exibir": "Sahara",
+      "dica": "Maior deserto quente do mundo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ATACAMA",
+      "exibir": "Atacama",
+      "dica": "Deserto mais seco do mundo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SERTAO",
+      "exibir": "Sertão",
+      "dica": "Região seca do Nordeste",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "AGRESTE",
+      "exibir": "Agreste",
+      "dica": "Faixa entre a mata e o sertão",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PAMPA",
+      "exibir": "Pampa",
+      "dica": "Planície do Sul do Brasil",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ATLANTICA",
+      "exibir": "Atlântica",
+      "dica": "Mata da costa do Brasil",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BIOMA",
+      "exibir": "Bioma",
+      "dica": "Grande conjunto de ecossistemas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "HABITAT",
+      "exibir": "Habitat",
+      "dica": "Lugar onde o animal vive",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CLIMA",
+      "exibir": "Clima",
+      "dica": "Condições do tempo de uma região",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "EQUATORIAL",
+      "exibir": "Equatorial",
+      "dica": "Clima quente e úmido da Amazônia",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TROPICAL",
+      "exibir": "Tropical",
+      "dica": "Clima quente do Brasil",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "POLAR",
+      "exibir": "Polar",
+      "dica": "Clima gelado",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ARIDO",
+      "exibir": "Árido",
+      "dica": "Seco e sem chuva",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "UMIDO",
+      "exibir": "Úmido",
+      "dica": "Cheio de água no ar",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MONCAO",
+      "exibir": "Monção",
+      "dica": "Vento sazonal que traz chuvas na Ásia",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GAROA",
+      "exibir": "Garoa",
+      "dica": "Chuva fina",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TEMPORAL",
+      "exibir": "Temporal",
+      "dica": "Chuva forte com vento",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TROVAO",
+      "exibir": "Trovão",
+      "dica": "Estrondo do céu",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "RAIO",
+      "exibir": "Raio",
+      "dica": "Descarga elétrica das nuvens",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "NEBLINA",
+      "exibir": "Neblina",
+      "dica": "Névoa baixa",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "NEVOEIRO",
+      "exibir": "Nevoeiro",
+      "dica": "Névoa espessa",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GEADA",
+      "exibir": "Geada",
+      "dica": "Gelo fino da madrugada",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SERENO",
+      "exibir": "Sereno",
+      "dica": "Orvalho da noite",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BRISA",
+      "exibir": "Brisa",
+      "dica": "Vento suave",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "VENTANIA",
+      "exibir": "Ventania",
+      "dica": "Vento forte",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CICLONE",
+      "exibir": "Ciclone",
+      "dica": "Vento em redemoinho gigante",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TUFAO",
+      "exibir": "Tufão",
+      "dica": "Furacão do Pacífico",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TORNADO",
+      "exibir": "Tornado",
+      "dica": "Redemoinho que destrói",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MAREMOTO",
+      "exibir": "Maremoto",
+      "dica": "Tsunami",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MARE",
+      "exibir": "Maré",
+      "dica": "Subida e descida do mar",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ONDA",
+      "exibir": "Onda",
+      "dica": "Movimento do mar",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CATARATA",
+      "exibir": "Catarata",
+      "dica": "Grande queda d'água",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CORREDEIRA",
+      "exibir": "Corredeira",
+      "dica": "Trecho rápido de rio",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FOZ",
+      "exibir": "Foz",
+      "dica": "Onde o rio encontra o mar",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "AFLUENTE",
+      "exibir": "Afluente",
+      "dica": "Rio que deságua em outro",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LEITO",
+      "exibir": "Leito",
+      "dica": "Fundo do rio",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MARGEM",
+      "exibir": "Margem",
+      "dica": "Beira do rio",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BARRANCO",
+      "exibir": "Barranco",
+      "dica": "Parede de terra à beira do rio",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PANTANO",
+      "exibir": "Pântano",
+      "dica": "Terreno encharcado",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BREJO",
+      "exibir": "Brejo",
+      "dica": "Terra alagada",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CHARCO",
+      "exibir": "Charco",
+      "dica": "Poça grande",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "POCA",
+      "exibir": "Poça",
+      "dica": "Água acumulada no chão",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ACUDE",
+      "exibir": "Açude",
+      "dica": "Represa no sertão",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "POCO",
+      "exibir": "Poço",
+      "dica": "Furo que dá água",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "FONTE",
+      "exibir": "Fonte",
+      "dica": "Água que brota da terra",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "AMAZONAS",
+      "exibir": "Amazonas",
+      "dica": "Maior rio do mundo em volume",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "NILO",
+      "exibir": "Nilo",
+      "dica": "Longo rio do Egito",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "OCEANO",
+      "exibir": "Oceano",
+      "dica": "Maior massa de água salgada",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PACIFICO",
+      "exibir": "Pacífico",
+      "dica": "Maior oceano",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "INDICO",
+      "exibir": "Índico",
+      "dica": "Oceano entre África e Austrália",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GOLFO",
+      "exibir": "Golfo",
+      "dica": "Entrada do mar na terra",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BAIA",
+      "exibir": "Baía",
+      "dica": "Mar cercado de terra",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ENSEADA",
+      "exibir": "Enseada",
+      "dica": "Pequena baía",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CABO",
+      "exibir": "Cabo",
+      "dica": "Ponta de terra no mar",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ISTMO",
+      "exibir": "Istmo",
+      "dica": "Faixa estreita de terra entre mares",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ARQUIPELAGO",
+      "exibir": "Arquipélago",
+      "dica": "Conjunto de ilhas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "COSTA",
+      "exibir": "Costa",
+      "dica": "Litoral",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "LITORAL",
+      "exibir": "Litoral",
+      "dica": "Faixa de terra junto ao mar",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "FALESIA",
+      "exibir": "Falésia",
+      "dica": "Penhasco à beira-mar",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ROCHEDO",
+      "exibir": "Rochedo",
+      "dica": "Grande pedra",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PEDREGULHO",
+      "exibir": "Pedregulho",
+      "dica": "Grande pedra solta",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SEIXO",
+      "exibir": "Seixo",
+      "dica": "Pedra lisa de rio",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CASCALHO",
+      "exibir": "Cascalho",
+      "dica": "Pedrinhas soltas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BARRO",
+      "exibir": "Barro",
+      "dica": "Terra molhada",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "LAMA",
+      "exibir": "Lama",
+      "dica": "Terra mole e molhada",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ARGILA",
+      "exibir": "Argila",
+      "dica": "Terra de fazer vasos",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "HUMUS",
+      "exibir": "Húmus",
+      "dica": "Terra rica em matéria orgânica",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SOLO",
+      "exibir": "Solo",
+      "dica": "Camada superficial da Terra",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SUBSOLO",
+      "exibir": "Subsolo",
+      "dica": "Camada abaixo do solo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CAVERNA",
+      "exibir": "Caverna",
+      "dica": "Cavidade na rocha",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ESTALACTITE",
+      "exibir": "Estalactite",
+      "dica": "Pingo de pedra do teto da gruta",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ESTALAGMITE",
+      "exibir": "Estalagmite",
+      "dica": "Cone de pedra do chão da gruta",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FENDA",
+      "exibir": "Fenda",
+      "dica": "Rachadura na rocha",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ABISMO",
+      "exibir": "Abismo",
+      "dica": "Precipício",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PENEDO",
+      "exibir": "Penedo",
+      "dica": "Grande rocha",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SERRA",
+      "exibir": "Serra",
+      "dica": "Cadeia de montanhas",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MORRO",
+      "exibir": "Morro",
+      "dica": "Pequena elevação",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PICO",
+      "exibir": "Pico",
+      "dica": "Cume da montanha",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CUME",
+      "exibir": "Cume",
+      "dica": "Ponto mais alto",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ENCOSTA",
+      "exibir": "Encosta",
+      "dica": "Lado inclinado do morro",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CORDILHEIRA",
+      "exibir": "Cordilheira",
+      "dica": "Longa cadeia de montanhas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ANDES",
+      "exibir": "Andes",
+      "dica": "Cordilheira sul-americana",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ALPES",
+      "exibir": "Alpes",
+      "dica": "Montanhas da Europa",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "HIMALAIA",
+      "exibir": "Himalaia",
+      "dica": "Teto do mundo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "EVEREST",
+      "exibir": "Everest",
+      "dica": "Maior montanha do mundo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CRATERA",
+      "exibir": "Cratera",
+      "dica": "Boca do vulcão",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ERUPCAO",
+      "exibir": "Erupção",
+      "dica": "Explosão do vulcão",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "GEISER",
+      "exibir": "Gêiser",
+      "dica": "Jato de água quente que sai do solo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FUMAROLA",
+      "exibir": "Fumarola",
+      "dica": "Saída de gás vulcânico",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TECTONICA",
+      "exibir": "Tectônica",
+      "dica": "Movimento das placas da Terra",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "RELEVO",
+      "exibir": "Relevo",
+      "dica": "Formato do terreno",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PAISAGEM",
+      "exibir": "Paisagem",
+      "dica": "Vista de um lugar",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "HORIZONTE",
+      "exibir": "Horizonte",
+      "dica": "Linha onde o céu encontra a terra",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "AMANHECER",
+      "exibir": "Amanhecer",
+      "dica": "Início do dia",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CREPUSCULO",
+      "exibir": "Crepúsculo",
+      "dica": "Luz do fim da tarde",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ENTARDECER",
+      "exibir": "Entardecer",
+      "dica": "Final da tarde",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ANOITECER",
+      "exibir": "Anoitecer",
+      "dica": "Chegada da noite",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MADRUGADA",
+      "exibir": "Madrugada",
+      "dica": "Hora antes do amanhecer",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ECLIPSE",
+      "exibir": "Eclipse",
+      "dica": "Sombra de um astro sobre outro",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "COMETA",
+      "exibir": "Cometa",
+      "dica": "Astro de cauda luminosa",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ESTRELA",
+      "exibir": "Estrela",
+      "dica": "Astro que brilha de noite",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CINTILAR",
+      "exibir": "Cintilar",
+      "dica": "Brilhar de modo trêmulo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SAZONAL",
+      "exibir": "Sazonal",
+      "dica": "Que acontece em certa estação",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FLORACAO",
+      "exibir": "Floração",
+      "dica": "Época em que as plantas dão flores",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "COLHEITA",
+      "exibir": "Colheita",
+      "dica": "Época de recolher os frutos",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BROTAR",
+      "exibir": "Brotar",
+      "dica": "Nascer da terra",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BROTO",
+      "exibir": "Broto",
+      "dica": "Planta recém-nascida",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MUDA",
+      "exibir": "Muda",
+      "dica": "Plantinha para transplantar",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CAULE",
+      "exibir": "Caule",
+      "dica": "Sustenta a planta",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "RAMO",
+      "exibir": "Ramo",
+      "dica": "Galho fino",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "COPA",
+      "exibir": "Copa",
+      "dica": "Parte alta da árvore",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CASCA",
+      "exibir": "Casca",
+      "dica": "Cobertura do tronco",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "RESINA",
+      "exibir": "Resina",
+      "dica": "Seiva grossa de algumas árvores",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SEIVA",
+      "exibir": "Seiva",
+      "dica": "Líquido que circula na planta",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "LATEX",
+      "exibir": "Látex",
+      "dica": "Seiva da seringueira",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BORRACHA",
+      "exibir": "Borracha",
+      "dica": "Produto da seringueira",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CORTICA",
+      "exibir": "Cortiça",
+      "dica": "Casca de carvalho para rolhas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CARVALHO",
+      "exibir": "Carvalho",
+      "dica": "Árvore de madeira nobre europeia",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PINHEIRO",
+      "exibir": "Pinheiro",
+      "dica": "Conífera de pinhas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PINHA",
+      "exibir": "Pinha",
+      "dica": "Fruto do pinheiro",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CEDRO",
+      "exibir": "Cedro",
+      "dica": "Árvore de madeira perfumada",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MOGNO",
+      "exibir": "Mogno",
+      "dica": "Madeira nobre da Amazônia",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PEROBA",
+      "exibir": "Peroba",
+      "dica": "Árvore de madeira dura",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "JEQUITIBA",
+      "exibir": "Jequitibá",
+      "dica": "Árvore gigante da Mata Atlântica",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BRASIL",
+      "exibir": "Brasil",
+      "dica": "País com a maior floresta tropical",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ACAIZEIRO",
+      "exibir": "Açaizeiro",
+      "dica": "Palmeira do açaí",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PALMITO",
+      "exibir": "Palmito",
+      "dica": "Miolo comestível de palmeira",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "JUAZEIRO",
+      "exibir": "Juazeiro",
+      "dica": "Árvore verde do sertão",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ACACIA",
+      "exibir": "Acácia",
+      "dica": "Árvore da savana africana",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MANGUEIRA",
+      "exibir": "Mangueira",
+      "dica": "Árvore que dá manga",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "LIMOEIRO",
+      "exibir": "Limoeiro",
+      "dica": "Árvore do limão",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CAFEEIRO",
+      "exibir": "Cafeeiro",
+      "dica": "Planta do café",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ALGODAO",
+      "exibir": "Algodão",
+      "dica": "Planta de fibras brancas",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TRIGO",
+      "exibir": "Trigo",
+      "dica": "Cereal de espigas",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MILHO",
+      "exibir": "Milho",
+      "dica": "Cereal de espigas amarelas",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CANA",
+      "exibir": "Cana",
+      "dica": "Planta do açúcar",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SOJA",
+      "exibir": "Soja",
+      "dica": "Leguminosa de grãos",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "FEIJAO",
+      "exibir": "Feijão",
+      "dica": "Leguminosa de vagens",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TREPADEIRA",
+      "exibir": "Trepadeira",
+      "dica": "Planta que sobe pelos muros",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LIANA",
+      "exibir": "Liana",
+      "dica": "Cipó das florestas tropicais",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "EPIFITA",
+      "exibir": "Epífita",
+      "dica": "Planta que vive sobre outra",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "HIBISCO",
+      "exibir": "Hibisco",
+      "dica": "Flor grande de cinco pétalas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CAMELIA",
+      "exibir": "Camélia",
+      "dica": "Flor japonesa de inverno",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CRAVO",
+      "exibir": "Cravo",
+      "dica": "Flor perfumada",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "GERANIO",
+      "exibir": "Gerânio",
+      "dica": "Flor de vaso",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BEGONIA",
+      "exibir": "Begônia",
+      "dica": "Flor de folhas assimétricas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TULIPA",
+      "exibir": "Tulipa",
+      "dica": "Flor holandesa de bulbo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "NARCISO",
+      "exibir": "Narciso",
+      "dica": "Flor amarela da primavera",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CRISANTEMO",
+      "exibir": "Crisântemo",
+      "dica": "Flor outonal japonesa",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "DALIA",
+      "exibir": "Dália",
+      "dica": "Flor de pétalas em camadas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LAVANDA",
+      "exibir": "Lavanda",
+      "dica": "Flor roxa de perfume calmante",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ALECRIM",
+      "exibir": "Alecrim",
+      "dica": "Planta de folhas aromáticas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "HORTELA",
+      "exibir": "Hortelã",
+      "dica": "Erva aromática",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CAMOMILA",
+      "exibir": "Camomila",
+      "dica": "Flor do chá calmante",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SUCULENTA",
+      "exibir": "Suculenta",
+      "dica": "Planta que guarda água nas folhas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PALMA",
+      "exibir": "Palma",
+      "dica": "Cacto de raquetes",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "AGAVE",
+      "exibir": "Agave",
+      "dica": "Planta de folhas grossas e pontudas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ALOE",
+      "exibir": "Aloe",
+      "dica": "Planta de gel curativo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BABOSA",
+      "exibir": "Babosa",
+      "dica": "Planta de gel calmante",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ALGA",
+      "exibir": "Alga",
+      "dica": "Planta aquática",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ALGAS",
+      "exibir": "Algas",
+      "dica": "Plantas do mar",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "LIQUEN",
+      "exibir": "Líquen",
+      "dica": "União de alga e fungo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FUNGO",
+      "exibir": "Fungo",
+      "dica": "Ser que cresce no mofo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MOFO",
+      "exibir": "Mofo",
+      "dica": "Bolor",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "FOLHAS",
+      "exibir": "Folhas",
+      "dica": "Parte verde da planta",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SOMBRA",
+      "exibir": "Sombra",
+      "dica": "Proteção de uma árvore",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "RAIZES",
+      "exibir": "Raízes",
+      "dica": "Fixam a árvore no chão",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BULBO",
+      "exibir": "Bulbo",
+      "dica": "Raiz de cebola ou tulipa",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TUBERCULO",
+      "exibir": "Tubérculo",
+      "dica": "Raiz que armazena alimento",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GRAO",
+      "exibir": "Grão",
+      "dica": "Semente de cereal",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PINHAO",
+      "exibir": "Pinhão",
+      "dica": "Semente do pinheiro-do-paraná",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ESPINHO",
+      "exibir": "Espinho",
+      "dica": "Ponta afiada da rosa",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "POLINIZADOR",
+      "exibir": "Polinizador",
+      "dica": "Abelha ou beija-flor que leva pólen",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PETALA",
+      "exibir": "Pétala",
+      "dica": "Parte colorida da flor",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PERFUME",
+      "exibir": "Perfume",
+      "dica": "Cheiro da flor",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "RECICLAR",
+      "exibir": "Reciclar",
+      "dica": "Aproveitar de novo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "LIXO",
+      "exibir": "Lixo",
+      "dica": "Resíduo descartado",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "POLUICAO",
+      "exibir": "Poluição",
+      "dica": "Sujeira no ambiente",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ECOLOGIA",
+      "exibir": "Ecologia",
+      "dica": "Estudo da relação dos seres com o ambiente",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ECOSSISTEMA",
+      "exibir": "Ecossistema",
+      "dica": "Conjunto de seres e ambiente",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PREDADOR",
+      "exibir": "Predador",
+      "dica": "Caçador de outros animais",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "HERBIVORO",
+      "exibir": "Herbívoro",
+      "dica": "Animal que come plantas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CARNIVORO",
+      "exibir": "Carnívoro",
+      "dica": "Animal que come carne",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ONIVORO",
+      "exibir": "Onívoro",
+      "dica": "Come de tudo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SIMBIOSE",
+      "exibir": "Simbiose",
+      "dica": "Relação em que os dois lados ganham",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PARASITISMO",
+      "exibir": "Parasitismo",
+      "dica": "Relação em que um vive à custa do outro",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CAMUFLAR",
+      "exibir": "Camuflar",
+      "dica": "Esconder-se no ambiente",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "HIBERNACAO",
+      "exibir": "Hibernação",
+      "dica": "Sono do inverno de alguns animais",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MIGRAR",
+      "exibir": "Migrar",
+      "dica": "Viajar para outra região",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "EXTINTO",
+      "exibir": "Extinto",
+      "dica": "Que desapareceu para sempre",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "RARO",
+      "exibir": "Raro",
+      "dica": "Difícil de encontrar",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "NATIVO",
+      "exibir": "Nativo",
+      "dica": "Originário do lugar",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "EXOTICO",
+      "exibir": "Exótico",
+      "dica": "Vindo de outro lugar",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ENDEMICO",
+      "exibir": "Endêmico",
+      "dica": "Que só existe em certo lugar",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "RESERVA",
+      "exibir": "Reserva",
+      "dica": "Área de proteção",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PARQUE",
+      "exibir": "Parque",
+      "dica": "Área verde protegida",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ZOOLOGICO",
+      "exibir": "Zoológico",
+      "dica": "Lugar com animais para visitação",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "AQUARIO",
+      "exibir": "Aquário",
+      "dica": "Tanque com peixes",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "VIVEIRO",
+      "exibir": "Viveiro",
+      "dica": "Espaço de criar plantas ou aves",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "JARDIM",
+      "exibir": "Jardim",
+      "dica": "Canteiro de flores",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "HORTA",
+      "exibir": "Horta",
+      "dica": "Canteiro de verduras",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "POMAR",
+      "exibir": "Pomar",
+      "dica": "Plantação de árvores frutíferas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ROCA",
+      "exibir": "Roça",
+      "dica": "Plantação no campo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "FAZENDA",
+      "exibir": "Fazenda",
+      "dica": "Propriedade rural",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SITIO",
+      "exibir": "Sítio",
+      "dica": "Pequena propriedade rural",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CURRAL",
+      "exibir": "Curral",
+      "dica": "Cercado do gado",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CELEIRO",
+      "exibir": "Celeiro",
+      "dica": "Armazém de grãos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ESTABULO",
+      "exibir": "Estábulo",
+      "dica": "Abrigo de cavalos e vacas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PASTO",
+      "exibir": "Pasto",
+      "dica": "Campo de gado",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CERCA",
+      "exibir": "Cerca",
+      "dica": "Limite do pasto",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PORTEIRA",
+      "exibir": "Porteira",
+      "dica": "Portão de fazenda",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ESPANTALHO",
+      "exibir": "Espantalho",
+      "dica": "Boneco que afasta pássaros",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TRATOR",
+      "exibir": "Trator",
+      "dica": "Máquina do campo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ARADO",
+      "exibir": "Arado",
+      "dica": "Instrumento de revirar a terra",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ENXADA",
+      "exibir": "Enxada",
+      "dica": "Ferramenta de capinar",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "FOICE",
+      "exibir": "Foice",
+      "dica": "Ferramenta curva de cortar capim",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "REGADOR",
+      "exibir": "Regador",
+      "dica": "Recipiente de molhar plantas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ESTUFA",
+      "exibir": "Estufa",
+      "dica": "Abrigo de plantas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ADUBO",
+      "exibir": "Adubo",
+      "dica": "Alimento da terra",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "IRRIGACAO",
+      "exibir": "Irrigação",
+      "dica": "Rega das plantações",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CHUVISCO",
+      "exibir": "Chuvisco",
+      "dica": "Chuva muito fina",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PINGO",
+      "exibir": "Pingo",
+      "dica": "Gota de chuva",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "POEIRA",
+      "exibir": "Poeira",
+      "dica": "Pó do chão seco",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "LUZ",
+      "exibir": "Luz",
+      "dica": "Claridade do dia",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CALOR",
+      "exibir": "Calor",
+      "dica": "Sensação do verão",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "FRIO",
+      "exibir": "Frio",
+      "dica": "Sensação do inverno",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "QUENTE",
+      "exibir": "Quente",
+      "dica": "Alta temperatura",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "GELADO",
+      "exibir": "Gelado",
+      "dica": "Muito frio",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SECO",
+      "exibir": "Seco",
+      "dica": "Sem umidade",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MOLHADO",
+      "exibir": "Molhado",
+      "dica": "Cheio de água",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "OXIGENIO",
+      "exibir": "Oxigênio",
+      "dica": "Gás vital para a respiração",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ATMOSFERA",
+      "exibir": "Atmosfera",
+      "dica": "Camada de ar da Terra",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "OZONIO",
+      "exibir": "Ozônio",
+      "dica": "Camada que protege do Sol",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PLANETA",
+      "exibir": "Planeta",
+      "dica": "Mundo como a Terra",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "FAUNA",
+      "exibir": "Fauna",
+      "dica": "Conjunto dos animais de uma região",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "FLORA",
+      "exibir": "Flora",
+      "dica": "Conjunto das plantas de uma região",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "VEGETACAO",
+      "exibir": "Vegetação",
+      "dica": "Plantas de um lugar",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CLAREIRA",
+      "exibir": "Clareira",
+      "dica": "Espaço sem árvores na mata",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FRESCOR",
+      "exibir": "Frescor",
+      "dica": "Sensação agradável do ar úmido",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "UMIDADE",
+      "exibir": "Umidade",
+      "dica": "Água presente no ar",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SECA",
+      "exibir": "Seca",
+      "dica": "Período sem chuva",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CHEIA",
+      "exibir": "Cheia",
+      "dica": "Subida do nível do rio",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "VAZANTE",
+      "exibir": "Vazante",
+      "dica": "Descida do nível do rio",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ALAGADO",
+      "exibir": "Alagado",
+      "dica": "Terreno coberto de água",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "INUNDACAO",
+      "exibir": "Inundação",
+      "dica": "Água cobrindo a terra",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "DILUVIO",
+      "exibir": "Dilúvio",
+      "dica": "Chuva torrencial bíblica",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ESTIAGEM",
+      "exibir": "Estiagem",
+      "dica": "Falta prolongada de chuva",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ROCHA",
+      "exibir": "Rocha",
+      "dica": "Pedra grande",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "BOTAO",
+      "exibir": "Botão",
+      "dica": "Flor ainda fechada",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ARBUSTO",
+      "exibir": "Arbusto",
+      "dica": "Planta baixa e ramificada",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CAMPINA",
+      "exibir": "Campina",
+      "dica": "Campo aberto de grama",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CAPOEIRA",
+      "exibir": "Capoeira",
+      "dica": "Mata nova que nasce depois do desmatamento",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "VEREDAS",
+      "exibir": "Veredas",
+      "dica": "Vales úmidos com buritis",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TAQUARA",
+      "exibir": "Taquara",
+      "dica": "Bambu fino do Sul",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "IMBUIA",
+      "exibir": "Imbuia",
+      "dica": "Árvore de madeira nobre do Sul",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SAPUCAIA",
+      "exibir": "Sapucaia",
+      "dica": "Árvore da castanha parecida com a do Pará",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PAINEIRA",
+      "exibir": "Paineira",
+      "dica": "Árvore de flores rosadas e paina",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "QUARESMEIRA",
+      "exibir": "Quaresmeira",
+      "dica": "Árvore de flores roxas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FLAMBOYANT",
+      "exibir": "Flamboyant",
+      "dica": "Árvore de flores vermelhas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MANACA",
+      "exibir": "Manacá",
+      "dica": "Arbusto de flores que mudam de cor",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "EMBAUBA",
+      "exibir": "Embaúba",
+      "dica": "Árvore de folhas grandes onde vive a preguiça",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "AMOREIRA",
+      "exibir": "Amoreira",
+      "dica": "Árvore da amora",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FIGUEIRA",
+      "exibir": "Figueira",
+      "dica": "Árvore do figo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "OLIVEIRA",
+      "exibir": "Oliveira",
+      "dica": "Árvore da azeitona",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "VIDEIRA",
+      "exibir": "Videira",
+      "dica": "Planta da uva",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CAFEZAL",
+      "exibir": "Cafezal",
+      "dica": "Plantação de café",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CANAVIAL",
+      "exibir": "Canavial",
+      "dica": "Plantação de cana",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MILHARAL",
+      "exibir": "Milharal",
+      "dica": "Plantação de milho",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GARDENIA",
+      "exibir": "Gardênia",
+      "dica": "Flor branca aromática",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "AZALEIA",
+      "exibir": "Azaleia",
+      "dica": "Arbusto de muitas flores",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TABOA",
+      "exibir": "Taboa",
+      "dica": "Planta de pântano de espigas marrons",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "NENUFAR",
+      "exibir": "Nenúfar",
+      "dica": "Planta aquática de flores flutuantes",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "AGUAPE",
+      "exibir": "Aguapé",
+      "dica": "Planta que cobre a lagoa",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SAPE",
+      "exibir": "Sapé",
+      "dica": "Capim usado em telhados",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PALHA",
+      "exibir": "Palha",
+      "dica": "Folha seca de capim ou milho",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "FENO",
+      "exibir": "Feno",
+      "dica": "Capim seco para alimentar animais",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BOLOR",
+      "exibir": "Bolor",
+      "dica": "Fungo do pão velho",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "QUEIXADA",
+      "exibir": "Queixada",
+      "dica": "Porco-do-mato de manada",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CATETO",
+      "exibir": "Cateto",
+      "dica": "Porco-do-mato menor",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MUCURA",
+      "exibir": "Mucura",
+      "dica": "Marsupial de cheiro forte",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MURIQUI",
+      "exibir": "Muriqui",
+      "dica": "Maior macaco das Américas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "JACU",
+      "exibir": "Jacu",
+      "dica": "Ave comedora de frutos da mata",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "UIRAPURU",
+      "exibir": "Uirapuru",
+      "dica": "Pássaro de canto lendário",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TIE",
+      "exibir": "Tiê",
+      "dica": "Ave de plumagem vermelha",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SAIRA",
+      "exibir": "Saíra",
+      "dica": "Ave de muitas cores",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TANGARA",
+      "exibir": "Tangará",
+      "dica": "Ave de dança de acasalamento",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "COLMEIA",
+      "exibir": "Colmeia",
+      "dica": "Casa das abelhas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "FAVO",
+      "exibir": "Favo",
+      "dica": "Estrutura de cera do mel",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MEL",
+      "exibir": "Mel",
+      "dica": "Alimento das abelhas",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CERA",
+      "exibir": "Cera",
+      "dica": "Material do favo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MAMANGAVA",
+      "exibir": "Mamangava",
+      "dica": "Abelha grande e peluda",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "JATAI",
+      "exibir": "Jataí",
+      "dica": "Abelha pequena brasileira sem ferrão",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "URUCU",
+      "exibir": "Uruçu",
+      "dica": "Abelha nativa sem ferrão",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TAMBAQUI",
+      "exibir": "Tambaqui",
+      "dica": "Peixe de dentes fortes da Amazônia",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SURUBIM",
+      "exibir": "Surubim",
+      "dica": "Peixe de couro e bigodes",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TILAPIA",
+      "exibir": "Tilápia",
+      "dica": "Peixe de cultivo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TRUTA",
+      "exibir": "Truta",
+      "dica": "Peixe de água fria",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CONCHA",
+      "exibir": "Concha",
+      "dica": "Casa do molusco",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ESPUMA",
+      "exibir": "Espuma",
+      "dica": "Branco que cobre a onda",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "DUNAS",
+      "exibir": "Dunas",
+      "dica": "Montes de areia",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ILHOTA",
+      "exibir": "Ilhota",
+      "dica": "Ilha pequena",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "DEPRESSAO",
+      "exibir": "Depressão",
+      "dica": "Terreno mais baixo que o entorno",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LAVA",
+      "exibir": "Lava",
+      "dica": "Rocha derretida",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CINZAS",
+      "exibir": "Cinzas",
+      "dica": "Resíduos da erupção",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CORREGO",
+      "exibir": "Córrego",
+      "dica": "Riacho estreito",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "GELO",
+      "exibir": "Gelo",
+      "dica": "Água congelada",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "GRANIZO",
+      "exibir": "Granizo",
+      "dica": "Pedras de gelo da chuva",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ESTRELAS",
+      "exibir": "Estrelas",
+      "dica": "Pontos brilhantes da noite",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "EQUINOCIO",
+      "exibir": "Equinócio",
+      "dica": "Dia e noite iguais",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SOLSTICIO",
+      "exibir": "Solstício",
+      "dica": "Dia mais longo ou mais curto",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CADEIA",
+      "exibir": "Cadeia",
+      "dica": "Alimentar, quem come quem",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CACADOR",
+      "exibir": "Caçador",
+      "dica": "Quem persegue a presa",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CARNICA",
+      "exibir": "Carniça",
+      "dica": "Resto de animal morto",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "OVO",
+      "exibir": "Ovo",
+      "dica": "Origem de aves e répteis",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CHOCAR",
+      "exibir": "Chocar",
+      "dica": "Aquecer os ovos até nascerem",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MIGRACAO",
+      "exibir": "Migração",
+      "dica": "Viagem sazonal das aves",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "HIBERNAR",
+      "exibir": "Hibernar",
+      "dica": "Dormir no inverno",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CAMUFLAGEM",
+      "exibir": "Camuflagem",
+      "dica": "Disfarce na natureza",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MIMETISMO",
+      "exibir": "Mimetismo",
+      "dica": "Imitar outro ser para se proteger",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "VENENO",
+      "exibir": "Veneno",
+      "dica": "Substância tóxica do animal",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "GARRAS",
+      "exibir": "Garras",
+      "dica": "Unhas afiadas",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PELO",
+      "exibir": "Pelo",
+      "dica": "Cobertura do mamífero",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PENA",
+      "exibir": "Pena",
+      "dica": "Cobertura da ave",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ESCAMA",
+      "exibir": "Escama",
+      "dica": "Cobertura de peixes e répteis",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CASCO",
+      "exibir": "Casco",
+      "dica": "Carapaça da tartaruga",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ASA",
+      "exibir": "Asa",
+      "dica": "Membro do voo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "NADADEIRA",
+      "exibir": "Nadadeira",
+      "dica": "Membro do peixe",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GUELRA",
+      "exibir": "Guelra",
+      "dica": "Órgão respiratório dos peixes",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "EXTINCAO",
+      "exibir": "Extinção",
+      "dica": "Fim de uma espécie",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "AMEACADA",
+      "exibir": "Ameaçada",
+      "dica": "Espécie em risco",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PRESERVAR",
+      "exibir": "Preservar",
+      "dica": "Cuidar para não acabar",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PROTEGER",
+      "exibir": "Proteger",
+      "dica": "Defender a natureza",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "REFLORESTAR",
+      "exibir": "Reflorestar",
+      "dica": "Plantar árvores de novo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PLANTIO",
+      "exibir": "Plantio",
+      "dica": "Ato de semear",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ADUBAR",
+      "exibir": "Adubar",
+      "dica": "Alimentar a terra",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "REGAR",
+      "exibir": "Regar",
+      "dica": "Molhar as plantas",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PODAR",
+      "exibir": "Podar",
+      "dica": "Cortar galhos para renovar a planta",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ENXERTO",
+      "exibir": "Enxerto",
+      "dica": "Junção de galho em outra planta",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "JARDINEIRO",
+      "exibir": "Jardineiro",
+      "dica": "Quem cuida das flores",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "LAVRADOR",
+      "exibir": "Lavrador",
+      "dica": "Quem trabalha a terra",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SERINGUEIRO",
+      "exibir": "Seringueiro",
+      "dica": "Extrator de látex",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "RIBEIRINHO",
+      "exibir": "Ribeirinho",
+      "dica": "Morador das margens do rio",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CAICARA",
+      "exibir": "Caiçara",
+      "dica": "Morador do litoral paulista",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "VAQUEIRO",
+      "exibir": "Vaqueiro",
+      "dica": "Lida com o gado no sertão",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "JANGADA",
+      "exibir": "Jangada",
+      "dica": "Embarcação de troncos do Nordeste",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CANOA",
+      "exibir": "Canoa",
+      "dica": "Barco de remo de um tronco",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "REMO",
+      "exibir": "Remo",
+      "dica": "Move a canoa",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ANZOL",
+      "exibir": "Anzol",
+      "dica": "Gancho da pesca",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "REDE",
+      "exibir": "Rede",
+      "dica": "Instrumento de pesca ou de dormir",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ISCA",
+      "exibir": "Isca",
+      "dica": "Atrai o peixe",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "VARA",
+      "exibir": "Vara",
+      "dica": "Haste de pescar",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BARRAGEM",
+      "exibir": "Barragem",
+      "dica": "Parede que represa o rio",
+      "nivel": 3,
+      "ativa": true
     }
   ]
 }

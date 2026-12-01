@@ -11,6 +11,7 @@
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
     "validar": "tsx src/cli/validar.ts",
+    "importar": "tsx src/cli/importar.ts",
     "gerar": "tsx src/cli/gerar.ts",
     "schemas": "tsx src/cli/schemas.ts"
   },

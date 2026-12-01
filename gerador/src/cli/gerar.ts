@@ -79,6 +79,16 @@ for (const [chave, usos] of Object.entries(arquivoHistorico.historico)) {
   historico[chave] = Object.fromEntries(Object.entries(usos).filter(([, d]) => d < dia));
 }
 
+/** Última data de uso de cada palavra no tema, em qualquer nível (o jogador joga os três). */
+function historicoDoTema(temaId: string): HistoricoTema {
+  const unido: HistoricoTema = {};
+  for (const [chave, usos] of Object.entries(historico)) {
+    if (!chave.startsWith(`${temaId}:`)) continue;
+    for (const [resposta, d] of Object.entries(usos)) if (!unido[resposta] || unido[resposta] < d) unido[resposta] = d;
+  }
+  return unido;
+}
+
 const grades: Grade[] = [];
 const falhas: string[] = [];
 const usadasNoDia: Record<string, Set<string>> = {};
@@ -92,7 +102,7 @@ for (const nivel of ORDEM) {
         data: dia,
         nivel,
         banco: bancos[tema.id],
-        historico: historico[chave] ?? {},
+        historico: historicoDoTema(tema.id),
         excluir: usadasNoDia[tema.id],
         tentativas,
         sal,

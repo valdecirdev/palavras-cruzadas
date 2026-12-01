@@ -1058,6 +1058,4108 @@
       "dica": "Vilão sorridente de Gotham",
       "nivel": 2,
       "ativa": true
+    },
+    {
+      "resposta": "SINOPSE",
+      "exibir": "Sinopse",
+      "dica": "Resumo curto da história do filme",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TELAO",
+      "exibir": "Telão",
+      "dica": "Superfície onde a imagem é projetada",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PROJETOR",
+      "exibir": "Projetor",
+      "dica": "Aparelho que lança a imagem no telão",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "DOCE",
+      "exibir": "Doce",
+      "dica": "Bala vendida na bomboniere",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "BOMBONIERE",
+      "exibir": "Bomboniere",
+      "dica": "Balcão de doces e pipoca do cinema",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "FILA",
+      "exibir": "Fila",
+      "dica": "Espera na bilheteria",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "LOTADO",
+      "exibir": "Lotado",
+      "dica": "Sem nenhum assento livre na sala",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ESTRELA",
+      "exibir": "Estrela",
+      "dica": "Atriz ou ator muito famoso",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "FAMA",
+      "exibir": "Fama",
+      "dica": "Reconhecimento do grande público",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PALCO",
+      "exibir": "Palco",
+      "dica": "Lugar do teatro, vizinho do cinema",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "HERONA",
+      "exibir": "Herona",
+      "dica": "Mocinha que salva o dia",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MOCINHO",
+      "exibir": "Mocinho",
+      "dica": "Bonzinho da história",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "BANDIDO",
+      "exibir": "Bandido",
+      "dica": "Lado oposto ao do mocinho",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "LADRAO",
+      "exibir": "Ladrão",
+      "dica": "Quem rouba no filme de assalto",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ASSALTO",
+      "exibir": "Assalto",
+      "dica": "Tema de filmes com cofres e planos",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "COFRE",
+      "exibir": "Cofre",
+      "dica": "Guarda o tesouro no filme de roubo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ESPADA",
+      "exibir": "Espada",
+      "dica": "Arma dos filmes de cavaleiros",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CAVALEIRO",
+      "exibir": "Cavaleiro",
+      "dica": "Herói de armadura nos filmes medievais",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "DRAGAO",
+      "exibir": "Dragão",
+      "dica": "Fera que cospe fogo nas fantasias",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CASTELO",
+      "exibir": "Castelo",
+      "dica": "Morada de reis e princesas",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "REI",
+      "exibir": "Rei",
+      "dica": "Soberano nos filmes de época",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "RAINHA",
+      "exibir": "Rainha",
+      "dica": "Soberana de coroa e manto",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "BRUXA",
+      "exibir": "Bruxa",
+      "dica": "Vilã de vassoura e chapéu pontudo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "VARINHA",
+      "exibir": "Varinha",
+      "dica": "Instrumento de magia do bruxo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ZUMBI",
+      "exibir": "Zumbi",
+      "dica": "Morto-vivo dos filmes de terror",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MUMIA",
+      "exibir": "Múmia",
+      "dica": "Corpo enfaixado que ganha vida no cinema",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "LOBISOMEM",
+      "exibir": "Lobisomem",
+      "dica": "Homem que vira fera na lua cheia",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "DRACULA",
+      "exibir": "Drácula",
+      "dica": "Famoso conde vampiro",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "NAVE",
+      "exibir": "Nave",
+      "dica": "Veículo de ficção científica",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "GALAXIA",
+      "exibir": "Galáxia",
+      "dica": "Cenário de \"Star Wars\"",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "FOGUETE",
+      "exibir": "Foguete",
+      "dica": "Leva astronautas ao espaço nas telas",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ASTRONAUTA",
+      "exibir": "Astronauta",
+      "dica": "Viajante espacial",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MARCIANO",
+      "exibir": "Marciano",
+      "dica": "Habitante de Marte na ficção",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CIBORGUE",
+      "exibir": "Ciborgue",
+      "dica": "Metade humano, metade máquina",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ANDROIDE",
+      "exibir": "Androide",
+      "dica": "Robô com aparência humana",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FUTURO",
+      "exibir": "Futuro",
+      "dica": "Época de muitas ficções científicas",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "DISTOPIA",
+      "exibir": "Distopia",
+      "dica": "Futuro sombrio, tema de ficção",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "APOCALIPSE",
+      "exibir": "Apocalipse",
+      "dica": "Fim do mundo nos filmes catástrofe",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CATASTROFE",
+      "exibir": "Catástrofe",
+      "dica": "Gênero de desastres enormes",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TSUNAMI",
+      "exibir": "Tsunami",
+      "dica": "Onda gigante de filme-desastre",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "FURACAO",
+      "exibir": "Furacão",
+      "dica": "Tempestade devastadora nas telas",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TERREMOTO",
+      "exibir": "Terremoto",
+      "dica": "Tremor que derruba cidades no cinema",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TUBARAO",
+      "exibir": "Tubarão",
+      "dica": "Peixe assassino do clássico de Spielberg",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "JURASSIC",
+      "exibir": "Jurassic",
+      "dica": "Parque famoso de dinossauros",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "GORILA",
+      "exibir": "Gorila",
+      "dica": "Grande macaco de \"King Kong\"",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "KONG",
+      "exibir": "Kong",
+      "dica": "Gorila gigante do Empire State",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "GODZILLA",
+      "exibir": "Godzilla",
+      "dica": "Monstro japonês que ataca cidades",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PINOQUIO",
+      "exibir": "Pinóquio",
+      "dica": "Boneco de madeira que não podia mentir",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "BAMBI",
+      "exibir": "Bambi",
+      "dica": "Cervo órfão da Disney",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "DUMBO",
+      "exibir": "Dumbo",
+      "dica": "Elefante de orelhas enormes que voa",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SIMBA",
+      "exibir": "Simba",
+      "dica": "Leãozinho de \"O Rei Leão\"",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "NEMO",
+      "exibir": "Nemo",
+      "dica": "Peixe-palhaço perdido no oceano",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "DORY",
+      "exibir": "Dory",
+      "dica": "Peixe azul de memória curta",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "WOODY",
+      "exibir": "Woody",
+      "dica": "Cowboy de brinquedo de \"Toy Story\"",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BUZZ",
+      "exibir": "Buzz",
+      "dica": "Astronauta de brinquedo de \"Toy Story\"",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ELSA",
+      "exibir": "Elsa",
+      "dica": "Princesa de \"Frozen\" que congela tudo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "FROZEN",
+      "exibir": "Frozen",
+      "dica": "Animação do reino gelado de Arendelle",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MOANA",
+      "exibir": "Moana",
+      "dica": "Heroína polinésia da Disney",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MULAN",
+      "exibir": "Mulan",
+      "dica": "Guerreira chinesa disfarçada de soldado",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ALADDIN",
+      "exibir": "Aladdin",
+      "dica": "Rapaz da lâmpada mágica",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "GENIO",
+      "exibir": "Gênio",
+      "dica": "Ser azul que sai da lâmpada",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "LAMPADA",
+      "exibir": "Lâmpada",
+      "dica": "Prisão do gênio no filme de Aladdin",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CINDERELA",
+      "exibir": "Cinderela",
+      "dica": "Moça que perde o sapatinho no baile",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SAPATINHO",
+      "exibir": "Sapatinho",
+      "dica": "Peça de cristal perdida na festa",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "AURORA",
+      "exibir": "Aurora",
+      "dica": "Bela adormecida da Disney",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BRANCA",
+      "exibir": "Branca",
+      "dica": "Neve, a princesa dos sete anões",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ANAO",
+      "exibir": "Anão",
+      "dica": "Pequeno mineiro dos filmes de fantasia",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "HOBBIT",
+      "exibir": "Hobbit",
+      "dica": "Criatura baixinha de pés peludos",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "GANDALF",
+      "exibir": "Gandalf",
+      "dica": "Mago de barba cinza em \"O Senhor dos Anéis\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FRODO",
+      "exibir": "Frodo",
+      "dica": "Hobbit que carrega o anel",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MORDOR",
+      "exibir": "Mordor",
+      "dica": "Terra sombria do anel",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ANEL",
+      "exibir": "Anel",
+      "dica": "Joia poderosa de \"O Senhor dos Anéis\"",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "HARRY",
+      "exibir": "Harry",
+      "dica": "Bruxo de óculos redondos e cicatriz",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "POTTER",
+      "exibir": "Potter",
+      "dica": "Sobrenome do bruxo de Hogwarts",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "HOGWARTS",
+      "exibir": "Hogwarts",
+      "dica": "Escola de magia e bruxaria",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "VOLDEMORT",
+      "exibir": "Voldemort",
+      "dica": "Vilão sem nariz da saga do bruxinho",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "DUMBLEDORE",
+      "exibir": "Dumbledore",
+      "dica": "Diretor sábio de Hogwarts",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "QUADRIBOL",
+      "exibir": "Quadribol",
+      "dica": "Esporte com vassouras da saga bruxa",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "JEDI",
+      "exibir": "Jedi",
+      "dica": "Cavaleiro com sabre de luz",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SABRE",
+      "exibir": "Sabre",
+      "dica": "Espada de luz de \"Star Wars\"",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "YODA",
+      "exibir": "Yoda",
+      "dica": "Mestre verde e baixinho de \"Star Wars\"",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "VADER",
+      "exibir": "Vader",
+      "dica": "Vilão de capacete negro de \"Star Wars\"",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SKYWALKER",
+      "exibir": "Skywalker",
+      "dica": "Sobrenome de Luke",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CHEWBACCA",
+      "exibir": "Chewbacca",
+      "dica": "Grande aliado peludo de Han Solo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LEIA",
+      "exibir": "Leia",
+      "dica": "Princesa de \"Star Wars\"",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SPOCK",
+      "exibir": "Spock",
+      "dica": "Vulcano de orelhas pontudas de \"Star Trek\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "INDIANA",
+      "exibir": "Indiana",
+      "dica": "Aventureiro arqueólogo de chicote",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CHICOTE",
+      "exibir": "Chicote",
+      "dica": "Arma e ferramenta de Indiana Jones",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ARQUEOLOGO",
+      "exibir": "Arqueólogo",
+      "dica": "Profissão de Indiana Jones",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "RAMBO",
+      "exibir": "Rambo",
+      "dica": "Soldado que enfrenta exércitos sozinho",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TERMINATOR",
+      "exibir": "Terminator",
+      "dica": "Robô vindo do futuro com Schwarzenegger",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "STALLONE",
+      "exibir": "Stallone",
+      "dica": "Intérprete de Rocky e Rambo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CHAN",
+      "exibir": "Chan",
+      "dica": "Jackie, astro de artes marciais",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BRUCE",
+      "exibir": "Bruce",
+      "dica": "Lee, mestre do kung fu nas telas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "NINJA",
+      "exibir": "Ninja",
+      "dica": "Guerreiro furtivo de roupa preta",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SAMURAI",
+      "exibir": "Samurai",
+      "dica": "Guerreiro japonês de espada",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "KATANA",
+      "exibir": "Katana",
+      "dica": "Espada curva japonesa",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "GUEIXA",
+      "exibir": "Gueixa",
+      "dica": "Artista tradicional japonesa",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MATADOR",
+      "exibir": "Matador",
+      "dica": "Assassino de aluguel",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ASSASSINO",
+      "exibir": "Assassino",
+      "dica": "Autor do crime no thriller",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CRIME",
+      "exibir": "Crime",
+      "dica": "Base do cinema policial",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MAFIA",
+      "exibir": "Mafia",
+      "dica": "Organização de \"O Poderoso Chefão\"",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CHEFAO",
+      "exibir": "Chefão",
+      "dica": "Poderoso da máfia no clássico",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PADRINHO",
+      "exibir": "Padrinho",
+      "dica": "Don Corleone, no título original",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CORLEONE",
+      "exibir": "Corleone",
+      "dica": "Família mafiosa de Vito",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GANGSTER",
+      "exibir": "Gângster",
+      "dica": "Criminoso de terno e chapéu",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "DELEGADO",
+      "exibir": "Delegado",
+      "dica": "Autoridade policial dos filmes",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "XERIFE",
+      "exibir": "Xerife",
+      "dica": "Autoridade do Velho Oeste",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "COWBOY",
+      "exibir": "Cowboy",
+      "dica": "Vaqueiro dos westerns",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ESTRADA",
+      "exibir": "Estrada",
+      "dica": "Cenário dos filmes de viagem",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "DESERTO",
+      "exibir": "Deserto",
+      "dica": "Cenário de \"Mad Max\"",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SALOON",
+      "exibir": "Saloon",
+      "dica": "Bar do faroeste",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "REVOLVER",
+      "exibir": "Revólver",
+      "dica": "Arma do pistoleiro",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PISTOLEIRO",
+      "exibir": "Pistoleiro",
+      "dica": "Atirador do Velho Oeste",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "NAVIO",
+      "exibir": "Navio",
+      "dica": "Veículo de Titanic e piratas",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ANCORA",
+      "exibir": "Âncora",
+      "dica": "Peça que prende o navio ao fundo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "NAUFRAGO",
+      "exibir": "Náufrago",
+      "dica": "Sobrevivente de ilha deserta",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ILHA",
+      "exibir": "Ilha",
+      "dica": "Cenário de \"Lost\" e de náufragos",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SELVA",
+      "exibir": "Selva",
+      "dica": "Cenário de Tarzan",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TARZAN",
+      "exibir": "Tarzan",
+      "dica": "Homem criado por macacos",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MOGLI",
+      "exibir": "Mogli",
+      "dica": "Menino criado por lobos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BALOO",
+      "exibir": "Baloo",
+      "dica": "Urso bonachão de \"Mogli\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "RAFIKI",
+      "exibir": "Rafiki",
+      "dica": "Mandril sábio de \"O Rei Leão\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TIMAO",
+      "exibir": "Timão",
+      "dica": "Suricato amigo de Pumba",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PUMBA",
+      "exibir": "Pumba",
+      "dica": "Javali amigo de Timão",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SCAR",
+      "exibir": "Scar",
+      "dica": "Vilão leão de \"O Rei Leão\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ARIEL",
+      "exibir": "Ariel",
+      "dica": "Sereia de \"A Pequena Sereia\"",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SEREIA",
+      "exibir": "Sereia",
+      "dica": "Metade mulher, metade peixe",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TRITAO",
+      "exibir": "Tritão",
+      "dica": "Rei do mar, pai de Ariel",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "URSULA",
+      "exibir": "Ursula",
+      "dica": "Bruxa-polvo vilã do mar",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BELA",
+      "exibir": "Bela",
+      "dica": "Moça apaixonada pela Fera",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "RAPUNZEL",
+      "exibir": "Rapunzel",
+      "dica": "Princesa de longas tranças",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TRANCAS",
+      "exibir": "Tranças",
+      "dica": "Cabelo comprido da torre",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TORRE",
+      "exibir": "Torre",
+      "dica": "Prisão alta da princesa de cabelos longos",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "GASTON",
+      "exibir": "Gaston",
+      "dica": "Vilão vaidoso de \"A Bela e a Fera\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GENIAL",
+      "exibir": "Genial",
+      "dica": "Palavra para elogiar um filme",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "OBRA",
+      "exibir": "Obra",
+      "dica": "Peça-prima de um grande diretor",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TRAMA",
+      "exibir": "Trama",
+      "dica": "Enredo de uma história",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ENREDO",
+      "exibir": "Enredo",
+      "dica": "Sequência de fatos da história",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "DIALOGO",
+      "exibir": "Diálogo",
+      "dica": "Conversa entre personagens",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MONOLOGO",
+      "exibir": "Monólogo",
+      "dica": "Fala de um só personagem",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "NARRADOR",
+      "exibir": "Narrador",
+      "dica": "Voz que conta a história",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PERSONAGEM",
+      "exibir": "Personagem",
+      "dica": "Papel interpretado pelo ator",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PAPEL",
+      "exibir": "Papel",
+      "dica": "Figura que o ator interpreta",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "COADJUVANTE",
+      "exibir": "Coadjuvante",
+      "dica": "Papel de apoio",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ANTAGONISTA",
+      "exibir": "Antagonista",
+      "dica": "Rival do protagonista",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "VILA",
+      "exibir": "Vilã",
+      "dica": "Mulher má da trama",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MENTOR",
+      "exibir": "Mentor",
+      "dica": "Guia do herói na jornada",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CLIMAX",
+      "exibir": "Clímax",
+      "dica": "Ponto mais tenso da história",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "DESFECHO",
+      "exibir": "Desfecho",
+      "dica": "Final da trama",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "EPILOGO",
+      "exibir": "Epílogo",
+      "dica": "Cena que encerra a história",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PROLOGO",
+      "exibir": "Prólogo",
+      "dica": "Cena inicial que apresenta o contexto",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FLASHBACK",
+      "exibir": "Flashback",
+      "dica": "Cena que volta ao passado",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "REVIRAVOLTA",
+      "exibir": "Reviravolta",
+      "dica": "Mudança surpreendente da trama",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SPOILER",
+      "exibir": "Spoiler",
+      "dica": "Aviso para quem não viu o final",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TEASER",
+      "exibir": "Teaser",
+      "dica": "Prévia curtinha de um lançamento",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BASTIDORES",
+      "exibir": "Bastidores",
+      "dica": "O que acontece fora das câmeras",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "GRAVACAO",
+      "exibir": "Gravação",
+      "dica": "Registro das cenas no set",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SET",
+      "exibir": "Set",
+      "dica": "Local onde se filma",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ASSISTENTE",
+      "exibir": "Assistente",
+      "dica": "Ajuda do diretor",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CORTA",
+      "exibir": "Corta",
+      "dica": "Voz de comando que encerra a cena",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ENSAIO",
+      "exibir": "Ensaio",
+      "dica": "Treino antes de gravar",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TESTE",
+      "exibir": "Teste",
+      "dica": "Seleção que escolhe o elenco",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MATINE",
+      "exibir": "Matinê",
+      "dica": "Sessão da tarde",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MARATONA",
+      "exibir": "Maratona",
+      "dica": "Vários filmes em sequência",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CINEFILO",
+      "exibir": "Cinéfilo",
+      "dica": "Apaixonado por cinema",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CRITICO",
+      "exibir": "Crítico",
+      "dica": "Quem avalia e dá estrelas",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "RESENHA",
+      "exibir": "Resenha",
+      "dica": "Texto que analisa o filme",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "NOTA",
+      "exibir": "Nota",
+      "dica": "Avaliação do filme, de zero a dez",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SUCESSO",
+      "exibir": "Sucesso",
+      "dica": "Filme que lota as salas",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "FRACASSO",
+      "exibir": "Fracasso",
+      "dica": "Filme que ninguém quis ver",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "LENDA",
+      "exibir": "Lenda",
+      "dica": "Filme ou ator que virou mito",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PIONEIRO",
+      "exibir": "Pioneiro",
+      "dica": "Quem abriu caminho no cinema",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LUMIERE",
+      "exibir": "Lumière",
+      "dica": "Irmãos que inventaram o cinematógrafo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MELIES",
+      "exibir": "Méliès",
+      "dica": "Mágico francês de \"Viagem à Lua\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MUDO",
+      "exibir": "Mudo",
+      "dica": "Cinema anterior ao som",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PRETO",
+      "exibir": "Preto",
+      "dica": "Cor do cinema antigo, junto com o branco",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "COLORIDO",
+      "exibir": "Colorido",
+      "dica": "Oposto ao filme em preto e branco",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TECNICOLOR",
+      "exibir": "Técnicolor",
+      "dica": "Sistema que trouxe cor ao cinema",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PELICULA",
+      "exibir": "Película",
+      "dica": "Fita onde se grava o filme antigo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ROLO",
+      "exibir": "Rolo",
+      "dica": "Fita de filme enrolada",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CELULOIDE",
+      "exibir": "Celuloide",
+      "dica": "Material dos filmes de antigamente",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "DIGITAL",
+      "exibir": "Digital",
+      "dica": "Formato que substituiu a película",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "OCULOS",
+      "exibir": "Óculos",
+      "dica": "Item obrigatório no 3D",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "IMAX",
+      "exibir": "Imax",
+      "dica": "Tela gigante de alta definição",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "DOLBY",
+      "exibir": "Dolby",
+      "dica": "Marca de som de cinemas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ESTEREO",
+      "exibir": "Estéreo",
+      "dica": "Som em dois canais",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "AUDIO",
+      "exibir": "Áudio",
+      "dica": "Parte sonora do filme",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "EFEITO",
+      "exibir": "Efeito",
+      "dica": "Truque visual da produção",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MAQUETE",
+      "exibir": "Maquete",
+      "dica": "Modelo reduzido de cenário",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "DUBLADOR",
+      "exibir": "Dublador",
+      "dica": "Quem empresta a voz ao personagem",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "VOZ",
+      "exibir": "Voz",
+      "dica": "Instrumento do dublador",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "LETREIRO",
+      "exibir": "Letreiro",
+      "dica": "Texto que aparece na tela",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CREDITOS",
+      "exibir": "Créditos",
+      "dica": "Lista de nomes no final do filme",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TITULO",
+      "exibir": "Título",
+      "dica": "Nome do filme",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TOMADA",
+      "exibir": "Tomada",
+      "dica": "Registro contínuo de uma cena",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TRILOGIA",
+      "exibir": "Trilogia",
+      "dica": "Conjunto de três filmes",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SAGA",
+      "exibir": "Saga",
+      "dica": "Série longa de filmes ligados",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SERIE",
+      "exibir": "Série",
+      "dica": "Formato de TV e streaming",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "STREAMING",
+      "exibir": "Streaming",
+      "dica": "Plataforma que exibe filmes em casa",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "NETFLIX",
+      "exibir": "Netflix",
+      "dica": "Gigante do streaming em vermelho",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MICKEY",
+      "exibir": "Mickey",
+      "dica": "Camundongo mais famoso do cinema",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PATETA",
+      "exibir": "Pateta",
+      "dica": "Amigo do Mickey, de orelhas compridas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "DONALD",
+      "exibir": "Donald",
+      "dica": "Pato nervoso da Disney",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MINNIE",
+      "exibir": "Minnie",
+      "dica": "Namorada do Mickey",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PLUTO",
+      "exibir": "Pluto",
+      "dica": "Cachorro amarelo do Mickey",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TOM",
+      "exibir": "Tom",
+      "dica": "Gato que persegue o Jerry",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "JERRY",
+      "exibir": "Jerry",
+      "dica": "Ratinho esperto de Tom",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PERNALONGA",
+      "exibir": "Pernalonga",
+      "dica": "Coelho que adora cenoura",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PATOLINO",
+      "exibir": "Patolino",
+      "dica": "Pato maluco da Warner",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "FRAJOLA",
+      "exibir": "Frajola",
+      "dica": "Gato que persegue o Piu-Piu",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SCOOBY",
+      "exibir": "Scooby",
+      "dica": "Cão medroso que resolve mistérios",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "GARFIELD",
+      "exibir": "Garfield",
+      "dica": "Gato laranja que ama lasanha",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SNOOPY",
+      "exibir": "Snoopy",
+      "dica": "Cachorro dos quadrinhos Peanuts",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MINIONS",
+      "exibir": "Minions",
+      "dica": "Ajudantes amarelos do Gru",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "GRU",
+      "exibir": "Gru",
+      "dica": "Vilão dos Minions",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BURRO",
+      "exibir": "Burro",
+      "dica": "Companheiro falante do ogro",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "FIONA",
+      "exibir": "Fiona",
+      "dica": "Princesa-ogra da animação",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MADAGASCAR",
+      "exibir": "Madagascar",
+      "dica": "Ilha de leão, zebra e girafa",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PANDA",
+      "exibir": "Panda",
+      "dica": "Urso gordinho de preto e branco",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "RATATOUILLE",
+      "exibir": "Ratatouille",
+      "dica": "Rato que quer ser chef de cozinha",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "WALL",
+      "exibir": "Wall",
+      "dica": "Robô lixeiro apaixonado por Eva",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "EVA",
+      "exibir": "Eva",
+      "dica": "Robô branco de \"Wall-E\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CARL",
+      "exibir": "Carl",
+      "dica": "Velhinho de \"Up\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "COCO",
+      "exibir": "Coco",
+      "dica": "Animação mexicana sobre o Dia dos Mortos",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MIGUEL",
+      "exibir": "Miguel",
+      "dica": "Garoto músico de \"Viva: A Vida é uma Festa\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ENCANTO",
+      "exibir": "Encanto",
+      "dica": "Animação da família Madrigal",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BRUNO",
+      "exibir": "Bruno",
+      "dica": "Tio tema de \"Não falamos sobre...\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ZOOTOPIA",
+      "exibir": "Zootopia",
+      "dica": "Cidade de animais que vestem roupa",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "JUDY",
+      "exibir": "Judy",
+      "dica": "Coelha policial de \"Zootopia\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MARIO",
+      "exibir": "Mario",
+      "dica": "Encanamento animado do videogame",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SONIC",
+      "exibir": "Sonic",
+      "dica": "Ouriço azul veloz",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PIKACHU",
+      "exibir": "Pikachu",
+      "dica": "Pokémon amarelo mais famoso",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "POKEMON",
+      "exibir": "Pokémon",
+      "dica": "Bichinhos de bolso",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "NARUTO",
+      "exibir": "Naruto",
+      "dica": "Ninja de cabelo amarelo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TOTORO",
+      "exibir": "Totoro",
+      "dica": "Criatura gigante e fofa de Miyazaki",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MIYAZAKI",
+      "exibir": "Miyazaki",
+      "dica": "Mestre das animações do Ghibli",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ANIME",
+      "exibir": "Anime",
+      "dica": "Desenho animado japonês",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MANGA",
+      "exibir": "Mangá",
+      "dica": "História em quadrinhos japonesa",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "HULK",
+      "exibir": "Hulk",
+      "dica": "Gigante verde furioso",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "THOR",
+      "exibir": "Thor",
+      "dica": "Deus do trovão, de martelo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MARTELO",
+      "exibir": "Martelo",
+      "dica": "Arma do Thor",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "IRONMAN",
+      "exibir": "Ironman",
+      "dica": "Herói de armadura vermelha e dourada",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "STARK",
+      "exibir": "Stark",
+      "dica": "Sobrenome do Homem de Ferro",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CAPITAO",
+      "exibir": "Capitão",
+      "dica": "América, de escudo estrelado",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ESCUDO",
+      "exibir": "Escudo",
+      "dica": "Arma defensiva do Capitão América",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "VINGADORES",
+      "exibir": "Vingadores",
+      "dica": "Equipe de heróis da Marvel",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MARVEL",
+      "exibir": "Marvel",
+      "dica": "Casa dos Vingadores",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "THANOS",
+      "exibir": "Thanos",
+      "dica": "Titã que colecionou as joias",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "WAKANDA",
+      "exibir": "Wakanda",
+      "dica": "Reino de Pantera Negra",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PANTERA",
+      "exibir": "Pantera",
+      "dica": "Felino negro que dá nome ao herói",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ARANHA",
+      "exibir": "Aranha",
+      "dica": "Aracnídeo que dá poderes a Peter Parker",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PETER",
+      "exibir": "Peter",
+      "dica": "Parker, o Homem-Aranha",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "WOLVERINE",
+      "exibir": "Wolverine",
+      "dica": "Mutante de garras de metal",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GARRAS",
+      "exibir": "Garras",
+      "dica": "Armas retráteis do Wolverine",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MUTANTE",
+      "exibir": "Mutante",
+      "dica": "Herói dos X-Men",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "XAVIER",
+      "exibir": "Xavier",
+      "dica": "Professor careca dos X-Men",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MAGNETO",
+      "exibir": "Magneto",
+      "dica": "Vilão que controla o metal",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MULHER",
+      "exibir": "Mulher",
+      "dica": "Maravilha, heroína amazona",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "AMAZONA",
+      "exibir": "Amazona",
+      "dica": "Guerreira da Ilha Paraíso",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LANTERNA",
+      "exibir": "Lanterna",
+      "dica": "Herói de anel verde",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "FLASH",
+      "exibir": "Flash",
+      "dica": "Herói mais veloz da DC",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "AQUAMAN",
+      "exibir": "Aquaman",
+      "dica": "Rei dos mares da DC",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "GOTHAM",
+      "exibir": "Gotham",
+      "dica": "Cidade escura do Batman",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ALFRED",
+      "exibir": "Alfred",
+      "dica": "Mordomo do Batman",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ROBIN",
+      "exibir": "Robin",
+      "dica": "Ajudante do Batman",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MORCEGO",
+      "exibir": "Morcego",
+      "dica": "Símbolo do Batman",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "KRYPTONITA",
+      "exibir": "Kryptonita",
+      "dica": "Fraqueza do Superman",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "KRYPTON",
+      "exibir": "Krypton",
+      "dica": "Planeta natal do Superman",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CLARK",
+      "exibir": "Clark",
+      "dica": "Kent, identidade do Superman",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "LOIS",
+      "exibir": "Lois",
+      "dica": "Lane, repórter amada de Clark",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SUPERPODER",
+      "exibir": "Superpoder",
+      "dica": "Habilidade especial do herói",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PODER",
+      "exibir": "Poder",
+      "dica": "O que torna o herói único",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ZORRO",
+      "exibir": "Zorro",
+      "dica": "Justiceiro mascarado e espadachim",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "EXORCISTA",
+      "exibir": "Exorcista",
+      "dica": "Filme de possessão demoníaca",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "POSSESSAO",
+      "exibir": "Possessão",
+      "dica": "Quando um espírito domina alguém",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "DEMONIO",
+      "exibir": "Demônio",
+      "dica": "Entidade maligna do terror",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ASSOMBRACAO",
+      "exibir": "Assombração",
+      "dica": "Fantasma que aterroriza a casa",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CASARAO",
+      "exibir": "Casarão",
+      "dica": "Mansão do filme de terror",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CEMITERIO",
+      "exibir": "Cemitério",
+      "dica": "Cenário de zumbis e fantasmas",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ESQUELETO",
+      "exibir": "Esqueleto",
+      "dica": "Ossada que assusta",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CAVEIRA",
+      "exibir": "Caveira",
+      "dica": "Símbolo de perigo e de piratas",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SANGUE",
+      "exibir": "Sangue",
+      "dica": "Líquido vermelho do terror",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "GRITO",
+      "exibir": "Grito",
+      "dica": "Marca do terror",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PESADELO",
+      "exibir": "Pesadelo",
+      "dica": "Sonho ruim de Freddy Krueger",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "FREDDY",
+      "exibir": "Freddy",
+      "dica": "Vilão de garras na Rua dos Pesadelos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CHUCKY",
+      "exibir": "Chucky",
+      "dica": "Boneco assassino",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BONECA",
+      "exibir": "Boneca",
+      "dica": "Annabelle, no terror",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "JASON",
+      "exibir": "Jason",
+      "dica": "Assassino de máscara de hóquei",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PSICOSE",
+      "exibir": "Psicose",
+      "dica": "Clássico de Hitchcock no chuveiro",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CHUVEIRO",
+      "exibir": "Chuveiro",
+      "dica": "Cena famosa de \"Psicose\"",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PASSAROS",
+      "exibir": "Pássaros",
+      "dica": "Ameaça de outro clássico de Hitchcock",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "VERTIGEM",
+      "exibir": "Vertigem",
+      "dica": "Clássico de Hitchcock sobre altura",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "THRILLER",
+      "exibir": "Thriller",
+      "dica": "Gênero de tensão",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SHERLOCK",
+      "exibir": "Sherlock",
+      "dica": "Detetive de cachimbo e chapéu",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "HOLMES",
+      "exibir": "Holmes",
+      "dica": "Sobrenome do detetive de Baker Street",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "WATSON",
+      "exibir": "Watson",
+      "dica": "Amigo e ajudante de Sherlock",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "POIROT",
+      "exibir": "Poirot",
+      "dica": "Detetive belga de bigode de Agatha Christie",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "AGATHA",
+      "exibir": "Agatha",
+      "dica": "Rainha do crime na literatura",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PISTA",
+      "exibir": "Pista",
+      "dica": "Indício que ajuda o detetive",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ENIGMA",
+      "exibir": "Enigma",
+      "dica": "Charada a ser resolvida",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CODIGO",
+      "exibir": "Código",
+      "dica": "Mensagem secreta dos filmes de espiões",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "AGENTE",
+      "exibir": "Agente",
+      "dica": "Espião 007",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "LICENCA",
+      "exibir": "Licença",
+      "dica": "Para matar, no lema de 007",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MISSAO",
+      "exibir": "Missão",
+      "dica": "Tarefa do agente em \"Impossível\"",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "IMPOSSIVEL",
+      "exibir": "Impossível",
+      "dica": "Adjetivo da missão com Tom Cruise",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CRUISE",
+      "exibir": "Cruise",
+      "dica": "Sobrenome de Tom, astro de ação",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PITT",
+      "exibir": "Pitt",
+      "dica": "Brad, astro de \"Clube da Luta\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CLOONEY",
+      "exibir": "Clooney",
+      "dica": "George, astro de \"Onze Homens e um Segredo\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "DICAPRIO",
+      "exibir": "DiCaprio",
+      "dica": "Leonardo, astro de Titanic e Oscar por \"O Regresso\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "HANKS",
+      "exibir": "Hanks",
+      "dica": "Tom, o Forrest Gump e Woody",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FORREST",
+      "exibir": "Forrest",
+      "dica": "Gump, homem de coração simples",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "GUMP",
+      "exibir": "Gump",
+      "dica": "Personagem que corre pelo país",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "DEPP",
+      "exibir": "Depp",
+      "dica": "Johnny, o Capitão Jack Sparrow",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "JOLIE",
+      "exibir": "Jolie",
+      "dica": "Angelina, atriz de \"Malévola\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "STREEP",
+      "exibir": "Streep",
+      "dica": "Meryl, recordista de indicações ao Oscar",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "HEPBURN",
+      "exibir": "Hepburn",
+      "dica": "Audrey, a eterna Bonequinha de Luxo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MONROE",
+      "exibir": "Monroe",
+      "dica": "Marilyn, loira que virou ícone",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BOGART",
+      "exibir": "Bogart",
+      "dica": "Humphrey, astro de \"Casablanca\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CASABLANCA",
+      "exibir": "Casablanca",
+      "dica": "Clássico romântico com Bogart",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BRANDO",
+      "exibir": "Brando",
+      "dica": "Marlon, o Poderoso Chefão",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PACINO",
+      "exibir": "Pacino",
+      "dica": "Al, o Michael Corleone",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GLAUBER",
+      "exibir": "Glauber",
+      "dica": "Cineasta do Cinema Novo brasileiro",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "WALTER",
+      "exibir": "Walter",
+      "dica": "Salles, diretor de \"Central do Brasil\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FERNANDA",
+      "exibir": "Fernanda",
+      "dica": "Montenegro, grande dama do cinema nacional",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CENTRAL",
+      "exibir": "Central",
+      "dica": "Do Brasil, filme indicado ao Oscar",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "AINDA",
+      "exibir": "Ainda",
+      "dica": "Estou Aqui, filme brasileiro premiado",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CIDADE",
+      "exibir": "Cidade",
+      "dica": "De Deus, retrato das favelas",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TROPA",
+      "exibir": "Tropa",
+      "dica": "Elite de Padilha",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ELITE",
+      "exibir": "Elite",
+      "dica": "Tropa de ..., filme de Padilha",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "DONA",
+      "exibir": "Dona",
+      "dica": "Flor e seus dois maridos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "AUTO",
+      "exibir": "Auto",
+      "dica": "Da Compadecida, comédia nordestina",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CHICO",
+      "exibir": "Chicó",
+      "dica": "Amigo esperto de João Grilo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GRILO",
+      "exibir": "Grilo",
+      "dica": "João, o amarelo do Nordeste",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "LISBELA",
+      "exibir": "Lisbela",
+      "dica": "Moça apaixonada pelo Leléu",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "XUXA",
+      "exibir": "Xuxa",
+      "dica": "Rainha dos baixinhos nos filmes",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "DIDI",
+      "exibir": "Didi",
+      "dica": "Trapalhão de gravata",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MUSSUM",
+      "exibir": "Mussum",
+      "dica": "Trapalhão do \"mé\"",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ZACARIAS",
+      "exibir": "Zacarias",
+      "dica": "Trapalhão de voz fina",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "RENATO",
+      "exibir": "Renato",
+      "dica": "Aragão, o Didi",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "JECA",
+      "exibir": "Jeca",
+      "dica": "Tatu, personagem de Mazzaropi",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TATU",
+      "exibir": "Tatu",
+      "dica": "Bicho que dá nome ao Jeca",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CANTINFLAS",
+      "exibir": "Cantinflas",
+      "dica": "Comediante mexicano famoso",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CHAVES",
+      "exibir": "Chaves",
+      "dica": "Menino do barril em série",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "KIKO",
+      "exibir": "Kiko",
+      "dica": "Garoto de bochechas inchadas do seriado",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ASSISTIR",
+      "exibir": "Assistir",
+      "dica": "Ver um filme na sala",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CINEMATECA",
+      "exibir": "Cinemateca",
+      "dica": "Arquivo que guarda filmes antigos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CINECLUBE",
+      "exibir": "Cineclube",
+      "dica": "Grupo que exibe e debate filmes",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ESCURO",
+      "exibir": "Escuro",
+      "dica": "Estado da sala quando o filme começa",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "LUZES",
+      "exibir": "Luzes",
+      "dica": "Se apagam quando o filme inicia",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SILENCIO",
+      "exibir": "Silêncio",
+      "dica": "Pedido antes de gravar a cena",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PROJECAO",
+      "exibir": "Projeção",
+      "dica": "Exibição da imagem na tela",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "EXIBICAO",
+      "exibir": "Exibição",
+      "dica": "Apresentação do filme ao público",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ATUAR",
+      "exibir": "Atuar",
+      "dica": "Interpretar um papel",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "INTERPRETAR",
+      "exibir": "Interpretar",
+      "dica": "Dar vida a um personagem",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "IMPROVISO",
+      "exibir": "Improviso",
+      "dica": "Fala criada na hora pelo ator",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PERUCA",
+      "exibir": "Peruca",
+      "dica": "Cabelo falso do ator",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MAQUIADOR",
+      "exibir": "Maquiador",
+      "dica": "Quem pinta o rosto do ator",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CENOGRAFO",
+      "exibir": "Cenógrafo",
+      "dica": "Quem projeta o cenário",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FIGURINISTA",
+      "exibir": "Figurinista",
+      "dica": "Quem cria as roupas dos atores",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ILUMINADOR",
+      "exibir": "Iluminador",
+      "dica": "Quem cuida das luzes do set",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FOTOGRAFO",
+      "exibir": "Fotógrafo",
+      "dica": "Quem cuida das imagens do filme",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "EDITOR",
+      "exibir": "Editor",
+      "dica": "Quem monta a versão final",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MONTADOR",
+      "exibir": "Montador",
+      "dica": "Quem junta as cenas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "COMPOSITOR",
+      "exibir": "Compositor",
+      "dica": "Quem cria a música do filme",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MAESTRO",
+      "exibir": "Maestro",
+      "dica": "Regente da trilha sonora",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ORQUESTRA",
+      "exibir": "Orquestra",
+      "dica": "Grupo que toca a trilha",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BASTIDOR",
+      "exibir": "Bastidor",
+      "dica": "Parte oculta da produção",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LEGENDADO",
+      "exibir": "Legendado",
+      "dica": "Filme com texto traduzido na tela",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "VERSAO",
+      "exibir": "Versão",
+      "dica": "Cada edição de um filme",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "COPIA",
+      "exibir": "Cópia",
+      "dica": "Reprodução do filme",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PIRATARIA",
+      "exibir": "Pirataria",
+      "dica": "Cópia ilegal de filmes",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CENSURA",
+      "exibir": "Censura",
+      "dica": "Corte ou proibição de cenas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "GENERO",
+      "exibir": "Gênero",
+      "dica": "Categoria como comédia ou terror",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "INFANTIL",
+      "exibir": "Infantil",
+      "dica": "Para crianças",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "LENDARIO",
+      "exibir": "Lendário",
+      "dica": "Filme famoso para sempre",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GLADIADOR",
+      "exibir": "Gladiador",
+      "dica": "Filme de combates na arena romana",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ORIGEM",
+      "exibir": "Origem",
+      "dica": "Filme de sonhos dentro de sonhos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GRAVIDADE",
+      "exibir": "Gravidade",
+      "dica": "Filme de astronauta à deriva",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PARASITA",
+      "exibir": "Parasita",
+      "dica": "Filme sul-coreano premiado com o Oscar",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BARBIE",
+      "exibir": "Barbie",
+      "dica": "Boneca que virou filme",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "OPPENHEIMER",
+      "exibir": "Oppenheimer",
+      "dica": "Filme sobre o pai da bomba atômica",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PREDADOR",
+      "exibir": "Predador",
+      "dica": "Caçador alienígena do cinema",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ALIEN",
+      "exibir": "Alien",
+      "dica": "O oitavo passageiro",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "POLTERGEIST",
+      "exibir": "Poltergeist",
+      "dica": "Filme de casa assombrada de 1982",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GREMLINS",
+      "exibir": "Gremlins",
+      "dica": "Criaturinhas que não podem molhar",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GOONIES",
+      "exibir": "Goonies",
+      "dica": "Turma que procura o tesouro do pirata",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "JUMANJI",
+      "exibir": "Jumanji",
+      "dica": "Jogo de tabuleiro que invade a vida real",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MATILDA",
+      "exibir": "Matilda",
+      "dica": "Menina com poderes da mente",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "POCAHONTAS",
+      "exibir": "Pocahontas",
+      "dica": "Princesa indígena da Disney",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "VALENTE",
+      "exibir": "Valente",
+      "dica": "Animação da princesa ruiva de arco",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BRAVE",
+      "exibir": "Brave",
+      "dica": "Título original de \"Valente\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "RAYA",
+      "exibir": "Raya",
+      "dica": "Princesa do último dragão",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LUCA",
+      "exibir": "Luca",
+      "dica": "Monstro marinho que vira garoto na Itália",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SOUL",
+      "exibir": "Soul",
+      "dica": "Animação sobre a alma e o jazz",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BOLT",
+      "exibir": "Bolt",
+      "dica": "Cão de superpoder de TV",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CARS",
+      "exibir": "Cars",
+      "dica": "Carros animados de Relâmpago McQueen",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "RELAMPAGO",
+      "exibir": "Relâmpago",
+      "dica": "Apelido de McQueen em \"Carros\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ZURG",
+      "exibir": "Zurg",
+      "dica": "Vilão de \"Toy Story\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LOTSO",
+      "exibir": "Lotso",
+      "dica": "Urso cor-de-rosa vilão",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SULLEY",
+      "exibir": "Sulley",
+      "dica": "Monstro azul e peludo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MERIDA",
+      "exibir": "Merida",
+      "dica": "Princesa ruiva arqueira",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ELASTIGIRL",
+      "exibir": "Elastigirl",
+      "dica": "Heroína que estica o corpo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "INCRIVEL",
+      "exibir": "Incrível",
+      "dica": "Adjetivo da família de super-heróis",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "JOY",
+      "exibir": "Joy",
+      "dica": "Emoção amarela de \"Divertida Mente\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TRISTEZA",
+      "exibir": "Tristeza",
+      "dica": "Emoção azul de \"Divertida Mente\"",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "RAIVA",
+      "exibir": "Raiva",
+      "dica": "Emoção vermelha de \"Divertida Mente\"",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "NOJINHO",
+      "exibir": "Nojinho",
+      "dica": "Emoção verde de \"Divertida Mente\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ANSIEDADE",
+      "exibir": "Ansiedade",
+      "dica": "Emoção laranja de \"Divertida Mente 2\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GATO",
+      "exibir": "Gato",
+      "dica": "De botas, herói de espada e laço",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "BOTAS",
+      "exibir": "Botas",
+      "dica": "Calçado do gato espadachim",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "BISCOITO",
+      "exibir": "Biscoito",
+      "dica": "Homem de gengibre",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "FARQUAAD",
+      "exibir": "Farquaad",
+      "dica": "Vilão baixinho de \"Shrek\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "QUASIMODO",
+      "exibir": "Quasímodo",
+      "dica": "Corcunda de Notre-Dame",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CORCUNDA",
+      "exibir": "Corcunda",
+      "dica": "Herói sineiro de Paris",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ESMERALDA",
+      "exibir": "Esmeralda",
+      "dica": "Cigana de Paris",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "JAFAR",
+      "exibir": "Jafar",
+      "dica": "Vilão de \"Aladdin\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "JASMINE",
+      "exibir": "Jasmine",
+      "dica": "Princesa de Agrabah",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BELLE",
+      "exibir": "Belle",
+      "dica": "Nome da Bela em inglês",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MONICA",
+      "exibir": "Mônica",
+      "dica": "Menina dentuça de vestido vermelho",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CEBOLINHA",
+      "exibir": "Cebolinha",
+      "dica": "Menino de cinco fios de cabelo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CASCAO",
+      "exibir": "Cascão",
+      "dica": "Menino que foge da água",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MAGALI",
+      "exibir": "Magali",
+      "dica": "Menina que adora melancia",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SANSAO",
+      "exibir": "Sansão",
+      "dica": "Coelhinho azul da Mônica",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "HORACIO",
+      "exibir": "Horácio",
+      "dica": "Dinossauro vegetariano de Mauricio de Sousa",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MAURICIO",
+      "exibir": "Mauricio",
+      "dica": "De Sousa, criador da Turma da Mônica",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SITIO",
+      "exibir": "Sítio",
+      "dica": "Do Picapau Amarelo, série de Monteiro Lobato",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "EMILIA",
+      "exibir": "Emília",
+      "dica": "Boneca falante do Sítio",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "NARIZINHO",
+      "exibir": "Narizinho",
+      "dica": "Menina do Reino das Águas Claras",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PEDRINHO",
+      "exibir": "Pedrinho",
+      "dica": "Menino aventureiro do Sítio",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "VISCONDE",
+      "exibir": "Visconde",
+      "dica": "Sabugo de milho sábio",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SACI",
+      "exibir": "Saci",
+      "dica": "Moleque de uma perna só do folclore",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CURUPIRA",
+      "exibir": "Curupira",
+      "dica": "Protetor da floresta com pés virados",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "IARA",
+      "exibir": "Iara",
+      "dica": "Mãe-d'água do folclore",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BOITATA",
+      "exibir": "Boitatá",
+      "dica": "Cobra de fogo do folclore",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "KEATON",
+      "exibir": "Keaton",
+      "dica": "Buster, mestre da comédia muda",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LLOYD",
+      "exibir": "Lloyd",
+      "dica": "Harold, comediante que pendurou no relógio",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GARBO",
+      "exibir": "Garbo",
+      "dica": "Greta, diva sueca de Hollywood",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "DIETRICH",
+      "exibir": "Dietrich",
+      "dica": "Marlene, vamp alemã de cartola",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GABLE",
+      "exibir": "Gable",
+      "dica": "Clark, o Rhett de \"E o Vento Levou\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SCARLETT",
+      "exibir": "Scarlett",
+      "dica": "Heroína sulista de \"E o Vento Levou\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "WAYNE",
+      "exibir": "Wayne",
+      "dica": "John, astro do faroeste",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "EASTWOOD",
+      "exibir": "Eastwood",
+      "dica": "Clint, o pistoleiro sem nome",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "REDFORD",
+      "exibir": "Redford",
+      "dica": "Robert, galã de \"Íntimo e Pessoal\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "NEWMAN",
+      "exibir": "Newman",
+      "dica": "Paul, galã de olhos azuis",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FONDA",
+      "exibir": "Fonda",
+      "dica": "Henry, Jane e Peter, família de astros",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "NICHOLSON",
+      "exibir": "Nicholson",
+      "dica": "Jack, ator de sorriso do Coringa em 89",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "HOFFMAN",
+      "exibir": "Hoffman",
+      "dica": "Dustin, ator de \"A Primeira Noite de um Homem\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "HACKMAN",
+      "exibir": "Hackman",
+      "dica": "Gene, ator de \"Operação França\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "DUVALL",
+      "exibir": "Duvall",
+      "dica": "Robert, o Tom Hagen e o coronel de Apocalypse Now",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "WASHINGTON",
+      "exibir": "Washington",
+      "dica": "Denzel, ator de \"Dia de Treinamento\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FREEMAN",
+      "exibir": "Freeman",
+      "dica": "Morgan, voz profunda",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MURPHY",
+      "exibir": "Murphy",
+      "dica": "Eddie, comediante de \"O Professor Aloprado\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CARREY",
+      "exibir": "Carrey",
+      "dica": "Jim, ator de \"O Máskara\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SANDLER",
+      "exibir": "Sandler",
+      "dica": "Adam, comediante de \"Gente Grande\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "STILLER",
+      "exibir": "Stiller",
+      "dica": "Ben, comediante de \"Zoolander\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ROBERTS",
+      "exibir": "Roberts",
+      "dica": "Julia, estrela de \"Uma Linda Mulher\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BULLOCK",
+      "exibir": "Bullock",
+      "dica": "Sandra, atriz de \"Velocidade Máxima\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "KIDMAN",
+      "exibir": "Kidman",
+      "dica": "Nicole, atriz de \"Moulin Rouge\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "THERON",
+      "exibir": "Theron",
+      "dica": "Charlize, atriz de \"Monster\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PORTMAN",
+      "exibir": "Portman",
+      "dica": "Natalie, atriz de \"Cisne Negro\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "JOHANSSON",
+      "exibir": "Johansson",
+      "dica": "Scarlett, a Viúva Negra",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "RADCLIFFE",
+      "exibir": "Radcliffe",
+      "dica": "Daniel, o ator do bruxo de óculos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "REEVES",
+      "exibir": "Reeves",
+      "dica": "Keanu, o Neo de \"Matrix\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "WEAVING",
+      "exibir": "Weaving",
+      "dica": "Hugo, o agente Smith de \"Matrix\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "NEO",
+      "exibir": "Neo",
+      "dica": "Escolhido de \"Matrix\"",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "MORPHEUS",
+      "exibir": "Morpheus",
+      "dica": "Mentor de Neo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TRINITY",
+      "exibir": "Trinity",
+      "dica": "Aliada de Neo",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FORD",
+      "exibir": "Ford",
+      "dica": "Harrison, o Han Solo e Indiana Jones",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "HAMILL",
+      "exibir": "Hamill",
+      "dica": "Mark, o ator de Luke Skywalker",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GUINNESS",
+      "exibir": "Guinness",
+      "dica": "Alec, o Obi-Wan original",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CONNERY",
+      "exibir": "Connery",
+      "dica": "Sean, o primeiro 007 clássico",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BROSNAN",
+      "exibir": "Brosnan",
+      "dica": "Pierce, o 007 de 1995",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CRAIG",
+      "exibir": "Craig",
+      "dica": "Daniel, o 007 de \"Cassino Royale\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MOORE",
+      "exibir": "Moore",
+      "dica": "Roger, o 007 dos anos 70",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "COPPOLA",
+      "exibir": "Coppola",
+      "dica": "Francis Ford, diretor de \"O Poderoso Chefão\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CAMERON",
+      "exibir": "Cameron",
+      "dica": "James, diretor de \"Titanic\" e \"Avatar\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BURTON",
+      "exibir": "Burton",
+      "dica": "Tim, diretor de \"Edward Mãos de Tesoura\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ZEMECKIS",
+      "exibir": "Zemeckis",
+      "dica": "Robert, diretor de \"De Volta para o Futuro\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "VILLENEUVE",
+      "exibir": "Villeneuve",
+      "dica": "Denis, diretor de \"Duna\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "WELLES",
+      "exibir": "Welles",
+      "dica": "Orson, diretor de \"Cidadão Kane\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "LYNCH",
+      "exibir": "Lynch",
+      "dica": "David, diretor de \"Twin Peaks\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FINCHER",
+      "exibir": "Fincher",
+      "dica": "David, diretor de \"Seven\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BERGMAN",
+      "exibir": "Bergman",
+      "dica": "Ingmar, mestre sueco do cinema",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ALMODOVAR",
+      "exibir": "Almodóvar",
+      "dica": "Pedro, diretor espanhol de cores fortes",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TRUFFAUT",
+      "exibir": "Truffaut",
+      "dica": "François, diretor da Nouvelle Vague",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GODARD",
+      "exibir": "Godard",
+      "dica": "Jean-Luc, expoente da Nouvelle Vague",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ROSEBUD",
+      "exibir": "Rosebud",
+      "dica": "Última palavra de Kane",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SEVEN",
+      "exibir": "Seven",
+      "dica": "Filme de Fincher com sete pecados",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "DUNA",
+      "exibir": "Duna",
+      "dica": "Planeta de areia e especiaria",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ESPECIARIA",
+      "exibir": "Especiaria",
+      "dica": "Riqueza de \"Duna\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MAXIMUS",
+      "exibir": "Maximus",
+      "dica": "Herói de \"Gladiador\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "OSCARITO",
+      "exibir": "Oscarito",
+      "dica": "Comediante brasileiro das chanchadas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "OTELO",
+      "exibir": "Otelo",
+      "dica": "Grande, ator das chanchadas",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SANTORO",
+      "exibir": "Santoro",
+      "dica": "Rodrigo, ator brasileiro em Hollywood",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MOURA",
+      "exibir": "Moura",
+      "dica": "Sobrenome do ator de \"Tropa de Elite\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FRAME",
+      "exibir": "Frame",
+      "dica": "Quadro único de uma cena",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FOTOGRAMA",
+      "exibir": "Fotograma",
+      "dica": "Uma imagem do filme",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "QUADRO",
+      "exibir": "Quadro",
+      "dica": "Imagem estática na tela",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CORTINA",
+      "exibir": "Cortina",
+      "dica": "Cobre a tela do teatro",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TEATRO",
+      "exibir": "Teatro",
+      "dica": "Arte que antecede o cinema",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "OPERA",
+      "exibir": "Ópera",
+      "dica": "Teatro cantado",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BALE",
+      "exibir": "Balé",
+      "dica": "Dança clássica de sapatilhas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CIRCO",
+      "exibir": "Circo",
+      "dica": "Local de palhaços e trapezistas",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "MAGICA",
+      "exibir": "Mágica",
+      "dica": "Truque do ilusionista",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ILUSAO",
+      "exibir": "Ilusão",
+      "dica": "Truque visual",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TRUQUE",
+      "exibir": "Truque",
+      "dica": "Trapaça visual",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "ACROBATA",
+      "exibir": "Acrobata",
+      "dica": "Artista que salta e equilibra",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CAVALO",
+      "exibir": "Cavalo",
+      "dica": "Montaria do faroeste",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "CARRUAGEM",
+      "exibir": "Carruagem",
+      "dica": "Veículo antigo de cavalos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "DILIGENCIA",
+      "exibir": "Diligência",
+      "dica": "Carruagem do faroeste",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TREM",
+      "exibir": "Trem",
+      "dica": "Cena clássica de assalto no faroeste",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "FERROVIA",
+      "exibir": "Ferrovia",
+      "dica": "Trilho do faroeste",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PRADARIA",
+      "exibir": "Pradaria",
+      "dica": "Cenário aberto do western",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "INDIO",
+      "exibir": "Índio",
+      "dica": "Personagem do faroeste e do Brasil colonial",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TRIBO",
+      "exibir": "Tribo",
+      "dica": "Grupo indígena de filmes de aventura",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SOLDADO",
+      "exibir": "Soldado",
+      "dica": "Combatente dos filmes de guerra",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "TANQUE",
+      "exibir": "Tanque",
+      "dica": "Veículo blindado da guerra",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TRINCHEIRA",
+      "exibir": "Trincheira",
+      "dica": "Vala dos soldados",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BOMBA",
+      "exibir": "Bomba",
+      "dica": "Perigo dos filmes de guerra",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "AVIAO",
+      "exibir": "Avião",
+      "dica": "Cena de combate aéreo",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "PILOTO",
+      "exibir": "Piloto",
+      "dica": "Herói de \"Top Gun\"",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CACA",
+      "exibir": "Caça",
+      "dica": "Avião de combate",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SUBMARINO",
+      "exibir": "Submarino",
+      "dica": "Cenário de \"A Caçada ao Outubro Vermelho\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "RADAR",
+      "exibir": "Radar",
+      "dica": "Tela verde dos filmes de guerra",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GENERAL",
+      "exibir": "General",
+      "dica": "Comandante dos filmes de guerra",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SARGENTO",
+      "exibir": "Sargento",
+      "dica": "Instrutor de soldados",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "RECRUTA",
+      "exibir": "Recruta",
+      "dica": "Soldado novo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "VIETNA",
+      "exibir": "Vietnã",
+      "dica": "Guerra de \"Apocalypse Now\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "TRINCHEIRAS",
+      "exibir": "Trincheiras",
+      "dica": "Valas dos filmes da Primeira Guerra",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "NAZISMO",
+      "exibir": "Nazismo",
+      "dica": "Regime sombrio de vários filmes históricos",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "HOLOCAUSTO",
+      "exibir": "Holocausto",
+      "dica": "Tema de \"A Lista de Schindler\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SCHINDLER",
+      "exibir": "Schindler",
+      "dica": "Empresário que salvou judeus no filme",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PIANISTA",
+      "exibir": "Pianista",
+      "dica": "Filme de Polanski sobre o músico de Varsóvia",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "POLANSKI",
+      "exibir": "Polanski",
+      "dica": "Diretor de \"O Pianista\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "MEDIEVAL",
+      "exibir": "Medieval",
+      "dica": "Época de castelos e cavaleiros",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "VIKING",
+      "exibir": "Viking",
+      "dica": "Guerreiro nórdico",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "EGITO",
+      "exibir": "Egito",
+      "dica": "País das pirâmides e das múmias",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "FARAO",
+      "exibir": "Faraó",
+      "dica": "Rei do Egito antigo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PIRAMIDE",
+      "exibir": "Pirâmide",
+      "dica": "Tumba monumental do Egito",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CLEOPATRA",
+      "exibir": "Cleópatra",
+      "dica": "Rainha do Egito nos filmes",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ROMA",
+      "exibir": "Roma",
+      "dica": "Cidade dos gladiadores e imperadores",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "IMPERADOR",
+      "exibir": "Imperador",
+      "dica": "Soberano de Roma",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CESAR",
+      "exibir": "César",
+      "dica": "Líder romano de \"Cleópatra\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "GRECIA",
+      "exibir": "Grécia",
+      "dica": "País dos deuses do Olimpo",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TROIA",
+      "exibir": "Troia",
+      "dica": "Cidade do cavalo de madeira",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ODISSEIA",
+      "exibir": "Odisseia",
+      "dica": "Viagem de Ulisses",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ULISSES",
+      "exibir": "Ulisses",
+      "dica": "Herói da Odisseia",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ATLANTIDA",
+      "exibir": "Atlântida",
+      "dica": "Cidade perdida debaixo d'água",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BUSSOLA",
+      "exibir": "Bússola",
+      "dica": "Instrumento do Capitão Jack Sparrow",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "SPARROW",
+      "exibir": "Sparrow",
+      "dica": "Capitão dos piratas do Caribe",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CARIBE",
+      "exibir": "Caribe",
+      "dica": "Mar de piratas",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "BUCANEIRO",
+      "exibir": "Bucaneiro",
+      "dica": "Pirata dos mares do Caribe",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CORSARIO",
+      "exibir": "Corsário",
+      "dica": "Pirata com licença",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "NAUFRAGIO",
+      "exibir": "Naufrágio",
+      "dica": "Cena de navio que afunda",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ICEBERG",
+      "exibir": "Iceberg",
+      "dica": "Bloco de gelo que afundou o Titanic",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ROSE",
+      "exibir": "Rose",
+      "dica": "Heroína de \"Titanic\"",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "JACK",
+      "exibir": "Jack",
+      "dica": "O jovem pobre de \"Titanic\"",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "PARIS",
+      "exibir": "Paris",
+      "dica": "Cidade de \"Amélie Poulain\" e do romance",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "VENEZA",
+      "exibir": "Veneza",
+      "dica": "Cidade de canais italianos",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TOQUIO",
+      "exibir": "Tóquio",
+      "dica": "Capital japonesa dos filmes de Godzilla",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "NOLLYWOOD",
+      "exibir": "Nollywood",
+      "dica": "Cinema nigeriano",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BERLIM",
+      "exibir": "Berlim",
+      "dica": "Festival do Urso de Ouro",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "SUNDANCE",
+      "exibir": "Sundance",
+      "dica": "Festival de cinema independente",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "BAFTA",
+      "exibir": "Bafta",
+      "dica": "Prêmio britânico de cinema",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "FRAMBOESA",
+      "exibir": "Framboesa",
+      "dica": "Prêmio de ouro para os piores filmes",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "CANDIDATO",
+      "exibir": "Candidato",
+      "dica": "Indicado ao prêmio",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "INDICADO",
+      "exibir": "Indicado",
+      "dica": "Quem concorre ao prêmio",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "VENCER",
+      "exibir": "Vencer",
+      "dica": "Ganhar o Oscar",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "DISCURSO",
+      "exibir": "Discurso",
+      "dica": "Fala emocionada ao receber o prêmio",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "AGRADECER",
+      "exibir": "Agradecer",
+      "dica": "Palavra comum nos discursos de prêmio",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "FOTOGRAFOS",
+      "exibir": "Fotógrafos",
+      "dica": "Disparam flashes na estreia",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "PAPARAZZI",
+      "exibir": "Paparazzi",
+      "dica": "Fotógrafos que perseguem astros",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "AUTOGRAFO",
+      "exibir": "Autógrafo",
+      "dica": "Assinatura de um astro",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "ESTRELATO",
+      "exibir": "Estrelato",
+      "dica": "Condição de astro",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "HOLOFOTE",
+      "exibir": "Holofote",
+      "dica": "Foco de luz sobre o astro",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CAMARIM",
+      "exibir": "Camarim",
+      "dica": "Sala de espera do artista",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TEXTO",
+      "exibir": "Texto",
+      "dica": "Falas decoradas pelo ator",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "FALA",
+      "exibir": "Fala",
+      "dica": "O que o ator diz",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "REPLICA",
+      "exibir": "Réplica",
+      "dica": "Resposta rápida do ator",
+      "nivel": 3,
+      "ativa": true
+    },
+    {
+      "resposta": "ATO",
+      "exibir": "Ato",
+      "dica": "Divisão do teatro ou do roteiro",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "CAPITULO",
+      "exibir": "Capítulo",
+      "dica": "Parte de livro ou novela",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "NOVELA",
+      "exibir": "Novela",
+      "dica": "Folhetim da televisão",
+      "nivel": 1,
+      "ativa": true
+    },
+    {
+      "resposta": "SERIADO",
+      "exibir": "Seriado",
+      "dica": "Série de TV em episódios",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "EPISODIO",
+      "exibir": "Episódio",
+      "dica": "Capítulo de uma série",
+      "nivel": 2,
+      "ativa": true
+    },
+    {
+      "resposta": "TEMPORADA",
+      "exibir": "Temporada",
+      "dica": "Conjunto de episódios",
+      "nivel": 2,
+      "ativa": true
     }
   ]
 }
