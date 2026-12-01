@@ -12,6 +12,9 @@ import {
   validarGrade,
 } from '../model';
 
+/** Dias anteriores foram publicados antes desta regra e não são regerados (os jogadores já os viram). */
+const PRIMEIRO_DIA_SEM_REPETIR_ENTRE_NIVEIS = '2026-12-01';
+
 /** Meta da seção 5: palavras ativas por tema, para não repetir por meses. */
 export const META_PALAVRAS_ATIVAS = 300;
 
@@ -79,6 +82,7 @@ export function validarRepositorio(raiz: string): Resultado {
     if (index?.schema === 2) {
       for (const t of index.temas) {
         // a mesma palavra não pode aparecer em dois níveis do mesmo tema no mesmo dia
+        // (regra vale a partir de PRIMEIRO_DIA_SEM_REPETIR_ENTRE_NIVEIS; dias já publicados antes ficam como estão)
         const vistas = new Map<string, string>();
         for (const n of t.niveis) {
           const rel = `publicado/grades/${dia}/${t.id}-${n}.json`;
@@ -89,7 +93,7 @@ export function validarRepositorio(raiz: string): Resultado {
           for (const e of validarGrade(grade)) erros.push(`${rel}: ${e}`);
           for (const w of grade.palavras) {
             const outro = vistas.get(w.resposta);
-            if (outro) erros.push(`${rel}: a palavra ${w.resposta} também aparece no nível ${outro} do mesmo dia`);
+            if (outro && dia >= PRIMEIRO_DIA_SEM_REPETIR_ENTRE_NIVEIS) erros.push(`${rel}: a palavra ${w.resposta} também aparece no nível ${outro} do mesmo dia`);
             else vistas.set(w.resposta, n);
           }
         }
