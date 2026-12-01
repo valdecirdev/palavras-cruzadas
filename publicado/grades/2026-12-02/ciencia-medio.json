@@ -1,0 +1,149 @@
+{
+  "schema": 2,
+  "id": "2026-12-02-ciencia-medio",
+  "origem": "diaria",
+  "data": "2026-12-02",
+  "tema": "ciencia",
+  "nivel": "medio",
+  "linhas": 12,
+  "colunas": 10,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 0,
+      "resposta": "ACO",
+      "exibir": "Aço",
+      "dica": "Liga de ferro e carbono"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 2,
+      "resposta": "GRIPE",
+      "exibir": "Gripe",
+      "dica": "Doença viral comum no inverno"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 0,
+      "col": 4,
+      "resposta": "DOR",
+      "exibir": "Dor",
+      "dica": "Sinal de alerta do corpo"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 4,
+      "resposta": "DENTE",
+      "exibir": "Dente",
+      "dica": "Peça branca da mastigação"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 1,
+      "col": 0,
+      "resposta": "CARIE",
+      "exibir": "Cárie",
+      "dica": "Buraco no dente"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 1,
+      "col": 7,
+      "resposta": "OVO",
+      "exibir": "Ovo",
+      "dica": "Onde se desenvolve a ave"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 1,
+      "col": 9,
+      "resposta": "OLHO",
+      "exibir": "Olho",
+      "dica": "Órgão da visão"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 2,
+      "col": 6,
+      "resposta": "QUIMICO",
+      "exibir": "Químico",
+      "dica": "Cientista das substâncias"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 4,
+      "col": 1,
+      "resposta": "TELEVISAO",
+      "exibir": "Televisão",
+      "dica": "Transmite imagem e som"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 6,
+      "col": 1,
+      "resposta": "SITE",
+      "exibir": "Site",
+      "dica": "Página da internet"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 6,
+      "col": 4,
+      "resposta": "SENSOR",
+      "exibir": "Sensor",
+      "dica": "Detecta mudanças no ambiente"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 6,
+      "col": 8,
+      "resposta": "COR",
+      "exibir": "Cor",
+      "dica": "Percepção da luz refletida"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 7,
+      "col": 1,
+      "resposta": "INVENCAO",
+      "exibir": "Invenção",
+      "dica": "Criação nova e útil"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 9,
+      "col": 0,
+      "resposta": "MEDUSA",
+      "exibir": "Medusa",
+      "dica": "Água-viva"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 11,
+      "col": 1,
+      "resposta": "FEBRE",
+      "exibir": "Febre",
+      "dica": "Aumento da temperatura do corpo"
+    }
+  ],
+  "versaoGerador": "1.1.0",
+  "geradoEm": "2026-12-01T19:53:03.707Z"
+}

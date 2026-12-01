@@ -1,0 +1,176 @@
+{
+  "schema": 2,
+  "id": "2026-12-02-natureza-dificil",
+  "origem": "diaria",
+  "data": "2026-12-02",
+  "tema": "natureza",
+  "nivel": "dificil",
+  "linhas": 12,
+  "colunas": 13,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 0,
+      "resposta": "EMA",
+      "exibir": "Ema",
+      "dica": "Ave corredora brasileira"
+    },
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 0,
+      "resposta": "ESTALACTITE",
+      "exibir": "Estalactite",
+      "dica": "Pingo de pedra do teto da gruta"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 4,
+      "resposta": "CAMALEAO",
+      "exibir": "Camaleão",
+      "dica": "Réptil que muda de cor"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 0,
+      "col": 7,
+      "resposta": "FOCA",
+      "exibir": "Foca",
+      "dica": "Mamífero marinho de nadadeiras"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 0,
+      "col": 9,
+      "resposta": "CURURU",
+      "exibir": "Cururu",
+      "dica": "Sapo grande"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 1,
+      "col": 3,
+      "resposta": "RAIA",
+      "exibir": "Raia",
+      "dica": "Peixe de nadadeiras largas"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 2,
+      "col": 0,
+      "resposta": "TIE",
+      "exibir": "Tiê",
+      "dica": "Ave de plumagem vermelha"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 2,
+      "col": 7,
+      "resposta": "PERU",
+      "exibir": "Peru",
+      "dica": "Ave grande de papo"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 3,
+      "col": 3,
+      "resposta": "RARO",
+      "exibir": "Raro",
+      "dica": "Difícil de encontrar"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 4,
+      "col": 12,
+      "resposta": "CASCAVEL",
+      "exibir": "Cascavel",
+      "dica": "Serpente de chocalho na cauda"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 5,
+      "col": 6,
+      "resposta": "TAQUARA",
+      "exibir": "Taquara",
+      "dica": "Bambu fino do Sul"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 5,
+      "col": 6,
+      "resposta": "TUIUIU",
+      "exibir": "Tuiuiú",
+      "dica": "Ave símbolo do Pantanal"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 5,
+      "col": 10,
+      "resposta": "AGAVE",
+      "exibir": "Agave",
+      "dica": "Planta de folhas grossas e pontudas"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 7,
+      "col": 0,
+      "resposta": "TECTONICA",
+      "exibir": "Tectônica",
+      "dica": "Movimento das placas da Terra"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 9,
+      "col": 2,
+      "resposta": "VAMPIRO",
+      "exibir": "Vampiro",
+      "dica": "Morcego que se alimenta de sangue"
+    },
+    {
+      "num": 14,
+      "dir": "V",
+      "lin": 9,
+      "col": 3,
+      "resposta": "ASA",
+      "exibir": "Asa",
+      "dica": "Membro do voo"
+    },
+    {
+      "num": 15,
+      "dir": "H",
+      "lin": 11,
+      "col": 1,
+      "resposta": "PIABA",
+      "exibir": "Piaba",
+      "dica": "Peixinho de rio"
+    },
+    {
+      "num": 16,
+      "dir": "H",
+      "lin": 11,
+      "col": 7,
+      "resposta": "PARDAL",
+      "exibir": "Pardal",
+      "dica": "Pequena ave comum nas cidades"
+    }
+  ],
+  "versaoGerador": "1.1.0",
+  "geradoEm": "2026-12-01T19:53:04.268Z"
+}

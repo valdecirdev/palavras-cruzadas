@@ -1,0 +1,149 @@
+{
+  "schema": 2,
+  "id": "2026-12-02-esportes-medio",
+  "origem": "diaria",
+  "data": "2026-12-02",
+  "tema": "esportes",
+  "nivel": "medio",
+  "linhas": 12,
+  "colunas": 10,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 1,
+      "resposta": "ESQUEMA",
+      "exibir": "Esquema",
+      "dica": "Formação do time em campo"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 2,
+      "resposta": "SURFAR",
+      "exibir": "Surfar",
+      "dica": "Deslizar sobre as ondas"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 7,
+      "resposta": "AREIA",
+      "exibir": "Areia",
+      "dica": "Piso do vôlei de praia"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 0,
+      "col": 9,
+      "resposta": "TRAVE",
+      "exibir": "Trave",
+      "dica": "Poste lateral do gol"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 2,
+      "col": 4,
+      "resposta": "VICE",
+      "exibir": "Vice",
+      "dica": "Segundo colocado"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 2,
+      "col": 4,
+      "resposta": "VELOCIDADE",
+      "exibir": "Velocidade",
+      "dica": "Rapidez do corredor"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 4,
+      "col": 0,
+      "resposta": "NBA",
+      "exibir": "NBA",
+      "dica": "Liga americana de basquete"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 4,
+      "col": 0,
+      "resposta": "NUMERO",
+      "exibir": "Número",
+      "dica": "O que a camisa traz nas costas"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 4,
+      "col": 6,
+      "resposta": "MATE",
+      "exibir": "Mate",
+      "dica": "Fim da partida de xadrez"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 4,
+      "col": 6,
+      "resposta": "MIRA",
+      "exibir": "Mira",
+      "dica": "Ponto de pontaria"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 4,
+      "col": 8,
+      "resposta": "TACO",
+      "exibir": "Taco",
+      "dica": "Instrumento de golfe e sinuca"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 7,
+      "col": 3,
+      "resposta": "LIGA",
+      "exibir": "Liga",
+      "dica": "Conjunto de clubes numa competição"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 8,
+      "col": 7,
+      "resposta": "PEAO",
+      "exibir": "Peão",
+      "dica": "Quem monta no touro"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 9,
+      "col": 3,
+      "resposta": "XADREZ",
+      "exibir": "Xadrez",
+      "dica": "Esporte mental de tabuleiro"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 11,
+      "col": 2,
+      "resposta": "TREINO",
+      "exibir": "Treino",
+      "dica": "Preparo antes da competição"
+    }
+  ],
+  "versaoGerador": "1.1.0",
+  "geradoEm": "2026-12-01T19:53:03.529Z"
+}

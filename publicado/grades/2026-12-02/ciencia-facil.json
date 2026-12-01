@@ -1,0 +1,113 @@
+{
+  "schema": 2,
+  "id": "2026-12-02-ciencia-facil",
+  "origem": "diaria",
+  "data": "2026-12-02",
+  "tema": "ciencia",
+  "nivel": "facil",
+  "linhas": 9,
+  "colunas": 10,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 2,
+      "resposta": "SUAR",
+      "exibir": "Suar",
+      "dica": "Liberar suor"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 5,
+      "resposta": "TREM",
+      "exibir": "Trem",
+      "dica": "Veículo sobre trilhos"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 7,
+      "resposta": "HISTORIA",
+      "exibir": "História",
+      "dica": "Ciência do passado"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 1,
+      "col": 0,
+      "resposta": "ACUCAR",
+      "exibir": "Açúcar",
+      "dica": "Sacarose do dia a dia"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 2,
+      "col": 9,
+      "resposta": "CONCHA",
+      "exibir": "Concha",
+      "dica": "Proteção do molusco"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 3,
+      "col": 0,
+      "resposta": "TERMOMETRO",
+      "exibir": "Termômetro",
+      "dica": "Mede o quão quente ou frio está"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 3,
+      "col": 1,
+      "resposta": "ESTADO",
+      "exibir": "Estado",
+      "dica": "Forma da matéria"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 3,
+      "col": 3,
+      "resposta": "MEDIDA",
+      "exibir": "Medida",
+      "dica": "Valor obtido por um instrumento"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 6,
+      "col": 0,
+      "resposta": "NARIZ",
+      "exibir": "Nariz",
+      "dica": "Órgão do olfato"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 7,
+      "col": 5,
+      "resposta": "CHAMA",
+      "exibir": "Chama",
+      "dica": "Parte visível do fogo"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 8,
+      "col": 0,
+      "resposta": "SOLAR",
+      "exibir": "Solar",
+      "dica": "Energia que vem do Sol"
+    }
+  ],
+  "versaoGerador": "1.1.0",
+  "geradoEm": "2026-12-01T19:53:04.187Z"
+}

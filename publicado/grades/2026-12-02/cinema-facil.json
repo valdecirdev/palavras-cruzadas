@@ -1,0 +1,113 @@
+{
+  "schema": 2,
+  "id": "2026-12-02-cinema-facil",
+  "origem": "diaria",
+  "data": "2026-12-02",
+  "tema": "cinema",
+  "nivel": "facil",
+  "linhas": 10,
+  "colunas": 10,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 4,
+      "resposta": "BONECA",
+      "exibir": "Boneca",
+      "dica": "Annabelle, no terror"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 1,
+      "col": 1,
+      "resposta": "ELENCO",
+      "exibir": "Elenco",
+      "dica": "Conjunto dos artistas de um filme"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 8,
+      "resposta": "ENREDO",
+      "exibir": "Enredo",
+      "dica": "Sequência de fatos da história"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 2,
+      "col": 0,
+      "resposta": "ALIENIGENA",
+      "exibir": "Alienígena",
+      "dica": "Ser vindo de outro planeta"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 2,
+      "col": 6,
+      "resposta": "GRAVACAO",
+      "exibir": "Gravação",
+      "dica": "Registro das cenas no set"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 4,
+      "col": 4,
+      "resposta": "CHAVES",
+      "exibir": "Chaves",
+      "dica": "Menino do barril em série"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 6,
+      "col": 0,
+      "resposta": "ROLO",
+      "exibir": "Rolo",
+      "dica": "Fita de filme enrolada"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 6,
+      "col": 0,
+      "resposta": "ROMA",
+      "exibir": "Roma",
+      "dica": "Cidade dos gladiadores e imperadores"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 6,
+      "col": 3,
+      "resposta": "OBRA",
+      "exibir": "Obra",
+      "dica": "Peça-prima de um grande diretor"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 6,
+      "col": 5,
+      "resposta": "GATO",
+      "exibir": "Gato",
+      "dica": "De botas, herói de espada e laço"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 9,
+      "col": 0,
+      "resposta": "ASSALTO",
+      "exibir": "Assalto",
+      "dica": "Tema de filmes com cofres e planos"
+    }
+  ],
+  "versaoGerador": "1.1.0",
+  "geradoEm": "2026-12-01T19:53:03.917Z"
+}

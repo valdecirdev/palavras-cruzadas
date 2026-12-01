@@ -1,0 +1,149 @@
+{
+  "schema": 2,
+  "id": "2026-12-02-cinema-medio",
+  "origem": "diaria",
+  "data": "2026-12-02",
+  "tema": "cinema",
+  "nivel": "medio",
+  "linhas": 11,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 0,
+      "resposta": "DOCE",
+      "exibir": "Doce",
+      "dica": "Bala vendida na bomboniere"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 3,
+      "resposta": "ELSA",
+      "exibir": "Elsa",
+      "dica": "Princesa de \"Frozen\" que congela tudo"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 0,
+      "col": 7,
+      "resposta": "ANAO",
+      "exibir": "Anão",
+      "dica": "Pequeno mineiro dos filmes de fantasia"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 0,
+      "col": 8,
+      "resposta": "NEO",
+      "exibir": "Neo",
+      "dica": "Escolhido de \"Matrix\""
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 1,
+      "col": 5,
+      "resposta": "PERUCA",
+      "exibir": "Peruca",
+      "dica": "Cabelo falso do ator"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 2,
+      "col": 3,
+      "resposta": "SHERLOCK",
+      "exibir": "Sherlock",
+      "dica": "Detetive de cachimbo e chapéu"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 4,
+      "col": 1,
+      "resposta": "INDIO",
+      "exibir": "Índio",
+      "dica": "Personagem do faroeste e do Brasil colonial"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 4,
+      "col": 4,
+      "resposta": "XUXA",
+      "exibir": "Xuxa",
+      "dica": "Rainha dos baixinhos nos filmes"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 5,
+      "col": 8,
+      "resposta": "ILUSAO",
+      "exibir": "Ilusão",
+      "dica": "Truque visual"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 5,
+      "col": 10,
+      "resposta": "MARVEL",
+      "exibir": "Marvel",
+      "dica": "Casa dos Vingadores"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 6,
+      "col": 4,
+      "resposta": "MATILDA",
+      "exibir": "Matilda",
+      "dica": "Menina com poderes da mente"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 6,
+      "col": 4,
+      "resposta": "MAFIA",
+      "exibir": "Mafia",
+      "dica": "Organização de \"O Poderoso Chefão\""
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 6,
+      "col": 6,
+      "resposta": "TRAMA",
+      "exibir": "Trama",
+      "dica": "Enredo de uma história"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 7,
+      "col": 0,
+      "resposta": "SIMBA",
+      "exibir": "Simba",
+      "dica": "Leãozinho de \"O Rei Leão\""
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 10,
+      "col": 1,
+      "resposta": "PIRATA",
+      "exibir": "Pirata",
+      "dica": "Navegante de tapa-olho e tesouro"
+    }
+  ],
+  "versaoGerador": "1.1.0",
+  "geradoEm": "2026-12-01T19:53:03.151Z"
+}

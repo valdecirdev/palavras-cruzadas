@@ -1,0 +1,113 @@
+{
+  "schema": 2,
+  "id": "2026-12-02-culinaria-facil",
+  "origem": "diaria",
+  "data": "2026-12-02",
+  "tema": "culinaria",
+  "nivel": "facil",
+  "linhas": 9,
+  "colunas": 10,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 5,
+      "resposta": "PAPA",
+      "exibir": "Papa",
+      "dica": "Comida pastosa de bebê"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 7,
+      "resposta": "PIPOCA",
+      "exibir": "Pipoca",
+      "dica": "Milho estourado do cinema"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 3,
+      "resposta": "BISCOITO",
+      "exibir": "Biscoito",
+      "dica": "Petisco crocante assado"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 9,
+      "resposta": "MADURO",
+      "exibir": "Maduro",
+      "dica": "No ponto de comer"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 2,
+      "col": 5,
+      "resposta": "TALHER",
+      "exibir": "Talher",
+      "dica": "Peça de comer"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 2,
+      "col": 7,
+      "resposta": "PIA",
+      "exibir": "Pia",
+      "dica": "Onde se lava a louça"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 3,
+      "col": 1,
+      "resposta": "PASSADO",
+      "exibir": "Passado",
+      "dica": "Carne bem cozida"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 3,
+      "col": 1,
+      "resposta": "PROVAR",
+      "exibir": "Provar",
+      "dica": "Experimentar o tempero"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 4,
+      "col": 7,
+      "resposta": "CRU",
+      "exibir": "Cru",
+      "dica": "Sem cozimento"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 5,
+      "col": 0,
+      "resposta": "COPO",
+      "exibir": "Copo",
+      "dica": "Recipiente para beber"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 7,
+      "col": 0,
+      "resposta": "JANTAR",
+      "exibir": "Jantar",
+      "dica": "Refeição da noite"
+    }
+  ],
+  "versaoGerador": "1.1.0",
+  "geradoEm": "2026-12-01T19:53:04.004Z"
+}

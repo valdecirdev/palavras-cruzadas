@@ -1,0 +1,176 @@
+{
+  "schema": 2,
+  "id": "2026-12-02-culinaria-dificil",
+  "origem": "diaria",
+  "data": "2026-12-02",
+  "tema": "culinaria",
+  "nivel": "dificil",
+  "linhas": 12,
+  "colunas": 13,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 1,
+      "resposta": "NATA",
+      "exibir": "Nata",
+      "dica": "Gordura que sobe no leite"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 6,
+      "resposta": "JABA",
+      "exibir": "Jabá",
+      "dica": "Carne seca em tiras"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 9,
+      "resposta": "GEMA",
+      "exibir": "Gema",
+      "dica": "Parte amarela do ovo"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 4,
+      "resposta": "BRIOCHE",
+      "exibir": "Brioche",
+      "dica": "Pão francês amanteigado"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 1,
+      "col": 8,
+      "resposta": "MENU",
+      "exibir": "Menu",
+      "dica": "Cardápio em francês"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 2,
+      "col": 4,
+      "resposta": "RABO",
+      "exibir": "Rabo",
+      "dica": "Corte do rabada"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 2,
+      "col": 12,
+      "resposta": "VAPOR",
+      "exibir": "Vapor",
+      "dica": "Sai da panela de arroz"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 3,
+      "col": 0,
+      "resposta": "HASHI",
+      "exibir": "Hashi",
+      "dica": "Par de palitos japoneses"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 3,
+      "col": 8,
+      "resposta": "CAIXA",
+      "exibir": "Caixa",
+      "dica": "Embalagem de papelão"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 4,
+      "col": 7,
+      "resposta": "WASABI",
+      "exibir": "Wasabi",
+      "dica": "Pasta verde e picante do sushi"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 5,
+      "col": 1,
+      "resposta": "PESCADA",
+      "exibir": "Pescada",
+      "dica": "Peixe de moqueca e filé"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 5,
+      "col": 6,
+      "resposta": "PATINHO",
+      "exibir": "Patinho",
+      "dica": "Corte bovino magro de bifes"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 7,
+      "col": 4,
+      "resposta": "ESPATULA",
+      "exibir": "Espátula",
+      "dica": "Utensílio que raspa e vira"
+    },
+    {
+      "num": 14,
+      "dir": "V",
+      "lin": 7,
+      "col": 5,
+      "resposta": "SAZON",
+      "exibir": "Sazon",
+      "dica": "Tempero em pó de caldo"
+    },
+    {
+      "num": 15,
+      "dir": "V",
+      "lin": 7,
+      "col": 11,
+      "resposta": "ACIDO",
+      "exibir": "Ácido",
+      "dica": "Sabor do limão"
+    },
+    {
+      "num": 16,
+      "dir": "H",
+      "lin": 9,
+      "col": 0,
+      "resposta": "CAJA",
+      "exibir": "Cajá",
+      "dica": "Fruta amarela de suco azedinho"
+    },
+    {
+      "num": 17,
+      "dir": "H",
+      "lin": 10,
+      "col": 8,
+      "resposta": "ASADO",
+      "exibir": "Asado",
+      "dica": "Churrasco argentino"
+    },
+    {
+      "num": 18,
+      "dir": "H",
+      "lin": 11,
+      "col": 0,
+      "resposta": "SARDINHA",
+      "exibir": "Sardinha",
+      "dica": "Peixinho de lata"
+    }
+  ],
+  "versaoGerador": "1.1.0",
+  "geradoEm": "2026-12-01T19:53:04.877Z"
+}

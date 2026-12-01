@@ -1,0 +1,176 @@
+{
+  "schema": 2,
+  "id": "2026-12-02-esportes-dificil",
+  "origem": "diaria",
+  "data": "2026-12-02",
+  "tema": "esportes",
+  "nivel": "dificil",
+  "linhas": 13,
+  "colunas": 12,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 1,
+      "resposta": "DAIANE",
+      "exibir": "Daiane",
+      "dica": "Dos Santos, ginasta do duplo twist"
+    },
+    {
+      "num": 2,
+      "dir": "H",
+      "lin": 0,
+      "col": 8,
+      "resposta": "DIDA",
+      "exibir": "Dida",
+      "dica": "Goleiro brasileiro campeão do mundo em 2002"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 8,
+      "resposta": "DIETA",
+      "exibir": "Dieta",
+      "dica": "Controle de alimentação do atleta"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 1,
+      "col": 0,
+      "resposta": "BAGGIO",
+      "exibir": "Baggio",
+      "dica": "Ídolo italiano do rabo de cavalo"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 4,
+      "resposta": "IMPERADOR",
+      "exibir": "Imperador",
+      "dica": "Apelido de Adriano"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 2,
+      "col": 7,
+      "resposta": "PESO",
+      "exibir": "Peso",
+      "dica": "Arremesso de bola de ferro"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 3,
+      "col": 0,
+      "resposta": "CAL",
+      "exibir": "Cal",
+      "dica": "Pó branco que demarca o campo"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 4,
+      "col": 3,
+      "resposta": "MEDINA",
+      "exibir": "Medina",
+      "dica": "Surfista brasileiro tricampeão mundial"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 5,
+      "col": 0,
+      "resposta": "SET",
+      "exibir": "Set",
+      "dica": "Parte do jogo de tênis ou vôlei"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 6,
+      "col": 8,
+      "resposta": "FALTA",
+      "exibir": "Falta",
+      "dica": "Infração marcada pelo juiz"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 6,
+      "col": 11,
+      "resposta": "RODEIO",
+      "exibir": "Rodeio",
+      "dica": "Prova de montaria em touros"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 7,
+      "col": 1,
+      "resposta": "POLO",
+      "exibir": "Polo",
+      "dica": "Esporte de cavaleiros com taco"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 7,
+      "col": 4,
+      "resposta": "DESCANSO",
+      "exibir": "Descanso",
+      "dica": "Pausa entre os treinos"
+    },
+    {
+      "num": 13,
+      "dir": "V",
+      "lin": 7,
+      "col": 6,
+      "resposta": "SMASH",
+      "exibir": "Smash",
+      "dica": "Golpe forte do alto no tênis"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 8,
+      "col": 0,
+      "resposta": "GONGO",
+      "exibir": "Gongo",
+      "dica": "Soa para marcar o fim do round"
+    },
+    {
+      "num": 15,
+      "dir": "V",
+      "lin": 10,
+      "col": 3,
+      "resposta": "PAN",
+      "exibir": "Pan",
+      "dica": "Americano, competição continental"
+    },
+    {
+      "num": 16,
+      "dir": "H",
+      "lin": 11,
+      "col": 2,
+      "resposta": "GAUCHO",
+      "exibir": "Gaúcho",
+      "dica": "Apelido de Ronaldinho"
+    },
+    {
+      "num": 17,
+      "dir": "H",
+      "lin": 11,
+      "col": 9,
+      "resposta": "MAO",
+      "exibir": "Mão",
+      "dica": "Toque proibido ao jogador de linha"
+    }
+  ],
+  "versaoGerador": "1.1.0",
+  "geradoEm": "2026-12-01T19:53:05.380Z"
+}

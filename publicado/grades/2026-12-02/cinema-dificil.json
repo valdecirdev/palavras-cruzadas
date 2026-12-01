@@ -1,0 +1,176 @@
+{
+  "schema": 2,
+  "id": "2026-12-02-cinema-dificil",
+  "origem": "diaria",
+  "data": "2026-12-02",
+  "tema": "cinema",
+  "nivel": "dificil",
+  "linhas": 13,
+  "colunas": 13,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 0,
+      "resposta": "ASSISTENTE",
+      "exibir": "Assistente",
+      "dica": "Ajuda do diretor"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 5,
+      "resposta": "THRILLER",
+      "exibir": "Thriller",
+      "dica": "Gênero de tensão"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 9,
+      "resposta": "EVA",
+      "exibir": "Eva",
+      "dica": "Robô branco de \"Wall-E\""
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 11,
+      "resposta": "TORRE",
+      "exibir": "Torre",
+      "dica": "Prisão alta da princesa de cabelos longos"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 2,
+      "col": 0,
+      "resposta": "BERGMAN",
+      "exibir": "Bergman",
+      "dica": "Ingmar, mestre sueco do cinema"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 2,
+      "col": 2,
+      "resposta": "TOM",
+      "exibir": "Tom",
+      "dica": "Gato que persegue o Jerry"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 2,
+      "col": 9,
+      "resposta": "ATO",
+      "exibir": "Ato",
+      "dica": "Divisão do teatro ou do roteiro"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 3,
+      "col": 0,
+      "resposta": "EXORCISTA",
+      "exibir": "Exorcista",
+      "dica": "Filme de possessão demoníaca"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 4,
+      "col": 9,
+      "resposta": "CARL",
+      "exibir": "Carl",
+      "dica": "Velhinho de \"Up\""
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 5,
+      "col": 3,
+      "resposta": "DUELO",
+      "exibir": "Duelo",
+      "dica": "Combate entre dois personagens"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 5,
+      "col": 8,
+      "resposta": "NAUFRAGO",
+      "exibir": "Náufrago",
+      "dica": "Sobrevivente de ilha deserta"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 6,
+      "col": 2,
+      "resposta": "SUPERMAN",
+      "exibir": "Superman",
+      "dica": "Herói de capa que vem de Krypton"
+    },
+    {
+      "num": 13,
+      "dir": "V",
+      "lin": 7,
+      "col": 11,
+      "resposta": "AUDIO",
+      "exibir": "Áudio",
+      "dica": "Parte sonora do filme"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 9,
+      "col": 1,
+      "resposta": "TROIA",
+      "exibir": "Troia",
+      "dica": "Cidade do cavalo de madeira"
+    },
+    {
+      "num": 15,
+      "dir": "V",
+      "lin": 9,
+      "col": 2,
+      "resposta": "RAYA",
+      "exibir": "Raya",
+      "dica": "Princesa do último dragão"
+    },
+    {
+      "num": 16,
+      "dir": "H",
+      "lin": 10,
+      "col": 6,
+      "resposta": "ALADDIN",
+      "exibir": "Aladdin",
+      "dica": "Rapaz da lâmpada mágica"
+    },
+    {
+      "num": 17,
+      "dir": "H",
+      "lin": 11,
+      "col": 0,
+      "resposta": "WAYNE",
+      "exibir": "Wayne",
+      "dica": "John, astro do faroeste"
+    },
+    {
+      "num": 18,
+      "dir": "H",
+      "lin": 12,
+      "col": 5,
+      "resposta": "ANCORA",
+      "exibir": "Âncora",
+      "dica": "Peça que prende o navio ao fundo"
+    }
+  ],
+  "versaoGerador": "1.1.0",
+  "geradoEm": "2026-12-01T19:53:04.515Z"
+}

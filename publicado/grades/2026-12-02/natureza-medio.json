@@ -1,0 +1,149 @@
+{
+  "schema": 2,
+  "id": "2026-12-02-natureza-medio",
+  "origem": "diaria",
+  "data": "2026-12-02",
+  "tema": "natureza",
+  "nivel": "medio",
+  "linhas": 13,
+  "colunas": 9,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 0,
+      "resposta": "LEAO",
+      "exibir": "Leão",
+      "dica": "Rei da selva"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 3,
+      "resposta": "COSTA",
+      "exibir": "Costa",
+      "dica": "Litoral"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 1,
+      "col": 0,
+      "resposta": "ESCORPIAO",
+      "exibir": "Escorpião",
+      "dica": "Aracnídeo de ferrão na cauda"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 5,
+      "resposta": "PICO",
+      "exibir": "Pico",
+      "dica": "Cume da montanha"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 3,
+      "col": 7,
+      "resposta": "CAMELO",
+      "exibir": "Camelo",
+      "dica": "Animal de uma ou duas corcovas"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 4,
+      "col": 2,
+      "resposta": "RAPOSA",
+      "exibir": "Raposa",
+      "dica": "Animal esperto de cauda felpuda"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 6,
+      "col": 2,
+      "resposta": "CHIFRE",
+      "exibir": "Chifre",
+      "dica": "Ponta dura na cabeça do boi"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 7,
+      "col": 1,
+      "resposta": "RAIO",
+      "exibir": "Raio",
+      "dica": "Descarga elétrica das nuvens"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 8,
+      "col": 1,
+      "resposta": "ARBUSTO",
+      "exibir": "Arbusto",
+      "dica": "Planta baixa e ramificada"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 8,
+      "col": 3,
+      "resposta": "BROTO",
+      "exibir": "Broto",
+      "dica": "Planta recém-nascida"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 8,
+      "col": 5,
+      "resposta": "SAGUI",
+      "exibir": "Sagui",
+      "dica": "Macaquinho pequeno"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 9,
+      "col": 8,
+      "resposta": "FOZ",
+      "exibir": "Foz",
+      "dica": "Onde o rio encontra o mar"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 10,
+      "col": 0,
+      "resposta": "POCO",
+      "exibir": "Poço",
+      "dica": "Furo que dá água"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 10,
+      "col": 5,
+      "resposta": "GELO",
+      "exibir": "Gelo",
+      "dica": "Água congelada"
+    },
+    {
+      "num": 15,
+      "dir": "H",
+      "lin": 12,
+      "col": 2,
+      "resposta": "COVIL",
+      "exibir": "Covil",
+      "dica": "Abrigo de feras"
+    }
+  ],
+  "versaoGerador": "1.1.0",
+  "geradoEm": "2026-12-01T19:53:03.025Z"
+}

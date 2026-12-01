@@ -1,0 +1,46 @@
+{
+  "schema": 2,
+  "data": "2026-12-02",
+  "temas": [
+    {
+      "id": "natureza",
+      "niveis": [
+        "facil",
+        "medio",
+        "dificil"
+      ]
+    },
+    {
+      "id": "cinema",
+      "niveis": [
+        "facil",
+        "medio",
+        "dificil"
+      ]
+    },
+    {
+      "id": "culinaria",
+      "niveis": [
+        "facil",
+        "medio",
+        "dificil"
+      ]
+    },
+    {
+      "id": "esportes",
+      "niveis": [
+        "facil",
+        "medio",
+        "dificil"
+      ]
+    },
+    {
+      "id": "ciencia",
+      "niveis": [
+        "facil",
+        "medio",
+        "dificil"
+      ]
+    }
+  ]
+}

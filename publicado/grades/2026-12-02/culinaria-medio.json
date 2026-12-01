@@ -1,0 +1,149 @@
+{
+  "schema": 2,
+  "id": "2026-12-02-culinaria-medio",
+  "origem": "diaria",
+  "data": "2026-12-02",
+  "tema": "culinaria",
+  "nivel": "medio",
+  "linhas": 13,
+  "colunas": 10,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 1,
+      "resposta": "CHALEIRA",
+      "exibir": "Chaleira",
+      "dica": "Esquenta água para o chá"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 8,
+      "resposta": "AGUA",
+      "exibir": "Água",
+      "dica": "Ingrediente de quase toda receita"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 2,
+      "col": 5,
+      "resposta": "CAQUI",
+      "exibir": "Caqui",
+      "dica": "Fruta alaranjada e macia"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 2,
+      "col": 5,
+      "resposta": "COZINHA",
+      "exibir": "Cozinha",
+      "dica": "Cômodo onde se prepara a comida"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 3,
+      "col": 1,
+      "resposta": "MACIO",
+      "exibir": "Macio",
+      "dica": "Fácil de mastigar"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 3,
+      "col": 3,
+      "resposta": "CHURRO",
+      "exibir": "Churro",
+      "dica": "Doce frito e comprido"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 4,
+      "col": 7,
+      "resposta": "PASSAS",
+      "exibir": "Passas",
+      "dica": "Uvas secas do arroz natalino"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 4,
+      "col": 9,
+      "resposta": "ROLO",
+      "exibir": "Rolo",
+      "dica": "Utensílio que estende a massa"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 5,
+      "col": 2,
+      "resposta": "QUEIMADO",
+      "exibir": "Queimado",
+      "dica": "Passou do ponto"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 7,
+      "col": 1,
+      "resposta": "FRESCO",
+      "exibir": "Fresco",
+      "dica": "Recém-colhido"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 8,
+      "col": 0,
+      "resposta": "GRAO",
+      "exibir": "Grão",
+      "dica": "Semente de leguminosa"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 9,
+      "col": 4,
+      "resposta": "PAVE",
+      "exibir": "Pavê",
+      "dica": "Sobremesa de camadas e biscoito"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 9,
+      "col": 9,
+      "resposta": "BROA",
+      "exibir": "Broa",
+      "dica": "Pão de milho"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 10,
+      "col": 3,
+      "resposta": "RAIZ",
+      "exibir": "Raiz",
+      "dica": "Parte que cresce na terra"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 0,
+      "resposta": "COSTELINHA",
+      "exibir": "Costelinha",
+      "dica": "Carne de porco no osso"
+    }
+  ],
+  "versaoGerador": "1.1.0",
+  "geradoEm": "2026-12-01T19:53:03.317Z"
+}

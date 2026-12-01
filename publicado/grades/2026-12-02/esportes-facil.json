@@ -1,0 +1,113 @@
+{
+  "schema": 2,
+  "id": "2026-12-02-esportes-facil",
+  "origem": "diaria",
+  "data": "2026-12-02",
+  "tema": "esportes",
+  "nivel": "facil",
+  "linhas": 9,
+  "colunas": 10,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 1,
+      "resposta": "BRONZE",
+      "exibir": "Bronze",
+      "dica": "Medalha do terceiro lugar"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 3,
+      "resposta": "QUADRA",
+      "exibir": "Quadra",
+      "dica": "Piso de vôlei e basquete"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 6,
+      "resposta": "TREINADOR",
+      "exibir": "Treinador",
+      "dica": "Quem comanda o time"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 0,
+      "col": 9,
+      "resposta": "MANOBRA",
+      "exibir": "Manobra",
+      "dica": "Truque de skate ou patins"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 1,
+      "col": 5,
+      "resposta": "PRAIA",
+      "exibir": "Praia",
+      "dica": "Cenário do vôlei de areia"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 2,
+      "col": 0,
+      "resposta": "BOIA",
+      "exibir": "Boia",
+      "dica": "Ajuda a flutuar"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 3,
+      "col": 3,
+      "resposta": "DECISAO",
+      "exibir": "Decisão",
+      "dica": "Jogo que define o campeão"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 5,
+      "col": 0,
+      "resposta": "MEDALHA",
+      "exibir": "Medalha",
+      "dica": "Prêmio pendurado no pescoço"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 5,
+      "col": 4,
+      "resposta": "LUVA",
+      "exibir": "Luva",
+      "dica": "Calça as mãos do goleiro"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 6,
+      "col": 6,
+      "resposta": "DAMA",
+      "exibir": "Dama",
+      "dica": "Peça mais poderosa do xadrez"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 8,
+      "col": 3,
+      "resposta": "GARRA",
+      "exibir": "Garra",
+      "dica": "Raça dentro de campo"
+    }
+  ],
+  "versaoGerador": "1.1.0",
+  "geradoEm": "2026-12-01T19:53:04.106Z"
+}

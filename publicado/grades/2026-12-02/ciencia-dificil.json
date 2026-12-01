@@ -1,0 +1,176 @@
+{
+  "schema": 2,
+  "id": "2026-12-02-ciencia-dificil",
+  "origem": "diaria",
+  "data": "2026-12-02",
+  "tema": "ciencia",
+  "nivel": "dificil",
+  "linhas": 12,
+  "colunas": 13,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 1,
+      "resposta": "LARVA",
+      "exibir": "Larva",
+      "dica": "Fase jovem do inseto"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 3,
+      "resposta": "REACAO",
+      "exibir": "Reação",
+      "dica": "Transformação química"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 0,
+      "col": 8,
+      "resposta": "PROVA",
+      "exibir": "Prova",
+      "dica": "Evidência de uma teoria"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 8,
+      "resposta": "PUPA",
+      "exibir": "Pupa",
+      "dica": "Casulo do inseto em transformação"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 6,
+      "resposta": "NETUNO",
+      "exibir": "Netuno",
+      "dica": "Planeta azul distante"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 2,
+      "col": 0,
+      "resposta": "SOMA",
+      "exibir": "Soma",
+      "dica": "Operação de juntar"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 2,
+      "col": 0,
+      "resposta": "SUOR",
+      "exibir": "Suor",
+      "dica": "Líquido que esfria o corpo"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 2,
+      "col": 5,
+      "resposta": "TEMPO",
+      "exibir": "Tempo",
+      "dica": "Quarta dimensão de Einstein"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 2,
+      "col": 12,
+      "resposta": "VELOCIDADE",
+      "exibir": "Velocidade",
+      "dica": "Distância percorrida por tempo"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 3,
+      "col": 10,
+      "resposta": "SECULO",
+      "exibir": "Século",
+      "dica": "Cem anos"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 5,
+      "col": 2,
+      "resposta": "POLINIZACAO",
+      "exibir": "Polinização",
+      "dica": "Transporte do pólen"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 5,
+      "col": 2,
+      "resposta": "PELO",
+      "exibir": "Pelo",
+      "dica": "Cobertura do mamífero"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 7,
+      "col": 0,
+      "resposta": "BILE",
+      "exibir": "Bile",
+      "dica": "Líquido que ajuda a digerir gordura"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 7,
+      "col": 5,
+      "resposta": "CRICK",
+      "exibir": "Crick",
+      "dica": "Descobridor da dupla hélice"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 7,
+      "col": 7,
+      "resposta": "DNA",
+      "exibir": "DNA",
+      "dica": "Molécula que guarda o código genético"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 8,
+      "col": 4,
+      "resposta": "GRANITO",
+      "exibir": "Granito",
+      "dica": "Rocha dura de construção"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 10,
+      "col": 0,
+      "resposta": "QUIMICA",
+      "exibir": "Química",
+      "dica": "Ciência das substâncias e suas reações"
+    },
+    {
+      "num": 15,
+      "dir": "H",
+      "lin": 10,
+      "col": 8,
+      "resposta": "FREUD",
+      "exibir": "Freud",
+      "dica": "Pai da psicanálise"
+    }
+  ],
+  "versaoGerador": "1.1.0",
+  "geradoEm": "2026-12-01T19:53:05.745Z"
+}
