@@ -1,0 +1,149 @@
+{
+  "schema": 2,
+  "id": "2026-12-03-cinema-medio",
+  "origem": "diaria",
+  "data": "2026-12-03",
+  "tema": "cinema",
+  "nivel": "medio",
+  "linhas": 12,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 0,
+      "resposta": "TREM",
+      "exibir": "Trem",
+      "dica": "Cena clássica de assalto no faroeste"
+    },
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 0,
+      "resposta": "TRILHA",
+      "exibir": "Trilha",
+      "dica": "Música que acompanha o filme"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 1,
+      "col": 4,
+      "resposta": "OCULOS",
+      "exibir": "Óculos",
+      "dica": "Item obrigatório no 3D"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 2,
+      "col": 6,
+      "resposta": "IDOLO",
+      "exibir": "Ídolo",
+      "dica": "Artista muito admirado"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 2,
+      "col": 6,
+      "resposta": "ILHA",
+      "exibir": "Ilha",
+      "dica": "Cenário de \"Lost\" e de náufragos"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 3,
+      "col": 2,
+      "resposta": "GRU",
+      "exibir": "Gru",
+      "dica": "Vilão dos Minions"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 4,
+      "col": 9,
+      "resposta": "DANCA",
+      "exibir": "Dança",
+      "dica": "Arte dos musicais"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 5,
+      "col": 0,
+      "resposta": "ASTRONAUTA",
+      "exibir": "Astronauta",
+      "dica": "Viajante espacial"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 5,
+      "col": 2,
+      "resposta": "TAKE",
+      "exibir": "Take",
+      "dica": "Cada gravação de uma cena"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 7,
+      "col": 0,
+      "resposta": "CRIME",
+      "exibir": "Crime",
+      "dica": "Base do cinema policial"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 8,
+      "col": 2,
+      "resposta": "ESPADA",
+      "exibir": "Espada",
+      "dica": "Arma dos filmes de cavaleiros"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 8,
+      "col": 3,
+      "resposta": "SAGA",
+      "exibir": "Saga",
+      "dica": "Série longa de filmes ligados"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 8,
+      "col": 6,
+      "resposta": "DUNA",
+      "exibir": "Duna",
+      "dica": "Planeta de areia e especiaria"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 10,
+      "col": 0,
+      "resposta": "MANGA",
+      "exibir": "Mangá",
+      "dica": "História em quadrinhos japonesa"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 11,
+      "col": 6,
+      "resposta": "ASTRO",
+      "exibir": "Astro",
+      "dica": "Estrela masculina do cinema"
+    }
+  ],
+  "versaoGerador": "1.1.0",
+  "geradoEm": "2026-12-03T01:02:16.582Z"
+}

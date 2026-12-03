@@ -1,0 +1,149 @@
+{
+  "schema": 2,
+  "id": "2026-12-03-ciencia-medio",
+  "origem": "diaria",
+  "data": "2026-12-03",
+  "tema": "ciencia",
+  "nivel": "medio",
+  "linhas": 13,
+  "colunas": 9,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 0,
+      "resposta": "LACTEA",
+      "exibir": "Láctea",
+      "dica": "Galáxia da Terra"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 6,
+      "resposta": "TATO",
+      "exibir": "Tato",
+      "dica": "Sentido da pele"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 8,
+      "resposta": "BASE",
+      "exibir": "Base",
+      "dica": "Oposto ao ácido na química"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 1,
+      "col": 3,
+      "resposta": "TOMADA",
+      "exibir": "Tomada",
+      "dica": "Ponto de ligar aparelhos"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 3,
+      "resposta": "TOQUE",
+      "exibir": "Toque",
+      "dica": "Gesto na tela do celular"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 2,
+      "col": 0,
+      "resposta": "CUBO",
+      "exibir": "Cubo",
+      "dica": "Sólido de seis faces quadradas"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 4,
+      "col": 5,
+      "resposta": "SORO",
+      "exibir": "Soro",
+      "dica": "Antídoto contra veneno"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 5,
+      "col": 2,
+      "resposta": "REPOUSO",
+      "exibir": "Repouso",
+      "dica": "Sem se mover"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 6,
+      "col": 1,
+      "resposta": "CODIGO",
+      "exibir": "Código",
+      "dica": "Texto de quem programa"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 7,
+      "col": 1,
+      "resposta": "OMBRO",
+      "exibir": "Ombro",
+      "dica": "Articulação do braço com o tronco"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 7,
+      "col": 3,
+      "resposta": "BRISA",
+      "exibir": "Brisa",
+      "dica": "Vento suave"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 8,
+      "col": 6,
+      "resposta": "QUILO",
+      "exibir": "Quilo",
+      "dica": "Mil gramas"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 9,
+      "col": 8,
+      "resposta": "FATO",
+      "exibir": "Fato",
+      "dica": "Algo comprovado"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 10,
+      "col": 1,
+      "resposta": "GASOLINA",
+      "exibir": "Gasolina",
+      "dica": "Combustível do carro"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 4,
+      "resposta": "APOLO",
+      "exibir": "Apolo",
+      "dica": "Programa espacial que levou à Lua"
+    }
+  ],
+  "versaoGerador": "1.1.0",
+  "geradoEm": "2026-12-03T01:02:17.437Z"
+}

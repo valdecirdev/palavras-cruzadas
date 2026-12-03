@@ -1,0 +1,176 @@
+{
+  "schema": 2,
+  "id": "2026-12-03-ciencia-dificil",
+  "origem": "diaria",
+  "data": "2026-12-03",
+  "tema": "ciencia",
+  "nivel": "dificil",
+  "linhas": 13,
+  "colunas": 13,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 4,
+      "resposta": "LIGA",
+      "exibir": "Liga",
+      "dica": "Mistura de metais"
+    },
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 4,
+      "resposta": "LUVAS",
+      "exibir": "Luvas",
+      "dica": "Protegem as mãos no laboratório"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 9,
+      "resposta": "GENE",
+      "exibir": "Gene",
+      "dica": "Trecho de DNA com instruções"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 1,
+      "col": 0,
+      "resposta": "BAMBU",
+      "exibir": "Bambu",
+      "dica": "Planta de caule oco que cresce rápido"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 1,
+      "col": 8,
+      "resposta": "LEI",
+      "exibir": "Lei",
+      "dica": "Regra científica"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 2,
+      "col": 11,
+      "resposta": "SERINGA",
+      "exibir": "Seringa",
+      "dica": "Aplica injeções"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 3,
+      "col": 1,
+      "resposta": "AMBAR",
+      "exibir": "Âmbar",
+      "dica": "Resina fossilizada que prende insetos"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 3,
+      "col": 1,
+      "resposta": "AMMONITE",
+      "exibir": "Ammonite",
+      "dica": "Fóssil de concha espiralada"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 3,
+      "col": 8,
+      "resposta": "CERES",
+      "exibir": "Ceres",
+      "dica": "Planeta anão do cinturão de asteroides"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 4,
+      "col": 7,
+      "resposta": "SAL",
+      "exibir": "Sal",
+      "dica": "Cloreto de sódio"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 5,
+      "col": 5,
+      "resposta": "TRAQUEIA",
+      "exibir": "Traqueia",
+      "dica": "Tubo que leva o ar aos pulmões"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 6,
+      "col": 0,
+      "resposta": "CORAL",
+      "exibir": "Coral",
+      "dica": "Animal marinho que forma recifes"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 7,
+      "col": 5,
+      "resposta": "CABO",
+      "exibir": "Cabo",
+      "dica": "Fio de conexão"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 8,
+      "col": 0,
+      "resposta": "BIT",
+      "exibir": "Bit",
+      "dica": "Menor unidade de informação"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 8,
+      "col": 4,
+      "resposta": "PANDEMIA",
+      "exibir": "Pandemia",
+      "dica": "Doença espalhada pelo mundo"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 10,
+      "col": 0,
+      "resposta": "METABOLISMO",
+      "exibir": "Metabolismo",
+      "dica": "Conjunto de reações do corpo"
+    },
+    {
+      "num": 15,
+      "dir": "V",
+      "lin": 10,
+      "col": 7,
+      "resposta": "ION",
+      "exibir": "Íon",
+      "dica": "Átomo com carga elétrica"
+    },
+    {
+      "num": 16,
+      "dir": "H",
+      "lin": 12,
+      "col": 2,
+      "resposta": "FLEMING",
+      "exibir": "Fleming",
+      "dica": "Escocês da descoberta do primeiro antibiótico"
+    }
+  ],
+  "versaoGerador": "1.1.0",
+  "geradoEm": "2026-12-03T01:02:20.255Z"
+}

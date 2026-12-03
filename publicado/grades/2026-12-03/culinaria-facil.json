@@ -1,0 +1,113 @@
+{
+  "schema": 2,
+  "id": "2026-12-03-culinaria-facil",
+  "origem": "diaria",
+  "data": "2026-12-03",
+  "tema": "culinaria",
+  "nivel": "facil",
+  "linhas": 10,
+  "colunas": 10,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 5,
+      "resposta": "JACA",
+      "exibir": "Jaca",
+      "dica": "Fruta gigante de gomos amarelos"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 7,
+      "resposta": "BATER",
+      "exibir": "Bater",
+      "dica": "Agitar com batedeira"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 9,
+      "resposta": "VINAGRE",
+      "exibir": "Vinagre",
+      "dica": "Líquido ácido da salada"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 1,
+      "col": 1,
+      "resposta": "ENTRADA",
+      "exibir": "Entrada",
+      "dica": "Prato inicial da refeição"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 3,
+      "col": 1,
+      "resposta": "MUSSARELA",
+      "exibir": "Mussarela",
+      "dica": "Queijo da pizza"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 5,
+      "col": 3,
+      "resposta": "PODRE",
+      "exibir": "Podre",
+      "dica": "Estragado"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 6,
+      "col": 1,
+      "resposta": "CHOCOLATE",
+      "exibir": "Chocolate",
+      "dica": "Doce derivado do cacau"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 6,
+      "col": 1,
+      "resposta": "CONE",
+      "exibir": "Cone",
+      "dica": "Casquinha do sorvete"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 6,
+      "col": 6,
+      "resposta": "LULA",
+      "exibir": "Lula",
+      "dica": "Molusco de anéis fritos"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 6,
+      "col": 8,
+      "resposta": "TACA",
+      "exibir": "Taça",
+      "dica": "Copo de pé do vinho"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 9,
+      "col": 0,
+      "resposta": "BETERRABA",
+      "exibir": "Beterraba",
+      "dica": "Raiz roxa que tinge o prato"
+    }
+  ],
+  "versaoGerador": "1.1.0",
+  "geradoEm": "2026-12-03T01:02:17.836Z"
+}

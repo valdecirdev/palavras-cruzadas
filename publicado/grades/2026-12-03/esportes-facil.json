@@ -1,0 +1,113 @@
+{
+  "schema": 2,
+  "id": "2026-12-03-esportes-facil",
+  "origem": "diaria",
+  "data": "2026-12-03",
+  "tema": "esportes",
+  "nivel": "facil",
+  "linhas": 9,
+  "colunas": 9,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 7,
+      "resposta": "KART",
+      "exibir": "Kart",
+      "dica": "Veículo pequeno de corrida"
+    },
+    {
+      "num": 2,
+      "dir": "H",
+      "lin": 1,
+      "col": 3,
+      "resposta": "COSTAS",
+      "exibir": "Costas",
+      "dica": "Nado de barriga para cima"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 1,
+      "col": 3,
+      "resposta": "CORREDOR",
+      "exibir": "Corredor",
+      "dica": "Quem pratica corrida"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 2,
+      "col": 1,
+      "resposta": "ESTEIRA",
+      "exibir": "Esteira",
+      "dica": "Aparelho para correr na academia"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 3,
+      "col": 1,
+      "resposta": "SURFISTA",
+      "exibir": "Surfista",
+      "dica": "Quem cavalga as ondas"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 3,
+      "col": 6,
+      "resposta": "SHORT",
+      "exibir": "Short",
+      "dica": "Peça de roupa do jogador"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 3,
+      "col": 8,
+      "resposta": "AREA",
+      "exibir": "Área",
+      "dica": "Região onde o goleiro pega com a mão"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 5,
+      "col": 0,
+      "resposta": "PELE",
+      "exibir": "Pelé",
+      "dica": "Rei do futebol"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 5,
+      "col": 5,
+      "resposta": "CONE",
+      "exibir": "Cone",
+      "dica": "Marcador do treino de dribles"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 7,
+      "col": 0,
+      "resposta": "ARCO",
+      "exibir": "Arco",
+      "dica": "Instrumento do tiro com flechas"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 8,
+      "col": 3,
+      "resposta": "REI",
+      "exibir": "Rei",
+      "dica": "Peça que não pode ser capturada"
+    }
+  ],
+  "versaoGerador": "1.1.0",
+  "geradoEm": "2026-12-03T01:02:17.982Z"
+}

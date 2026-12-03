@@ -1,0 +1,149 @@
+{
+  "schema": 2,
+  "id": "2026-12-03-culinaria-medio",
+  "origem": "diaria",
+  "data": "2026-12-03",
+  "tema": "culinaria",
+  "nivel": "medio",
+  "linhas": 13,
+  "colunas": 10,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 0,
+      "resposta": "PACOTE",
+      "exibir": "Pacote",
+      "dica": "Embalagem de macarrão"
+    },
+    {
+      "num": 2,
+      "dir": "H",
+      "lin": 0,
+      "col": 2,
+      "resposta": "CEIA",
+      "exibir": "Ceia",
+      "dica": "Refeição noturna de Natal"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 2,
+      "resposta": "CUPIM",
+      "exibir": "Cupim",
+      "dica": "Corte de carne bovina da corcova"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 9,
+      "resposta": "BARRA",
+      "exibir": "Barra",
+      "dica": "De chocolate, tablete"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 6,
+      "resposta": "SOJA",
+      "exibir": "Soja",
+      "dica": "Grão do tofu e do shoyu"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 2,
+      "col": 4,
+      "resposta": "ADOCAR",
+      "exibir": "Adoçar",
+      "dica": "Pôr açúcar no café"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 4,
+      "col": 0,
+      "resposta": "TEMPERAR",
+      "exibir": "Temperar",
+      "dica": "Dar sabor ao prato"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 4,
+      "col": 3,
+      "resposta": "PEDIDO",
+      "exibir": "Pedido",
+      "dica": "O que o cliente solicita ao garçom"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 6,
+      "col": 1,
+      "resposta": "PADEIRO",
+      "exibir": "Padeiro",
+      "dica": "Faz pão de madrugada"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 6,
+      "col": 1,
+      "resposta": "POLPA",
+      "exibir": "Polpa",
+      "dica": "Parte macia da fruta"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 6,
+      "col": 9,
+      "resposta": "COALHO",
+      "exibir": "Coalho",
+      "dica": "Queijo que vai na brasa"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 8,
+      "col": 6,
+      "resposta": "GOTA",
+      "exibir": "Gota",
+      "dica": "Menor quantidade de líquido"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 8,
+      "col": 6,
+      "resposta": "GOMAS",
+      "exibir": "Gomas",
+      "dica": "Doces de gelatina"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 9,
+      "col": 3,
+      "resposta": "OLEO",
+      "exibir": "Óleo",
+      "dica": "Líquido para fritar"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 11,
+      "col": 2,
+      "resposta": "MINGAU",
+      "exibir": "Mingau",
+      "dica": "Papa de leite e farinha"
+    }
+  ],
+  "versaoGerador": "1.1.0",
+  "geradoEm": "2026-12-03T01:02:16.832Z"
+}

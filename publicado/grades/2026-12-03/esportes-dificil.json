@@ -1,0 +1,176 @@
+{
+  "schema": 2,
+  "id": "2026-12-03-esportes-dificil",
+  "origem": "diaria",
+  "data": "2026-12-03",
+  "tema": "esportes",
+  "nivel": "dificil",
+  "linhas": 13,
+  "colunas": 13,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 1,
+      "resposta": "ADVERTENCIA",
+      "exibir": "Advertência",
+      "dica": "Aviso do árbitro"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 2,
+      "resposta": "DJOKOVIC",
+      "exibir": "Djokovic",
+      "dica": "Tenista sérvio campeão"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 11,
+      "resposta": "ACE",
+      "exibir": "Ace",
+      "dica": "Saque que o adversário nem toca"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 2,
+      "col": 0,
+      "resposta": "PROST",
+      "exibir": "Prost",
+      "dica": "Professor da Fórmula 1"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 2,
+      "col": 7,
+      "resposta": "SABRE",
+      "exibir": "Sabre",
+      "dica": "Espada de esgrima"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 4,
+      "col": 0,
+      "resposta": "FLORETE",
+      "exibir": "Florete",
+      "dica": "Espada leve da esgrima"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 4,
+      "col": 0,
+      "resposta": "FOFAO",
+      "exibir": "Fofão",
+      "dica": "Levantadora lendária do vôlei"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 4,
+      "col": 8,
+      "resposta": "DINAMITE",
+      "exibir": "Dinamite",
+      "dica": "Apelido do maior artilheiro do Vasco"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 4,
+      "col": 11,
+      "resposta": "XAVI",
+      "exibir": "Xavi",
+      "dica": "Meia do Barcelona e da Espanha"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 5,
+      "col": 7,
+      "resposta": "LINHA",
+      "exibir": "Linha",
+      "dica": "Marca o limite do campo"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 6,
+      "col": 5,
+      "resposta": "PESAGEM",
+      "exibir": "Pesagem",
+      "dica": "Conferência do peso antes da luta"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 7,
+      "col": 2,
+      "resposta": "CADEIRA",
+      "exibir": "Cadeira",
+      "dica": "Assento do estádio"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 8,
+      "col": 8,
+      "resposta": "MMA",
+      "exibir": "MMA",
+      "dica": "Artes marciais mistas"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 9,
+      "col": 1,
+      "resposta": "CALCAO",
+      "exibir": "Calção",
+      "dica": "Peça de baixo do uniforme"
+    },
+    {
+      "num": 13,
+      "dir": "V",
+      "lin": 9,
+      "col": 1,
+      "resposta": "CAFU",
+      "exibir": "Cafu",
+      "dica": "Lateral capitão do penta"
+    },
+    {
+      "num": 14,
+      "dir": "V",
+      "lin": 9,
+      "col": 11,
+      "resposta": "DOJO",
+      "exibir": "Dojo",
+      "dica": "Local de treino das artes marciais"
+    },
+    {
+      "num": 15,
+      "dir": "H",
+      "lin": 10,
+      "col": 8,
+      "resposta": "TYSON",
+      "exibir": "Tyson",
+      "dica": "Mike, o peso-pesado de orelhas mordidas"
+    },
+    {
+      "num": 16,
+      "dir": "H",
+      "lin": 11,
+      "col": 3,
+      "resposta": "PNEU",
+      "exibir": "Pneu",
+      "dica": "Parte que encosta no asfalto"
+    }
+  ],
+  "versaoGerador": "1.1.0",
+  "geradoEm": "2026-12-03T01:02:19.713Z"
+}

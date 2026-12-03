@@ -1,0 +1,176 @@
+{
+  "schema": 2,
+  "id": "2026-12-03-natureza-dificil",
+  "origem": "diaria",
+  "data": "2026-12-03",
+  "tema": "natureza",
+  "nivel": "dificil",
+  "linhas": 12,
+  "colunas": 13,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 7,
+      "resposta": "POLO",
+      "exibir": "Polo",
+      "dica": "Região mais fria do planeta"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 11,
+      "resposta": "TATU",
+      "exibir": "Tatu",
+      "dica": "Animal de carapaça que se enrola"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 1,
+      "resposta": "LIANA",
+      "exibir": "Liana",
+      "dica": "Cipó das florestas tropicais"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 5,
+      "resposta": "CASTOR",
+      "exibir": "Castor",
+      "dica": "Roedor que constrói represas"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 1,
+      "col": 9,
+      "resposta": "REDE",
+      "exibir": "Rede",
+      "dica": "Instrumento de pesca ou de dormir"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 2,
+      "col": 3,
+      "resposta": "TREVO",
+      "exibir": "Trevo",
+      "dica": "Planta de três folhas, símbolo de sorte"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 2,
+      "col": 5,
+      "resposta": "AFLUENTE",
+      "exibir": "Afluente",
+      "dica": "Rio que deságua em outro"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 4,
+      "col": 0,
+      "resposta": "ENXERTO",
+      "exibir": "Enxerto",
+      "dica": "Junção de galho em outra planta"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 4,
+      "col": 12,
+      "resposta": "MEL",
+      "exibir": "Mel",
+      "dica": "Alimento das abelhas"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 5,
+      "col": 7,
+      "resposta": "CUME",
+      "exibir": "Cume",
+      "dica": "Ponto mais alto"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 5,
+      "col": 10,
+      "resposta": "ANIMAL",
+      "exibir": "Animal",
+      "dica": "Ser vivo que se move e se alimenta de outros"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 6,
+      "col": 5,
+      "resposta": "ROUXINOL",
+      "exibir": "Rouxinol",
+      "dica": "Ave canora de canto lindo"
+    },
+    {
+      "num": 13,
+      "dir": "V",
+      "lin": 7,
+      "col": 1,
+      "resposta": "ZEBRA",
+      "exibir": "Zebra",
+      "dica": "Cavalo de listras"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 8,
+      "col": 1,
+      "resposta": "ECLIPSE",
+      "exibir": "Eclipse",
+      "dica": "Sombra de um astro sobre outro"
+    },
+    {
+      "num": 15,
+      "dir": "V",
+      "lin": 8,
+      "col": 5,
+      "resposta": "PATO",
+      "exibir": "Pato",
+      "dica": "Ave que nada e grasna"
+    },
+    {
+      "num": 16,
+      "dir": "V",
+      "lin": 8,
+      "col": 12,
+      "resposta": "JACU",
+      "exibir": "Jacu",
+      "dica": "Ave comedora de frutos da mata"
+    },
+    {
+      "num": 17,
+      "dir": "H",
+      "lin": 9,
+      "col": 9,
+      "resposta": "BAIA",
+      "exibir": "Baía",
+      "dica": "Mar cercado de terra"
+    },
+    {
+      "num": 18,
+      "dir": "H",
+      "lin": 10,
+      "col": 3,
+      "resposta": "MUTUM",
+      "exibir": "Mutum",
+      "dica": "Ave do chão da floresta"
+    }
+  ],
+  "versaoGerador": "1.1.0",
+  "geradoEm": "2026-12-03T01:02:18.163Z"
+}

@@ -1,0 +1,113 @@
+{
+  "schema": 2,
+  "id": "2026-12-03-cinema-facil",
+  "origem": "diaria",
+  "data": "2026-12-03",
+  "tema": "cinema",
+  "nivel": "facil",
+  "linhas": 10,
+  "colunas": 9,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 4,
+      "resposta": "ARANHA",
+      "exibir": "Aranha",
+      "dica": "Aracnídeo que dá poderes a Peter Parker"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 7,
+      "resposta": "VOZ",
+      "exibir": "Voz",
+      "dica": "Instrumento do dublador"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 1,
+      "col": 3,
+      "resposta": "BRUXO",
+      "exibir": "Bruxo",
+      "dica": "Personagem que lança feitiços"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 3,
+      "col": 3,
+      "resposta": "ANEL",
+      "exibir": "Anel",
+      "dica": "Joia poderosa de \"O Senhor dos Anéis\""
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 4,
+      "col": 1,
+      "resposta": "FAMA",
+      "exibir": "Fama",
+      "dica": "Reconhecimento do grande público"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 4,
+      "col": 7,
+      "resposta": "MAGICA",
+      "exibir": "Mágica",
+      "dica": "Truque do ilusionista"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 5,
+      "col": 0,
+      "resposta": "FANTASMA",
+      "exibir": "Fantasma",
+      "dica": "Espírito que assombra os filmes"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 5,
+      "col": 3,
+      "resposta": "TESTE",
+      "exibir": "Teste",
+      "dica": "Seleção que escolhe o elenco"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 5,
+      "col": 5,
+      "resposta": "SUSTO",
+      "exibir": "Susto",
+      "dica": "Reação típica dos filmes de terror"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 7,
+      "col": 1,
+      "resposta": "ASSISTIR",
+      "exibir": "Assistir",
+      "dica": "Ver um filme na sala"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 9,
+      "col": 2,
+      "resposta": "HERONA",
+      "exibir": "Herona",
+      "dica": "Mocinha que salva o dia"
+    }
+  ],
+  "versaoGerador": "1.1.0",
+  "geradoEm": "2026-12-03T01:02:17.730Z"
+}

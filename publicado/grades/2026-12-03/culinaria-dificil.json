@@ -1,0 +1,176 @@
+{
+  "schema": 2,
+  "id": "2026-12-03-culinaria-dificil",
+  "origem": "diaria",
+  "data": "2026-12-03",
+  "tema": "culinaria",
+  "nivel": "dificil",
+  "linhas": 13,
+  "colunas": 13,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 1,
+      "resposta": "FRAMBOESA",
+      "exibir": "Framboesa",
+      "dica": "Fruta vermelha delicada"
+    },
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 1,
+      "resposta": "FOLHA",
+      "exibir": "Folha",
+      "dica": "Parte verde da alface"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 9,
+      "resposta": "ASSAR",
+      "exibir": "Assar",
+      "dica": "Cozinhar no forno"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 2,
+      "col": 0,
+      "resposta": "FLA",
+      "exibir": "Flã",
+      "dica": "Sobremesa de ovos e calda"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 2,
+      "col": 6,
+      "resposta": "BAIAO",
+      "exibir": "Baião",
+      "dica": "Arroz com feijão de corda e queijo"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 2,
+      "col": 12,
+      "resposta": "KETCHUP",
+      "exibir": "Ketchup",
+      "dica": "Molho vermelho de tomate"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 3,
+      "col": 4,
+      "resposta": "CHAMPANHE",
+      "exibir": "Champanhe",
+      "dica": "Espumante francês"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 4,
+      "col": 0,
+      "resposta": "BAO",
+      "exibir": "Bao",
+      "dica": "Pão chinês fofo"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 5,
+      "col": 3,
+      "resposta": "TUCUMA",
+      "exibir": "Tucumã",
+      "dica": "Fruto de palmeira amazônica no pão"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 5,
+      "col": 8,
+      "resposta": "UDON",
+      "exibir": "Udon",
+      "dica": "Macarrão japonês grosso"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 6,
+      "col": 1,
+      "resposta": "JERIMUM",
+      "exibir": "Jerimum",
+      "dica": "Abóbora no Nordeste"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 6,
+      "col": 5,
+      "resposta": "MOEDOR",
+      "exibir": "Moedor",
+      "dica": "Triturador de grãos"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 6,
+      "col": 5,
+      "resposta": "MERLUZA",
+      "exibir": "Merluza",
+      "dica": "Peixe branco de filés congelados"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 6,
+      "col": 10,
+      "resposta": "REPOLHO",
+      "exibir": "Repolho",
+      "dica": "Folhas em bola, base do chucrute"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 9,
+      "col": 3,
+      "resposta": "MILHO",
+      "exibir": "Milho",
+      "dica": "Grão da pipoca e da pamonha"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 10,
+      "col": 8,
+      "resposta": "FILE",
+      "exibir": "Filé",
+      "dica": "Corte macio de carne ou peixe"
+    },
+    {
+      "num": 15,
+      "dir": "H",
+      "lin": 12,
+      "col": 1,
+      "resposta": "MANGABA",
+      "exibir": "Mangaba",
+      "dica": "Fruta do Nordeste de leite pegajoso"
+    },
+    {
+      "num": 16,
+      "dir": "H",
+      "lin": 12,
+      "col": 9,
+      "resposta": "BOLO",
+      "exibir": "Bolo",
+      "dica": "Doce de aniversário"
+    }
+  ],
+  "versaoGerador": "1.1.0",
+  "geradoEm": "2026-12-03T01:02:19.108Z"
+}

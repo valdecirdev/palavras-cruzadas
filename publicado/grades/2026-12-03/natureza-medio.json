@@ -1,0 +1,149 @@
+{
+  "schema": 2,
+  "id": "2026-12-03-natureza-medio",
+  "origem": "diaria",
+  "data": "2026-12-03",
+  "tema": "natureza",
+  "nivel": "medio",
+  "linhas": 13,
+  "colunas": 10,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 1,
+      "resposta": "PINHA",
+      "exibir": "Pinha",
+      "dica": "Fruto do pinheiro"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 7,
+      "resposta": "FONTE",
+      "exibir": "Fonte",
+      "dica": "Água que brota da terra"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 1,
+      "col": 0,
+      "resposta": "MILHO",
+      "exibir": "Milho",
+      "dica": "Cereal de espigas amarelas"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 9,
+      "resposta": "TUCANO",
+      "exibir": "Tucano",
+      "dica": "Ave de bico grande e colorido"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 4,
+      "col": 1,
+      "resposta": "ATMOSFERA",
+      "exibir": "Atmosfera",
+      "dica": "Camada de ar da Terra"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 4,
+      "col": 3,
+      "resposta": "MIGRAR",
+      "exibir": "Migrar",
+      "dica": "Viajar para outra região"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 4,
+      "col": 6,
+      "resposta": "FRIO",
+      "exibir": "Frio",
+      "dica": "Sensação do inverno"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 5,
+      "col": 0,
+      "resposta": "ISCA",
+      "exibir": "Isca",
+      "dica": "Atrai o peixe"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 6,
+      "col": 5,
+      "resposta": "SITIO",
+      "exibir": "Sítio",
+      "dica": "Pequena propriedade rural"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 7,
+      "col": 0,
+      "resposta": "COBRA",
+      "exibir": "Cobra",
+      "dica": "Réptil sem patas"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 8,
+      "col": 5,
+      "resposta": "LAMA",
+      "exibir": "Lama",
+      "dica": "Terra mole e molhada"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 8,
+      "col": 7,
+      "resposta": "MUDA",
+      "exibir": "Muda",
+      "dica": "Plantinha para transplantar"
+    },
+    {
+      "num": 13,
+      "dir": "V",
+      "lin": 8,
+      "col": 9,
+      "resposta": "GARRA",
+      "exibir": "Garra",
+      "dica": "Unha afiada de felinos e aves"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 9,
+      "col": 1,
+      "resposta": "TARTARUGA",
+      "exibir": "Tartaruga",
+      "dica": "Réptil de casco que vive muito"
+    },
+    {
+      "num": 15,
+      "dir": "H",
+      "lin": 11,
+      "col": 0,
+      "resposta": "ABELHA",
+      "exibir": "Abelha",
+      "dica": "Inseto que produz mel"
+    }
+  ],
+  "versaoGerador": "1.1.0",
+  "geradoEm": "2026-12-03T01:02:16.406Z"
+}

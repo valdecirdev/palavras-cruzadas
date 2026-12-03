@@ -1,0 +1,176 @@
+{
+  "schema": 2,
+  "id": "2026-12-03-cinema-dificil",
+  "origem": "diaria",
+  "data": "2026-12-03",
+  "tema": "cinema",
+  "nivel": "dificil",
+  "linhas": 13,
+  "colunas": 13,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 3,
+      "resposta": "NINJA",
+      "exibir": "Ninja",
+      "dica": "Guerreiro furtivo de roupa preta"
+    },
+    {
+      "num": 2,
+      "dir": "H",
+      "lin": 0,
+      "col": 7,
+      "resposta": "BURRO",
+      "exibir": "Burro",
+      "dica": "Companheiro falante do ogro"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 7,
+      "resposta": "BALE",
+      "exibir": "Balé",
+      "dica": "Dança clássica de sapatilhas"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 1,
+      "col": 1,
+      "resposta": "CRITICA",
+      "exibir": "Crítica",
+      "dica": "Avaliação feita por especialistas"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 2,
+      "col": 10,
+      "resposta": "SANSAO",
+      "exibir": "Sansão",
+      "dica": "Coelhinho azul da Mônica"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 3,
+      "col": 6,
+      "resposta": "NEWMAN",
+      "exibir": "Newman",
+      "dica": "Paul, galã de olhos azuis"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 4,
+      "col": 1,
+      "resposta": "CLARK",
+      "exibir": "Clark",
+      "dica": "Kent, identidade do Superman"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 4,
+      "col": 1,
+      "resposta": "CODIGO",
+      "exibir": "Código",
+      "dica": "Mensagem secreta dos filmes de espiões"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 5,
+      "col": 6,
+      "resposta": "ULISSES",
+      "exibir": "Ulisses",
+      "dica": "Herói da Odisseia"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 5,
+      "col": 12,
+      "resposta": "SET",
+      "exibir": "Set",
+      "dica": "Local onde se filma"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 6,
+      "col": 1,
+      "resposta": "DEPP",
+      "exibir": "Depp",
+      "dica": "Johnny, o Capitão Jack Sparrow"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 7,
+      "col": 6,
+      "resposta": "PLUTO",
+      "exibir": "Pluto",
+      "dica": "Cachorro amarelo do Mickey"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 7,
+      "col": 6,
+      "resposta": "PANDA",
+      "exibir": "Panda",
+      "dica": "Urso gordinho de preto e branco"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 9,
+      "col": 0,
+      "resposta": "JOY",
+      "exibir": "Joy",
+      "dica": "Emoção amarela de \"Divertida Mente\""
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 9,
+      "col": 0,
+      "resposta": "JECA",
+      "exibir": "Jeca",
+      "dica": "Tatu, personagem de Mazzaropi"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 9,
+      "col": 4,
+      "resposta": "SONIC",
+      "exibir": "Sonic",
+      "dica": "Ouriço azul veloz"
+    },
+    {
+      "num": 13,
+      "dir": "V",
+      "lin": 9,
+      "col": 11,
+      "resposta": "NEMO",
+      "exibir": "Nemo",
+      "dica": "Peixe-palhaço perdido no oceano"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 11,
+      "col": 5,
+      "resposta": "CAMARIM",
+      "exibir": "Camarim",
+      "dica": "Sala de espera do artista"
+    }
+  ],
+  "versaoGerador": "1.1.0",
+  "geradoEm": "2026-12-03T01:02:18.538Z"
+}

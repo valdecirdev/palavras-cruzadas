@@ -1,0 +1,113 @@
+{
+  "schema": 2,
+  "id": "2026-12-03-natureza-facil",
+  "origem": "diaria",
+  "data": "2026-12-03",
+  "tema": "natureza",
+  "nivel": "facil",
+  "linhas": 10,
+  "colunas": 10,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 1,
+      "resposta": "COELHINHO",
+      "exibir": "Coelhinho",
+      "dica": "Animal de orelhas longas e Páscoa"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 6,
+      "resposta": "FOLHA",
+      "exibir": "Folha",
+      "dica": "Onde acontece a fotossíntese"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 2,
+      "col": 3,
+      "resposta": "COALA",
+      "exibir": "Coala",
+      "dica": "Animal da Austrália que come eucalipto"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 2,
+      "col": 3,
+      "resposta": "CALOR",
+      "exibir": "Calor",
+      "dica": "Sensação do verão"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 3,
+      "col": 0,
+      "resposta": "ALGA",
+      "exibir": "Alga",
+      "dica": "Planta aquática"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 4,
+      "col": 3,
+      "resposta": "LAGARTO",
+      "exibir": "Lagarto",
+      "dica": "Réptil de quatro patas e cauda longa"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 4,
+      "col": 5,
+      "resposta": "GAROA",
+      "exibir": "Garoa",
+      "dica": "Chuva fina"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 4,
+      "col": 7,
+      "resposta": "RUGIDO",
+      "exibir": "Rugido",
+      "dica": "Som do leão"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 5,
+      "col": 0,
+      "resposta": "BICO",
+      "exibir": "Bico",
+      "dica": "Boca das aves"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 6,
+      "col": 5,
+      "resposta": "REGAR",
+      "exibir": "Regar",
+      "dica": "Molhar as plantas"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 8,
+      "col": 0,
+      "resposta": "CONCHA",
+      "exibir": "Concha",
+      "dica": "Casa do molusco"
+    }
+  ],
+  "versaoGerador": "1.1.0",
+  "geradoEm": "2026-12-03T01:02:17.672Z"
+}

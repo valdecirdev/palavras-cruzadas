@@ -1,0 +1,149 @@
+{
+  "schema": 2,
+  "id": "2026-12-03-esportes-medio",
+  "origem": "diaria",
+  "data": "2026-12-03",
+  "tema": "esportes",
+  "nivel": "medio",
+  "linhas": 13,
+  "colunas": 10,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 0,
+      "resposta": "VETERANO",
+      "exibir": "Veterano",
+      "dica": "Jogador com muita experiência"
+    },
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 0,
+      "resposta": "VAR",
+      "exibir": "VAR",
+      "dica": "Tecnologia que revê lances"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 4,
+      "resposta": "REGRA",
+      "exibir": "Regra",
+      "dica": "Norma do jogo"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 9,
+      "resposta": "BANCO",
+      "exibir": "Banco",
+      "dica": "Onde esperam os reservas"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 2,
+      "col": 2,
+      "resposta": "JOGO",
+      "exibir": "Jogo",
+      "dica": "Disputa com regras"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 2,
+      "col": 7,
+      "resposta": "HINO",
+      "exibir": "Hino",
+      "dica": "Música cantada antes do jogo"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 3,
+      "col": 1,
+      "resposta": "RAQUETE",
+      "exibir": "Raquete",
+      "dica": "Usada no tênis"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 4,
+      "col": 0,
+      "resposta": "LANCAMENTO",
+      "exibir": "Lançamento",
+      "dica": "Prova de dardo, disco ou peso"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 4,
+      "col": 3,
+      "resposta": "CONTRA",
+      "exibir": "Contra",
+      "dica": "Ataque rápido após recuperar a bola"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 4,
+      "col": 5,
+      "resposta": "MATAR",
+      "exibir": "Matar",
+      "dica": "No peito, controlar a bola no ar"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 7,
+      "col": 8,
+      "resposta": "SANTOS",
+      "exibir": "Santos",
+      "dica": "Time do Peixe, de Pelé"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 8,
+      "col": 5,
+      "resposta": "RACA",
+      "exibir": "Raça",
+      "dica": "Determinação em campo"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 8,
+      "col": 6,
+      "resposta": "ANEIS",
+      "exibir": "Anéis",
+      "dica": "Cinco círculos olímpicos"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 9,
+      "col": 0,
+      "resposta": "LESAO",
+      "exibir": "Lesão",
+      "dica": "Machucado do atleta"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 11,
+      "col": 5,
+      "resposta": "PINO",
+      "exibir": "Pino",
+      "dica": "Alvo do boliche"
+    }
+  ],
+  "versaoGerador": "1.1.0",
+  "geradoEm": "2026-12-03T01:02:17.162Z"
+}
