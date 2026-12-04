@@ -11,7 +11,6 @@
         "destaque": "#2BB36A"
       },
       "icone": "folha",
-      "nivel": "medio",
       "ordem": 1,
       "ativo": true
     },
@@ -25,7 +24,6 @@
         "destaque": "#E85D52"
       },
       "icone": "filme",
-      "nivel": "facil",
       "ordem": 2,
       "ativo": true
     },
@@ -39,7 +37,6 @@
         "destaque": "#E8892B"
       },
       "icone": "panela",
-      "nivel": "medio",
       "ordem": 3,
       "ativo": true
     },
@@ -53,7 +50,6 @@
         "destaque": "#4B82F0"
       },
       "icone": "bola",
-      "nivel": "dificil",
       "ordem": 4,
       "ativo": true
     },
@@ -67,7 +63,6 @@
         "destaque": "#8F63EE"
       },
       "icone": "frasco",
-      "nivel": "dificil",
       "ordem": 5,
       "ativo": true
     }

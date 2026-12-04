@@ -17,7 +17,7 @@ import { embaralhar, fnv1a32, mulberry32 } from './prng';
 
 const lerBanco = (t: string): Banco =>
   BancoSchema.parse(JSON.parse(fs.readFileSync(path.join(__dirname, `../../../banco/${t}.json`), 'utf8')));
-const TEMAS = { natureza: 'medio', cinema: 'facil', culinaria: 'medio', esportes: 'dificil', ciencia: 'dificil' } as const;
+const TEMAS = ['natureza', 'cinema', 'culinaria', 'esportes', 'ciencia'] as const;
 
 /** Banco sintético grande (palavras únicas, alternando consoantes e vogais). */
 function bancoSintetico(n: number): Banco {
@@ -58,7 +58,7 @@ describe('prng', () => {
 });
 
 describe('bancos do repositório (banco/)', () => {
-  it.each(Object.keys(TEMAS))('%s: segue o schema e as regras do validador', (t) => {
+  it.each(TEMAS)('%s: segue o schema e as regras do validador', (t) => {
     const b = lerBanco(t);
     expect(b.tema).toBe(t);
     expect(validarBanco(b)).toEqual([]);
@@ -84,49 +84,72 @@ describe('bancos do repositório (banco/)', () => {
   });
 });
 
+/** Quantas palavras de cada nível do banco entraram na grade. */
+function mistura(g: ReturnType<typeof gerarGrade>, banco: Banco): Record<number, number> {
+  const nivelDe = new Map(banco.palavras.map((w) => [w.resposta, w.nivel]));
+  const n: Record<number, number> = { 1: 0, 2: 0, 3: 0 };
+  for (const w of g.palavras) n[nivelDe.get(w.resposta)!]++;
+  return n;
+}
+
 describe('gerarGrade', () => {
   it('é determinístico: mesma entrada, mesma grade', () => {
     const banco = lerBanco('natureza');
-    const a = gerarGrade({ tema: 'natureza', data: '2026-11-29', nivel: 'medio', banco, tentativas: 40 });
-    const b = gerarGrade({ tema: 'natureza', data: '2026-11-29', nivel: 'medio', banco, tentativas: 40 });
+    const a = gerarGrade({ tema: 'natureza', data: '2026-11-29', banco, tentativas: 40 });
+    const b = gerarGrade({ tema: 'natureza', data: '2026-11-29', banco, tentativas: 40 });
     expect(b).toEqual(a);
-    const outro = gerarGrade({ tema: 'natureza', data: '2026-11-30', nivel: 'medio', banco, tentativas: 40 });
+    const outro = gerarGrade({ tema: 'natureza', data: '2026-11-30', banco, tentativas: 40 });
     expect(outro.palavras.map((p) => p.resposta)).not.toEqual(a.palavras.map((p) => p.resposta));
   });
 
-  it('respeita as regras de cada nível e produz grade válida (formato da seção 5)', () => {
-    for (const [tema, nivel] of Object.entries(TEMAS)) {
-      const g = gerarGrade({ tema, data: '2026-12-01', nivel, banco: lerBanco(tema) });
-      const p = PARAMETROS[nivel];
-      expect(g.palavras.length).toBeGreaterThanOrEqual(p.min);
-      expect(g.palavras.length).toBeLessThanOrEqual(p.max);
-      expect(g.linhas).toBeLessThanOrEqual(p.maxLinhas);
-      expect(g.colunas).toBeLessThanOrEqual(p.maxColunas);
-      expect(g.id).toBe(`2026-12-01-${tema}-${nivel}`);
+  it('segue as regras da cruzadinha única e produz grade válida (formato da seção 5)', () => {
+    for (const tema of TEMAS) {
+      const g = gerarGrade({ tema, data: '2026-12-01', banco: lerBanco(tema) });
+      expect(g.palavras.length).toBeGreaterThanOrEqual(PARAMETROS.min);
+      expect(g.palavras.length).toBeLessThanOrEqual(PARAMETROS.max);
+      expect(g.linhas).toBeLessThanOrEqual(PARAMETROS.maxLinhas);
+      expect(g.colunas).toBeLessThanOrEqual(PARAMETROS.maxColunas);
+      expect(g.schema).toBe(3);
+      expect(g.id).toBe(`2026-12-01-${tema}`);
       expect(g.origem).toBe('diaria');
+      expect(g).not.toHaveProperty('nivel');
       expect(g.palavras.every((w) => w.resposta === normalizarResposta(w.exibir))).toBe(true);
       expect(validarGrade(g)).toEqual([]);
     }
   });
 
-  it('só usa palavras dos níveis permitidos', () => {
-    const banco = lerBanco('cinema');
-    const nivelDe = new Map(banco.palavras.map((w) => [w.resposta, w.nivel]));
-    const g = gerarGrade({ tema: 'natureza', data: '2026-12-05', nivel: 'facil', banco });
-    expect(g.palavras.every((w) => nivelDe.get(w.resposta) === 1)).toBe(true);
+  it('mistura palavras fáceis, médias e difíceis, dentro da cota de cada nível', () => {
+    for (const tema of TEMAS) {
+      const banco = lerBanco(tema);
+      for (const data of ['2026-12-01', '2026-12-02', '2026-12-03']) {
+        const m = mistura(gerarGrade({ tema, data, banco, tentativas: 40 }), banco);
+        for (const nivel of [1, 2, 3]) {
+          expect(m[nivel]).toBeLessThanOrEqual(PARAMETROS.mistura![nivel]);
+          expect(m[nivel]).toBeGreaterThanOrEqual(2);
+        }
+      }
+    }
+  });
+
+  it('sem palavras suficientes de algum nível, ainda gera a grade (sem a mistura)', () => {
+    const banco = lerBanco('natureza');
+    const soFaceis: Banco = { ...banco, palavras: banco.palavras.filter((w) => w.nivel === 1) };
+    const g = gerarGrade({ tema: 'natureza', data: '2026-12-04', banco: soFaceis, tentativas: 20 });
+    expect(g.palavras.length).toBeGreaterThanOrEqual(PARAMETROS.min);
+    expect(validarGrade(g)).toEqual([]);
   });
 
   it('é válida em 1.000 datas aleatórias por tema', () => {
     const rand = mulberry32(99);
     let geradas = 0;
     let semGrade = 0;
-    for (const [tema, nivel] of Object.entries(TEMAS)) {
+    for (const tema of TEMAS) {
       const banco = lerBanco(tema);
       for (let i = 0; i < 1000; i++) {
         const dia = somarDias('2026-01-01', Math.floor(rand() * 3000));
         let g;
         try {
-          g = gerarGrade({ tema, data: dia, nivel, banco, tentativas: 4 });
+          g = gerarGrade({ tema, data: dia, banco, tentativas: 4 });
         } catch (e) {
           // com só 4 tentativas (o app usa 200) uma data pode não fechar; o que sair precisa ser válido
           if (!(e instanceof ErroGerador)) throw e;
@@ -148,7 +171,7 @@ describe('gerarGrade', () => {
     const usadas: { dia: string; palavras: string[] }[] = [];
     for (let i = 0; i < 90; i++) {
       const dia = somarDias('2026-06-01', i);
-      const g = gerarGrade({ tema: 'sintetico', data: dia, nivel: 'medio', banco, historico, tentativas: 8 });
+      const g = gerarGrade({ tema: 'sintetico', data: dia, banco, historico, tentativas: 8 });
       const palavras = g.palavras.map((p) => p.resposta);
       for (const antes of usadas.filter((u) => u.dia > somarDias(dia, -60))) {
         expect(palavras.filter((p) => antes.palavras.includes(p))).toEqual([]);
@@ -160,10 +183,11 @@ describe('gerarGrade', () => {
 
   it('com banco pequeno reaproveita as palavras mais antigas em vez de falhar', () => {
     const banco = lerBanco('cinema');
+    const pequeno: Banco = { ...banco, palavras: banco.palavras.slice(0, 120) };
     let historico: HistoricoTema = {};
     for (let i = 0; i < 10; i++) {
       const dia = somarDias('2026-03-01', i);
-      const g = gerarGrade({ tema: 'cinema', data: dia, nivel: 'facil', banco, historico, tentativas: 40 });
+      const g = gerarGrade({ tema: 'cinema', data: dia, banco: pequeno, historico, tentativas: 40 });
       historico = registrarNoHistorico(historico, g);
       expect(validarGrade(g)).toEqual([]);
     }
@@ -171,13 +195,13 @@ describe('gerarGrade', () => {
 
   it('falha com erro claro quando o banco não permite montar a grade', () => {
     const banco: Banco = { schema: 1, tema: 'x', palavras: [{ resposta: 'ABC', exibir: 'Abc', dica: 'Teste x', nivel: 1, ativa: true }] };
-    expect(() => gerarGrade({ tema: 'x', data: '2026-01-01', nivel: 'facil', banco, tentativas: 3 })).toThrow(ErroGerador);
+    expect(() => gerarGrade({ tema: 'x', data: '2026-01-01', banco, tentativas: 3 })).toThrow(ErroGerador);
   });
 
   it('ignora palavras inativas', () => {
     const banco = lerBanco('natureza');
     const inativo: Banco = { ...banco, palavras: banco.palavras.map((w) => (w.resposta === 'CAPIVARA' ? { ...w, ativa: false } : w)) };
-    const g = gerarGrade({ tema: 'natureza', data: '2026-12-09', nivel: 'medio', banco: inativo, tentativas: 30 });
+    const g = gerarGrade({ tema: 'natureza', data: '2026-12-09', banco: inativo, tentativas: 30 });
     expect(g.palavras.some((w) => w.resposta === 'CAPIVARA')).toBe(false);
   });
 });
@@ -191,51 +215,37 @@ describe('histórico', () => {
   });
 });
 
-describe('densidade por nível', () => {
-  const cruzPorPalavra = (g: ReturnType<typeof gerarGrade>) => {
-    const casas = new Set<string>();
-    let letras = 0;
-    for (const p of g.palavras) {
-      for (let i = 0; i < p.resposta.length; i++) {
-        casas.add(`${p.lin + (p.dir === 'V' ? i : 0)},${p.col + (p.dir === 'H' ? i : 0)}`);
-        letras++;
-      }
-    }
-    return (letras - casas.size) / g.palavras.length;
-  };
-  const media = (nivel: 'facil' | 'medio' | 'dificil') => {
+describe('densidade', () => {
+  it('as palavras se cruzam mais de uma vez por palavra, em média (as fáceis ajudam as difíceis)', () => {
     const banco = lerBanco('natureza');
-    const valores = Array.from({ length: 8 }, (_, d) =>
-      cruzPorPalavra(gerarGrade({ tema: 'natureza', data: somarDias('2026-12-01', d), nivel, banco, tentativas: 20 })),
-    );
-    return valores.reduce((a, b) => a + b, 0) / valores.length;
-  };
-
-  it('fácil é mais denso que médio, e médio mais que difícil', () => {
-    const [f, m, d] = [media('facil'), media('medio'), media('dificil')];
-    expect(f).toBeGreaterThan(m);
-    expect(m).toBeGreaterThan(d);
-  }, 120000);
-
-  it('grades densificadas continuam válidas', () => {
-    const g = gerarGrade({ tema: 'natureza', data: '2026-12-05', nivel: 'facil', banco: lerBanco('natureza'), tentativas: 40 });
-    expect(validarGrade(g)).toEqual([]);
-    expect(g.palavras.length).toBeGreaterThanOrEqual(PARAMETROS.facil.min);
-  });
-});
-
-describe('palavras distintas entre os níveis do dia', () => {
-  it.each(['natureza', 'cinema', 'culinaria', 'esportes', 'ciencia'])('os 3 níveis de %s não repetem palavra no mesmo dia', (tema) => {
-    const banco = lerBanco(tema);
-    for (const data of ['2026-12-01', '2026-12-02']) {
-      const usadas = new Set<string>();
-      for (const nivel of ['medio', 'facil', 'dificil'] as const) {
-        const g = gerarGrade({ tema, data, nivel, banco, excluir: usadas, tentativas: 8 });
-        for (const w of g.palavras) {
-          expect(usadas.has(w.resposta)).toBe(false);
-          usadas.add(w.resposta);
+    let cruzamentos = 0;
+    let palavras = 0;
+    for (let d = 0; d < 8; d++) {
+      const g = gerarGrade({ tema: 'natureza', data: somarDias('2026-12-01', d), banco, tentativas: 20 });
+      const casas = new Set<string>();
+      let letras = 0;
+      for (const p of g.palavras) {
+        for (let i = 0; i < p.resposta.length; i++) {
+          casas.add(`${p.lin + (p.dir === 'V' ? i : 0)},${p.col + (p.dir === 'H' ? i : 0)}`);
+          letras++;
         }
       }
+      cruzamentos += letras - casas.size;
+      palavras += g.palavras.length;
     }
+    expect(cruzamentos / palavras).toBeGreaterThan(1.05);
+  }, 120000);
+});
+
+describe('sal da semente', () => {
+  it('sem sal usa a semente da seção 6; com sal a grade muda e continua determinística', () => {
+    const banco = lerBanco('natureza');
+    const base = { tema: 'natureza', data: '2026-12-10', banco, tentativas: 20 };
+    const semSal = gerarGrade(base);
+    expect(gerarGrade({ ...base, sal: '' })).toEqual(semSal);
+    const comSal = gerarGrade({ ...base, sal: 'segredo' });
+    expect(gerarGrade({ ...base, sal: 'segredo' })).toEqual(comSal);
+    expect(comSal.palavras.map((p) => p.resposta)).not.toEqual(semSal.palavras.map((p) => p.resposta));
+    expect(validarGrade(comSal)).toEqual([]);
   });
 });

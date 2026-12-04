@@ -10,15 +10,10 @@ import {
   type Banco,
   type Grade,
   type IndexDoDia,
-  type Nivel,
 } from '../model';
 import { diaDoJogo, somarDias } from '../time/diaDoJogo';
 import { RAIZ } from './raiz';
 import { HistoricoArquivoSchema } from './validacao';
-
-const NIVEIS: Nivel[] = ['facil', 'medio', 'dificil'];
-// o médio é gerado primeiro; fácil e difícil evitam as palavras já usadas nos outros níveis do dia
-const ORDEM: Nivel[] = ['medio', 'facil', 'dificil'];
 
 function argumento(nome: string): string | undefined {
   const i = process.argv.indexOf(`--${nome}`);
@@ -79,11 +74,14 @@ for (const [chave, usos] of Object.entries(arquivoHistorico.historico)) {
   historico[chave] = Object.fromEntries(Object.entries(usos).filter(([, d]) => d < dia));
 }
 
-/** Última data de uso de cada palavra no tema, em qualquer nível (o jogador joga os três). */
+/**
+ * Última data de uso de cada palavra no tema. Até a versão 1 do gerador o histórico era guardado por
+ * `tema:nivel`; essas chaves ainda valem, para não repetir o que os jogadores já viram.
+ */
 function historicoDoTema(temaId: string): HistoricoTema {
   const unido: HistoricoTema = {};
   for (const [chave, usos] of Object.entries(historico)) {
-    if (!chave.startsWith(`${temaId}:`)) continue;
+    if (chave !== temaId && !chave.startsWith(`${temaId}:`)) continue;
     for (const [resposta, d] of Object.entries(usos)) if (!unido[resposta] || unido[resposta] < d) unido[resposta] = d;
   }
   return unido;
@@ -91,48 +89,40 @@ function historicoDoTema(temaId: string): HistoricoTema {
 
 const grades: Grade[] = [];
 const falhas: string[] = [];
-const usadasNoDia: Record<string, Set<string>> = {};
-for (const nivel of ORDEM) {
-  for (const tema of temas) {
-    const chave = `${tema.id}:${nivel}`;
-    usadasNoDia[tema.id] ??= new Set();
-    try {
-      const grade = gerarGrade({
-        tema: tema.id,
-        data: dia,
-        nivel,
-        banco: bancos[tema.id],
-        historico: historicoDoTema(tema.id),
-        excluir: usadasNoDia[tema.id],
-        tentativas,
-        sal,
-        agora: new Date().toISOString(),
-      });
-      grades.push(grade);
-      for (const w of grade.palavras) usadasNoDia[tema.id].add(w.resposta);
-      historico[chave] = podarHistorico(registrarNoHistorico(historico[chave] ?? {}, grade), dia);
-      console.log(`ok   ${chave} (${grade.palavras.length} palavras, ${grade.linhas}×${grade.colunas})`);
-    } catch (e) {
-      falhas.push(`${chave}: ${(e as Error).message}`);
-      console.warn(`FALHA ${chave}`);
+for (const tema of temas) {
+  try {
+    const grade = gerarGrade({
+      tema: tema.id,
+      data: dia,
+      banco: bancos[tema.id],
+      historico: historicoDoTema(tema.id),
+      tentativas,
+      sal,
+      agora: new Date().toISOString(),
+    });
+    grades.push(grade);
+    // junta o dia na chave do tema e poda tudo (inclusive as chaves antigas por nível) pela janela de 60 dias
+    const atualizado = { ...historico, [tema.id]: registrarNoHistorico(historico[tema.id] ?? {}, grade) };
+    for (const chave of Object.keys(historico)) delete historico[chave];
+    for (const [chave, usos] of Object.entries(atualizado)) {
+      const podado = podarHistorico(usos, dia);
+      if (Object.keys(podado).length > 0) historico[chave] = podado;
     }
+    console.log(`ok   ${tema.id} (${grade.palavras.length} palavras, ${grade.linhas}×${grade.colunas})`);
+  } catch (e) {
+    falhas.push(`${tema.id}: ${(e as Error).message}`);
+    console.warn(`FALHA ${tema.id}`);
   }
 }
 
-// cada tema precisa de pelo menos um nível; senão não publica nada (e o workflow falha, avisando o dono)
-const semNenhuma = temas.filter((t) => !grades.some((g) => g.tema === t.id));
-if (semNenhuma.length) falhar(`sem nenhuma grade para: ${semNenhuma.map((t) => t.id).join(', ')}\n${falhas.join('\n')}`);
+// cada tema precisa da sua grade; senão não publica nada (e o workflow falha, avisando o dono)
+if (falhas.length) falhar(`sem grade para: ${falhas.join('\n')}`);
 
 if (forcar) fs.rmSync(pastaDoDia, { recursive: true, force: true });
-for (const g of grades) gravar(`publicado/grades/${dia}/${g.tema}-${g.nivel}.json`, g);
-const index: IndexDoDia = {
-  schema: 2,
-  data: dia,
-  temas: temas.map((t) => ({ id: t.id, niveis: NIVEIS.filter((n) => grades.some((g) => g.tema === t.id && g.nivel === n)) })),
-};
+for (const g of grades) gravar(`publicado/grades/${dia}/${g.tema}.json`, g);
+const index: IndexDoDia = { schema: 3, data: dia, temas: temas.map((t) => t.id) };
 gravar(`publicado/grades/${dia}/index.json`, index);
 publicarFixos();
 gravar('historico.json', { schema: 1, historico });
 
-if (falhas.length) console.warn(`\nAtenção: ${falhas.length} combinação(ões) sem grade:\n  ${falhas.join('\n  ')}`);
 console.log(`\n${grades.length} grades publicadas em publicado/grades/${dia}/`);

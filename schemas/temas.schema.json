@@ -50,14 +50,6 @@
             "type": "string",
             "minLength": 1
           },
-          "nivel": {
-            "type": "string",
-            "enum": [
-              "facil",
-              "medio",
-              "dificil"
-            ]
-          },
           "ordem": {
             "type": "integer",
             "minimum": -9007199254740991,
@@ -73,7 +65,6 @@
           "descricao",
           "cor",
           "icone",
-          "nivel",
           "ordem",
           "ativo"
         ],

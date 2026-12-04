@@ -2,12 +2,12 @@
   "schema": 1,
   "minVersaoApp": 1,
   "ajudas": {
-    "porCruzadinha": 3,
+    "porCruzadinha": 10,
     "custoRevelarLetra": 1,
-    "custoRevelarPalavra": 2,
+    "custoRevelarPalavra": 4,
     "conferirGratis": true,
-    "limiteConferirPalavra": 3,
-    "limiteConferirGrade": 1
+    "limiteConferirPalavra": 5,
+    "limiteConferirGrade": 2
   },
   "flags": {
     "anuncios": false,
@@ -15,7 +15,7 @@
     "iaSobDemanda": false
   },
   "anuncios": {
-    "ajudasPorAnuncio": 1,
+    "ajudasPorAnuncio": 3,
     "limiteDiario": 5
   }
 }

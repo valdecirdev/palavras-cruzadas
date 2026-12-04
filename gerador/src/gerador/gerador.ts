@@ -1,10 +1,10 @@
-import type { Banco, Grade, Nivel, PalavraBanco } from '../model';
+import type { Banco, Grade, PalavraBanco } from '../model';
 import { validarGrade } from '../model';
 import { somarDias } from '../time/diaDoJogo';
 
 import { embaralhar, fnv1a32, mulberry32 } from './prng';
 
-export const VERSAO_GERADOR = '1.1.0';
+export const VERSAO_GERADOR = '2.0.0';
 export const JANELA_DIAS = 60;
 export const TENTATIVAS = 200;
 
@@ -13,20 +13,29 @@ type Parametros = {
   max: number;
   maxLinhas: number;
   maxColunas: number;
-  niveisPalavra: number[];
-  /** Peso de cada cruzamento ao escolher a posição (seção 6 usa 10). Maior = grade mais densa e mais fácil. */
+  /**
+   * Máximo de palavras de cada nível do banco (1 fácil, 2 médio, 3 difícil) numa mesma grade.
+   * Sem esse campo a grade não tem mistura definida (último recurso).
+   */
+  mistura?: Record<number, number>;
+  /** Peso de cada cruzamento ao escolher a posição (seção 6: 10). Maior = grade mais densa e mais fácil. */
   pesoCruzamento: number;
-  /** Peso de cada cruzamento ao comparar as tentativas (seção 6 usa 20). */
+  /** Peso de cada cruzamento ao comparar as tentativas (seção 6: 20). */
   pesoCruzamentoTentativa: number;
-  /** Depois da montagem, troca palavras com 1 cruzamento por outras com 2 ou mais (grades densas). */
-  densificar: boolean;
 };
 
-/** Tabela da seção 6. "Grade máx." = colunas × linhas (a grade é mais alta que larga, como no celular). */
-export const PARAMETROS: Record<Nivel, Parametros> = {
-  facil: { min: 9, max: 11, maxLinhas: 10, maxColunas: 10, niveisPalavra: [1], pesoCruzamento: 100, pesoCruzamentoTentativa: 400, densificar: true },
-  medio: { min: 12, max: 15, maxLinhas: 13, maxColunas: 11, niveisPalavra: [1, 2], pesoCruzamento: 2, pesoCruzamentoTentativa: 0, densificar: false },
-  dificil: { min: 15, max: 18, maxLinhas: 13, maxColunas: 13, niveisPalavra: [1, 2, 3], pesoCruzamento: -6, pesoCruzamentoTentativa: -20, densificar: false },
+/**
+ * Parâmetros da cruzadinha do dia (seção 6): uma só por tema, com 15 palavras de níveis variados.
+ * "Grade máx." = colunas × linhas (a grade é mais alta que larga, como no celular).
+ */
+export const PARAMETROS: Parametros = {
+  min: 14,
+  max: 15,
+  maxLinhas: 13,
+  maxColunas: 11,
+  mistura: { 1: 6, 2: 6, 3: 3 },
+  pesoCruzamento: 10,
+  pesoCruzamentoTentativa: 20,
 };
 
 /** Último dia em que cada resposta apareceu, por resposta (AAAA-MM-DD). */
@@ -35,11 +44,8 @@ export type HistoricoTema = Record<string, string>;
 export type EntradaGerador = {
   tema: string;
   data: string;
-  nivel: Nivel;
   banco: Banco;
   historico?: HistoricoTema;
-  /** Respostas que não podem entrar (as já usadas por outros níveis do mesmo tema no mesmo dia). */
-  excluir?: Iterable<string>;
   /** Quantas tentativas fazer (padrão 200). */
   tentativas?: number;
   /** Texto secreto opcional misturado na semente (impede deduzir grades futuras). Vazio = semente da seção 6. */
@@ -54,21 +60,21 @@ type Dir = 'H' | 'V';
 type Colocada = { p: PalavraBanco; dir: Dir; lin: number; col: number };
 type Resultado = { colocadas: Colocada[]; cruzamentos: number; linhas: number; colunas: number };
 
-/** Palavras ativas do nível, fora da janela do histórico. Se faltar candidata, reaproveita as mais antigas. */
+/** Palavras ativas, fora da janela do histórico. Se faltar candidata, reaproveita as mais antigas. */
 export function escolherCandidatas(
   banco: Banco,
   p: Parametros,
   data: string,
   historico: HistoricoTema,
 ): PalavraBanco[] {
-  const doNivel = banco.palavras.filter((w) => w.ativa && p.niveisPalavra.includes(w.nivel));
+  const ativas = banco.palavras.filter((w) => w.ativa);
   const corte = somarDias(data, -JANELA_DIAS);
-  const livres = doNivel.filter((w) => !historico[w.resposta] || historico[w.resposta] <= corte);
+  const livres = ativas.filter((w) => !historico[w.resposta] || historico[w.resposta] <= corte);
   // pool mínimo: grande o bastante para o encaixe achar cruzamentos, pequeno o bastante para só entrar o que está "descansado"
   const minimo = Math.max(p.max * 4, 40);
   if (livres.length >= minimo) return livres;
   // banco pequeno: a janela efetiva encolhe, reaproveitando primeiro o que foi usado há mais tempo
-  const usadas = doNivel
+  const usadas = ativas
     .filter((w) => !livres.includes(w))
     .sort((a, b) => historico[a.resposta].localeCompare(historico[b.resposta]) || a.resposta.localeCompare(b.resposta));
   return [...livres, ...usadas.slice(0, minimo - livres.length)];
@@ -160,6 +166,15 @@ function criarEstado(p: Parametros) {
   return { colocadas, lim, aplicar, melhorPosicao };
 }
 
+/** Ainda cabe mais uma palavra deste nível do banco, dado o que já entrou na grade? */
+function cabeNaMistura(p: Parametros, usadas: Iterable<PalavraBanco>, w: PalavraBanco): boolean {
+  const teto = p.mistura?.[w.nivel];
+  if (teto === undefined) return true;
+  let n = 0;
+  for (const x of usadas) if (x.nivel === w.nivel) n++;
+  return n < teto;
+}
+
 function montar(ordem: PalavraBanco[], p: Parametros): Resultado | null {
   const est = criarEstado(p);
   let cruzamentos = 0;
@@ -172,6 +187,7 @@ function montar(ordem: PalavraBanco[], p: Parametros): Resultado | null {
   for (const w of ordem) {
     if (est.colocadas.length >= p.max) break;
     if (est.colocadas.some((x) => x.p.resposta === w.resposta)) continue;
+    if (!cabeNaMistura(p, est.colocadas.map((c) => c.p), w)) continue;
     const melhor = est.melhorPosicao(w, 1);
     if (melhor) {
       cruzamentos += melhor.cruz;
@@ -180,56 +196,6 @@ function montar(ordem: PalavraBanco[], p: Parametros): Resultado | null {
   }
   const { lim } = est;
   return { colocadas: est.colocadas, cruzamentos, linhas: lim.maxL - lim.minL + 1, colunas: lim.maxC - lim.minC + 1 };
-}
-
-/** Quantas casas de cada palavra são compartilhadas com outras (cruzamentos da palavra). */
-function cruzamentosPorPalavra(colocadas: Colocada[]): number[] {
-  const uso = new Map<string, number>();
-  const casas = (c: Colocada) =>
-    Array.from({ length: c.p.resposta.length }, (_, i) =>
-      c.dir === 'H' ? `${c.lin},${c.col + i}` : `${c.lin + i},${c.col}`,
-    );
-  for (const c of colocadas) for (const k of casas(c)) uso.set(k, (uso.get(k) ?? 0) + 1);
-  return colocadas.map((c) => casas(c).filter((k) => (uso.get(k) ?? 0) > 1).length);
-}
-
-/**
- * Densifica a grade (níveis fáceis): troca uma palavra "folha" (1 cruzamento) por outra que cruze
- * 2 ou mais letras, mantendo o total de palavras. Cada troca soma pelo menos 1 cruzamento.
- */
-function densificar(r: Resultado, candidatas: PalavraBanco[], p: Parametros): Resultado {
-  let atual = r;
-  for (let volta = 0; volta < 12; volta++) {
-    const cruzPorPalavra = cruzamentosPorPalavra(atual.colocadas);
-    let trocou = false;
-    for (let i = 0; i < atual.colocadas.length && !trocou; i++) {
-      if (cruzPorPalavra[i] !== 1 || i === 0) continue; // só folhas; a primeira fica
-      const resto = atual.colocadas.filter((_, j) => j !== i);
-      const est = criarEstado(p);
-      for (const c of resto) est.aplicar(c.p, c.dir, c.lin, c.col);
-      const usadas = new Set(resto.map((c) => c.p.resposta));
-      usadas.add(atual.colocadas[i].p.resposta);
-      let melhor: { w: PalavraBanco; pos: NonNullable<ReturnType<typeof est.melhorPosicao>> } | null = null;
-      for (const w of candidatas) {
-        if (usadas.has(w.resposta)) continue;
-        const pos = est.melhorPosicao(w, 2);
-        if (pos && (!melhor || pos.pts > melhor.pos.pts)) melhor = { w, pos };
-      }
-      if (melhor) {
-        est.aplicar(melhor.w, melhor.pos.dir, melhor.pos.lin, melhor.pos.col);
-        const { lim } = est;
-        atual = {
-          colocadas: est.colocadas,
-          cruzamentos: atual.cruzamentos - 1 + melhor.pos.cruz,
-          linhas: lim.maxL - lim.minL + 1,
-          colunas: lim.maxC - lim.minC + 1,
-        };
-        trocou = true;
-      }
-    }
-    if (!trocou) break;
-  }
-  return atual;
 }
 
 /** Normaliza (começa em 0,0), numera e monta a grade no formato da seção 5. */
@@ -252,12 +218,11 @@ function paraGrade(r: Resultado, e: EntradaGerador): Grade {
     }))
     .sort((a, b) => a.num - b.num || (a.dir === 'H' ? -1 : 1));
   return {
-    schema: 2,
-    id: `${e.data}-${e.tema}-${e.nivel}`,
+    schema: 3,
+    id: `${e.data}-${e.tema}`,
     origem: 'diaria',
     data: e.data,
     tema: e.tema,
-    nivel: e.nivel,
     linhas: r.linhas,
     colunas: r.colunas,
     palavras,
@@ -270,38 +235,32 @@ function paraGrade(r: Resultado, e: EntradaGerador): Grade {
  * Gera a grade de um tema numa data. Determinístico: a mesma entrada sempre dá a mesma grade
  * (semente = fnv1a32("{data}:{tema}:{tentativa}"), PRNG mulberry32).
  */
-export function gerarGrade(entrada: EntradaGerador): Grade {
-  // exclusão vale sempre, inclusive no último recurso: a mesma palavra nunca aparece em dois níveis do dia
-  const proibidas = new Set(entrada.excluir ?? []);
-  const e: EntradaGerador = proibidas.size
-    ? { ...entrada, banco: { ...entrada.banco, palavras: entrada.banco.palavras.filter((w) => !proibidas.has(w.resposta)) } }
-    : entrada;
-  const p = PARAMETROS[e.nivel];
+export function gerarGrade(e: EntradaGerador): Grade {
+  const p = PARAMETROS;
   const historico = e.historico ?? {};
   const tentativas = e.tentativas ?? TENTATIVAS;
-  const basico: Parametros = { ...p, pesoCruzamento: 10, pesoCruzamentoTentativa: 20, densificar: false };
 
   // Pool em degraus: começa só com o que está "descansado" (fora da janela do histórico) e, se o encaixe
   // não fechar a grade, vai incluindo as palavras usadas há mais tempo antes das usadas há pouco.
   // Assim a palavra de ontem só entra em último caso, em vez de o gerador ignorar o histórico de uma vez.
-  const doNivel = e.banco.palavras.filter((w) => w.ativa && p.niveisPalavra.includes(w.nivel));
-  const maisAntigasPrimeiro = [...doNivel].sort(
+  const ativas = e.banco.palavras.filter((w) => w.ativa);
+  const maisAntigasPrimeiro = [...ativas].sort(
     (a, b) =>
       (historico[a.resposta] ?? '').localeCompare(historico[b.resposta] ?? '') || a.resposta.localeCompare(b.resposta),
   );
   const inicial = escolherCandidatas(e.banco, p, e.data, historico);
-  const degraus = [inicial.length, Math.ceil(inicial.length * 1.5), inicial.length * 3, doNivel.length]
-    .map((n) => Math.min(n, doNivel.length))
+  const degraus = [inicial.length, Math.ceil(inicial.length * 1.5), inicial.length * 3, ativas.length]
+    .map((n) => Math.min(n, ativas.length))
     .filter((n, i, todos) => i === 0 || n > todos[i - 1]);
 
   for (const [i, tamanho] of degraus.entries()) {
     const candidatas = i === 0 ? inicial : maisAntigasPrimeiro.slice(0, tamanho);
     const grade = tentar(e, p, candidatas, tentativas);
     if (grade) return grade;
-    // plano B (grades difíceis de encaixar): pesos da seção 6, sem o passo de densidade
-    const reserva = tentar(e, basico, candidatas, tentativas);
-    if (reserva) return reserva;
   }
+  // último recurso: sem a mistura de níveis, para o dia nunca ficar sem grade por causa dela
+  const semMistura = tentar(e, { ...p, mistura: undefined }, maisAntigasPrimeiro, tentativas);
+  if (semMistura) return semMistura;
   throw new ErroGerador(`Não foi possível gerar ${e.tema} em ${e.data} com ${tentativas} tentativas`);
 }
 
@@ -319,14 +278,6 @@ function tentar(e: EntradaGerador, p: Parametros, candidatas: PalavraBanco[], te
   }
   // a melhor pontuação vence (empate: a tentativa mais antiga); valida só a saída escolhida (passo 8)
   resultados.sort((a, b) => b.pontos - a.pontos);
-  if (p.densificar) {
-    // o passo extra é caro: só nas melhores tentativas
-    for (const item of resultados.slice(0, 10)) {
-      item.r = densificar(item.r, candidatas, p);
-      item.pontos = pontuar(item.r);
-    }
-    resultados.sort((a, b) => b.pontos - a.pontos);
-  }
   for (const { r } of resultados) {
     const grade = paraGrade(r, e);
     if (validarGrade(grade).length === 0) return grade;

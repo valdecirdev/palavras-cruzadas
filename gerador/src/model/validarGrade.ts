@@ -1,4 +1,4 @@
-import type { Grade } from './grade';
+import type { Grade, GradeLegada } from './grade';
 
 /** Tira acentos, troca Ç por C e passa para maiúsculas (regra da seção 5). */
 export function normalizarResposta(exibir: string): string {
@@ -13,7 +13,7 @@ export function normalizarResposta(exibir: string): string {
  * Reconstrói a grade a partir das palavras e confere conflitos, adjacências,
  * conectividade e numeração. Devolve a lista de erros (vazia = válida).
  */
-export function validarGrade(grade: Grade): string[] {
+export function validarGrade(grade: Pick<Grade | GradeLegada, 'linhas' | 'colunas' | 'palavras'>): string[] {
   const erros: string[] = [];
   const { linhas, colunas, palavras } = grade;
   const celulas = new Map<string, string>();

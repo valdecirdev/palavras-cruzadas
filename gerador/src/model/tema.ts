@@ -2,9 +2,6 @@ import { z } from 'zod';
 
 import { contraste } from './contraste';
 
-export const NivelSchema = z.enum(['facil', 'medio', 'dificil']);
-export type Nivel = z.infer<typeof NivelSchema>;
-
 const HexSchema = z.string().regex(/^#[0-9A-Fa-f]{6}$/, 'cor deve ser #RRGGBB');
 
 export const TemaSchema = z
@@ -14,7 +11,6 @@ export const TemaSchema = z
     descricao: z.string().min(1),
     cor: z.object({ forte: HexSchema, clara: HexSchema, destaque: HexSchema }),
     icone: z.string().min(1),
-    nivel: NivelSchema,
     ordem: z.number().int(),
     ativo: z.boolean(),
   })
