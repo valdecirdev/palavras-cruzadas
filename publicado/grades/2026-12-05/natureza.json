@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-05-natureza",
+  "origem": "diaria",
+  "data": "2026-12-05",
+  "tema": "natureza",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 5,
+      "resposta": "VERAO",
+      "exibir": "Verão",
+      "dica": "Estação mais quente do ano"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 7,
+      "resposta": "POCA",
+      "exibir": "Poça",
+      "dica": "Água acumulada no chão"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 10,
+      "resposta": "MATA",
+      "exibir": "Mata",
+      "dica": "Floresta nativa"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 1,
+      "col": 4,
+      "resposta": "REVOADA",
+      "exibir": "Revoada",
+      "dica": "Voo de muitos pássaros juntos"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 2,
+      "col": 3,
+      "resposta": "RINOCERONTE",
+      "exibir": "Rinoceronte",
+      "dica": "Animal de um ou dois chifres no nariz"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 3,
+      "col": 1,
+      "resposta": "CAICARA",
+      "exibir": "Caiçara",
+      "dica": "Morador do litoral paulista"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 3,
+      "col": 1,
+      "resposta": "CIGARRA",
+      "exibir": "Cigarra",
+      "dica": "Inseto que zune no verão"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 5,
+      "col": 6,
+      "resposta": "BABOSA",
+      "exibir": "Babosa",
+      "dica": "Planta de gel calmante"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 5,
+      "col": 8,
+      "resposta": "MURIQUI",
+      "exibir": "Muriqui",
+      "dica": "Maior macaco das Américas"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 5,
+      "col": 10,
+      "resposta": "SOJA",
+      "exibir": "Soja",
+      "dica": "Leguminosa de grãos"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 6,
+      "col": 3,
+      "resposta": "CARAMUJO",
+      "exibir": "Caramujo",
+      "dica": "Molusco terrestre de concha"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 8,
+      "col": 5,
+      "resposta": "POEIRA",
+      "exibir": "Poeira",
+      "dica": "Pó do chão seco"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 9,
+      "col": 0,
+      "resposta": "SAPO",
+      "exibir": "Sapo",
+      "dica": "Anfíbio que coaxa perto da lagoa"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 10,
+      "col": 6,
+      "resposta": "AGUIA",
+      "exibir": "Águia",
+      "dica": "Ave de rapina de visão aguçada"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 2,
+      "resposta": "PEROLA",
+      "exibir": "Pérola",
+      "dica": "Joia formada na ostra"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-04T03:33:31.559Z"
+}

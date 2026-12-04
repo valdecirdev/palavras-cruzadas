@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-05-cinema",
+  "origem": "diaria",
+  "data": "2026-12-05",
+  "tema": "cinema",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 1,
+      "resposta": "CORTE",
+      "exibir": "Corte",
+      "dica": "Troca brusca entre cenas"
+    },
+    {
+      "num": 2,
+      "dir": "H",
+      "lin": 0,
+      "col": 3,
+      "resposta": "PATOLINO",
+      "exibir": "Patolino",
+      "dica": "Pato maluco da Warner"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 5,
+      "resposta": "TERREMOTO",
+      "exibir": "Terremoto",
+      "dica": "Tremor que derruba cidades no cinema"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 2,
+      "col": 4,
+      "resposta": "BRUXA",
+      "exibir": "Bruxa",
+      "dica": "Vilã de vassoura e chapéu pontudo"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 3,
+      "col": 10,
+      "resposta": "KRYPTON",
+      "exibir": "Krypton",
+      "dica": "Planeta natal do Superman"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 4,
+      "col": 0,
+      "resposta": "XERIFE",
+      "exibir": "Xerife",
+      "dica": "Autoridade do Velho Oeste"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 4,
+      "col": 2,
+      "resposta": "RAMBO",
+      "exibir": "Rambo",
+      "dica": "Soldado que enfrenta exércitos sozinho"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 5,
+      "col": 5,
+      "resposta": "MURPHY",
+      "exibir": "Murphy",
+      "dica": "Eddie, comediante de \"O Professor Aloprado\""
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 5,
+      "col": 8,
+      "resposta": "PIKACHU",
+      "exibir": "Pikachu",
+      "dica": "Pokémon amarelo mais famoso"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 6,
+      "col": 0,
+      "resposta": "SPOILER",
+      "exibir": "Spoiler",
+      "dica": "Aviso para quem não viu o final"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 6,
+      "col": 2,
+      "resposta": "MUDO",
+      "exibir": "Mudo",
+      "dica": "Cinema anterior ao som"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 8,
+      "col": 4,
+      "resposta": "SOLDADO",
+      "exibir": "Soldado",
+      "dica": "Combatente dos filmes de guerra"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 8,
+      "col": 4,
+      "resposta": "SPOCK",
+      "exibir": "Spock",
+      "dica": "Vulcano de orelhas pontudas de \"Star Trek\""
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 10,
+      "col": 3,
+      "resposta": "MOCINHO",
+      "exibir": "Mocinho",
+      "dica": "Bonzinho da história"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 0,
+      "resposta": "REMAKE",
+      "exibir": "Remake",
+      "dica": "Nova versão de um filme antigo"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-04T03:33:31.727Z"
+}

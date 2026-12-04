@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-05-esportes",
+  "origem": "diaria",
+  "data": "2026-12-05",
+  "tema": "esportes",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 1,
+      "resposta": "MEIO",
+      "exibir": "Meio",
+      "dica": "Campo, setor entre defesa e ataque"
+    },
+    {
+      "num": 2,
+      "dir": "H",
+      "lin": 1,
+      "col": 0,
+      "resposta": "TECNICO",
+      "exibir": "Técnico",
+      "dica": "Comanda o time à beira do campo"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 2,
+      "col": 7,
+      "resposta": "BERNARDINHO",
+      "exibir": "Bernardinho",
+      "dica": "Técnico campeão olímpico do vôlei"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 3,
+      "col": 1,
+      "resposta": "OURO",
+      "exibir": "Ouro",
+      "dica": "Medalha do primeiro lugar"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 3,
+      "col": 3,
+      "resposta": "RALI",
+      "exibir": "Rali",
+      "dica": "Corrida em estradas de terra"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 3,
+      "col": 6,
+      "resposta": "HEXA",
+      "exibir": "Hexa",
+      "dica": "Sexto título, sonho do torcedor"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 3,
+      "col": 9,
+      "resposta": "ARTHUR",
+      "exibir": "Arthur",
+      "dica": "Zanetti, campeão olímpico das argolas"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 5,
+      "col": 1,
+      "resposta": "COLCHONETE",
+      "exibir": "Colchonete",
+      "dica": "Tapete de ginástica"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 5,
+      "col": 1,
+      "resposta": "CLASSICO",
+      "exibir": "Clássico",
+      "dica": "Jogo entre grandes rivais"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 5,
+      "col": 5,
+      "resposta": "HANDEBOL",
+      "exibir": "Handebol",
+      "dica": "Esporte de mãos e gol pequeno"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 8,
+      "col": 3,
+      "resposta": "NADADOR",
+      "exibir": "Nadador",
+      "dica": "Quem pratica natação"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 9,
+      "col": 10,
+      "resposta": "KAKA",
+      "exibir": "Kaká",
+      "dica": "Meia brasileiro eleito melhor do mundo"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 10,
+      "col": 0,
+      "resposta": "BIKE",
+      "exibir": "Bike",
+      "dica": "Bicicleta em inglês"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 11,
+      "col": 7,
+      "resposta": "HULK",
+      "exibir": "Hulk",
+      "dica": "Atacante brasileiro do Atlético Mineiro"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 3,
+      "resposta": "SALTO",
+      "exibir": "Salto",
+      "dica": "Prova de altura ou distância"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-04T03:33:32.177Z"
+}

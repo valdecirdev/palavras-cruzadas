@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-05-culinaria",
+  "origem": "diaria",
+  "data": "2026-12-05",
+  "tema": "culinaria",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 6,
+      "resposta": "DROPS",
+      "exibir": "Drops",
+      "dica": "Bala dura e colorida"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 9,
+      "resposta": "SACOLE",
+      "exibir": "Sacolé",
+      "dica": "Suco congelado em saquinho"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 1,
+      "resposta": "COZIDO",
+      "exibir": "Cozido",
+      "dica": "Preparado em água fervente"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 1,
+      "col": 3,
+      "resposta": "CHORIPAN",
+      "exibir": "Choripán",
+      "dica": "Sanduíche argentino de linguiça"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 3,
+      "resposta": "COLHER",
+      "exibir": "Colher",
+      "dica": "Talher para a sopa"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 2,
+      "col": 0,
+      "resposta": "COCO",
+      "exibir": "Coco",
+      "dica": "Fruta de água refrescante"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 3,
+      "col": 6,
+      "resposta": "PATO",
+      "exibir": "Pato",
+      "dica": "Ave do magret"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 4,
+      "col": 0,
+      "resposta": "VINHO",
+      "exibir": "Vinho",
+      "dica": "Bebida feita de uvas"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 5,
+      "col": 5,
+      "resposta": "CEREJA",
+      "exibir": "Cereja",
+      "dica": "Frutinha vermelha do topo do bolo"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 6,
+      "col": 0,
+      "resposta": "GOURMET",
+      "exibir": "Gourmet",
+      "dica": "Refinado e requintado em comida"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 6,
+      "col": 8,
+      "resposta": "CREPE",
+      "exibir": "Crepe",
+      "dica": "Massa fina francesa"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 8,
+      "col": 4,
+      "resposta": "VERDE",
+      "exibir": "Verde",
+      "dica": "Fruta que ainda não amadureceu"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 9,
+      "col": 1,
+      "resposta": "ACAI",
+      "exibir": "Açaí",
+      "dica": "Fruta roxa da Amazônia em tigela"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 10,
+      "col": 1,
+      "resposta": "CROCANTE",
+      "exibir": "Crocante",
+      "dica": "Que estala ao morder"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 0,
+      "resposta": "LICOR",
+      "exibir": "Licor",
+      "dica": "Bebida doce e alcoólica"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-04T03:33:31.946Z"
+}

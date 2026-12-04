@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-05-ciencia",
+  "origem": "diaria",
+  "data": "2026-12-05",
+  "tema": "ciencia",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 0,
+      "resposta": "SONO",
+      "exibir": "Sono",
+      "dica": "Descanso necessário ao corpo"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 2,
+      "resposta": "NASA",
+      "exibir": "Nasa",
+      "dica": "Agência espacial americana"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 9,
+      "resposta": "GASOSO",
+      "exibir": "Gasoso",
+      "dica": "Estado do vapor"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 1,
+      "col": 4,
+      "resposta": "PUPILA",
+      "exibir": "Pupila",
+      "dica": "Abertura escura do olho"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 4,
+      "resposta": "PESQUISADOR",
+      "exibir": "Pesquisador",
+      "dica": "Quem investiga e estuda"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 3,
+      "col": 0,
+      "resposta": "TRANSLACAO",
+      "exibir": "Translação",
+      "dica": "Volta da Terra ao redor do Sol"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 5,
+      "col": 0,
+      "resposta": "CIRCULACAO",
+      "exibir": "Circulação",
+      "dica": "Trajeto do sangue pelo corpo"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 5,
+      "col": 0,
+      "resposta": "COBRE",
+      "exibir": "Cobre",
+      "dica": "Metal avermelhado dos fios"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 5,
+      "col": 2,
+      "resposta": "REMEDIO",
+      "exibir": "Remédio",
+      "dica": "Substância que trata doenças"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 5,
+      "col": 6,
+      "resposta": "AULA",
+      "exibir": "Aula",
+      "dica": "Momento de aprender na escola"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 7,
+      "col": 4,
+      "resposta": "SILICIO",
+      "exibir": "Silício",
+      "dica": "Elemento da areia e dos chips"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 9,
+      "col": 7,
+      "resposta": "WATT",
+      "exibir": "Watt",
+      "dica": "Unidade da potência"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 9,
+      "col": 10,
+      "resposta": "OSSO",
+      "exibir": "Osso",
+      "dica": "Parte rígida do esqueleto"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 10,
+      "col": 1,
+      "resposta": "HIPOCRATES",
+      "exibir": "Hipócrates",
+      "dica": "Pai da medicina"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 12,
+      "col": 6,
+      "resposta": "ATOMO",
+      "exibir": "Átomo",
+      "dica": "Menor parte de um elemento"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-04T03:33:32.387Z"
+}
