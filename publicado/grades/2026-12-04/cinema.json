@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-04-cinema",
+  "origem": "diaria",
+  "data": "2026-12-04",
+  "tema": "cinema",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 5,
+      "resposta": "VARINHA",
+      "exibir": "Varinha",
+      "dica": "Instrumento de magia do bruxo"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 7,
+      "resposta": "REVIRAVOLTA",
+      "exibir": "Reviravolta",
+      "dica": "Mudança surpreendente da trama"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 1,
+      "col": 4,
+      "resposta": "CAMEO",
+      "exibir": "Cameo",
+      "dica": "Aparição rápida de famoso"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 2,
+      "col": 3,
+      "resposta": "LEIA",
+      "exibir": "Leia",
+      "dica": "Princesa de \"Star Wars\""
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 2,
+      "col": 10,
+      "resposta": "COWBOY",
+      "exibir": "Cowboy",
+      "dica": "Vaqueiro dos westerns"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 3,
+      "col": 3,
+      "resposta": "EXIBICAO",
+      "exibir": "Exibição",
+      "dica": "Apresentação do filme ao público"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 5,
+      "col": 1,
+      "resposta": "FLASH",
+      "exibir": "Flash",
+      "dica": "Herói mais veloz da DC"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 7,
+      "col": 1,
+      "resposta": "BOTAS",
+      "exibir": "Botas",
+      "dica": "Calçado do gato espadachim"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 7,
+      "col": 3,
+      "resposta": "LOTADO",
+      "exibir": "Lotado",
+      "dica": "Sem nenhum assento livre na sala"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 7,
+      "col": 6,
+      "resposta": "WOODY",
+      "exibir": "Woody",
+      "dica": "Cowboy de brinquedo de \"Toy Story\""
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 7,
+      "col": 9,
+      "resposta": "DORY",
+      "exibir": "Dory",
+      "dica": "Peixe azul de memória curta"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 8,
+      "col": 0,
+      "resposta": "COCO",
+      "exibir": "Coco",
+      "dica": "Animação mexicana sobre o Dia dos Mortos"
+    },
+    {
+      "num": 13,
+      "dir": "V",
+      "lin": 9,
+      "col": 5,
+      "resposta": "BOLT",
+      "exibir": "Bolt",
+      "dica": "Cão de superpoder de TV"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 10,
+      "col": 0,
+      "resposta": "MARATONA",
+      "exibir": "Maratona",
+      "dica": "Vários filmes em sequência"
+    },
+    {
+      "num": 15,
+      "dir": "H",
+      "lin": 12,
+      "col": 2,
+      "resposta": "CORTA",
+      "exibir": "Corta",
+      "dica": "Voz de comando que encerra a cena"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-04T02:43:09.088Z"
+}

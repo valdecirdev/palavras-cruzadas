@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-04-ciencia",
+  "origem": "diaria",
+  "data": "2026-12-04",
+  "tema": "ciencia",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 0,
+      "resposta": "ABALO",
+      "exibir": "Abalo",
+      "dica": "Tremor de terra"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 1,
+      "resposta": "BIOMA",
+      "exibir": "Bioma",
+      "dica": "Grande região de clima e vida característicos"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 9,
+      "resposta": "MILENIO",
+      "exibir": "Milênio",
+      "dica": "Mil anos"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 1,
+      "col": 7,
+      "resposta": "TEIA",
+      "exibir": "Teia",
+      "dica": "Armadilha da aranha"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 7,
+      "resposta": "TURBINA",
+      "exibir": "Turbina",
+      "dica": "Gira para gerar energia"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 2,
+      "col": 1,
+      "resposta": "OHM",
+      "exibir": "Ohm",
+      "dica": "Unidade de resistência"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 2,
+      "col": 3,
+      "resposta": "MAPA",
+      "exibir": "Mapa",
+      "dica": "Representação plana do terreno"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 2,
+      "col": 5,
+      "resposta": "ESTUDO",
+      "exibir": "Estudo",
+      "dica": "Pesquisa sobre um assunto"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 3,
+      "col": 3,
+      "resposta": "ABSORVER",
+      "exibir": "Absorver",
+      "dica": "Captar nutrientes"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 5,
+      "col": 3,
+      "resposta": "ALUMINIO",
+      "exibir": "Alumínio",
+      "dica": "Metal leve das latas"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 6,
+      "col": 2,
+      "resposta": "GENERO",
+      "exibir": "Gênero",
+      "dica": "Categoria acima da espécie"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 7,
+      "col": 2,
+      "resposta": "ESCOLA",
+      "exibir": "Escola",
+      "dica": "Lugar onde se aprende"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 7,
+      "col": 4,
+      "resposta": "CHOQUE",
+      "exibir": "Choque",
+      "dica": "Descarga elétrica no corpo"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 9,
+      "col": 1,
+      "resposta": "METODO",
+      "exibir": "Método",
+      "dica": "Passo a passo do cientista"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 11,
+      "col": 1,
+      "resposta": "SOLUCAO",
+      "exibir": "Solução",
+      "dica": "Mistura homogênea de soluto e solvente"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-04T02:43:10.076Z"
+}

@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-04-culinaria",
+  "origem": "diaria",
+  "data": "2026-12-04",
+  "tema": "culinaria",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 0,
+      "resposta": "SHAWARMA",
+      "exibir": "Shawarma",
+      "dica": "Carne fatiada do espeto giratório"
+    },
+    {
+      "num": 2,
+      "dir": "H",
+      "lin": 0,
+      "col": 5,
+      "resposta": "AMARGO",
+      "exibir": "Amargo",
+      "dica": "Sabor do jiló e do café sem açúcar"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 5,
+      "resposta": "ABOBRINHA",
+      "exibir": "Abobrinha",
+      "dica": "Legume verde e alongado"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 7,
+      "resposta": "ALMOCO",
+      "exibir": "Almoço",
+      "dica": "Refeição do meio-dia"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 2,
+      "resposta": "REPETIR",
+      "exibir": "Repetir",
+      "dica": "Servir-se pela segunda vez"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 2,
+      "col": 0,
+      "resposta": "AMENDOIM",
+      "exibir": "Amendoim",
+      "dica": "Grão que vira paçoca"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 3,
+      "col": 10,
+      "resposta": "TALHERES",
+      "exibir": "Talheres",
+      "dica": "Garfo, faca e colher"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 4,
+      "col": 0,
+      "resposta": "ACEM",
+      "exibir": "Acém",
+      "dica": "Carne bovina para moer ou cozinhar"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 4,
+      "col": 7,
+      "resposta": "COXA",
+      "exibir": "Coxa",
+      "dica": "Parte do frango com osso"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 5,
+      "col": 4,
+      "resposta": "FIGO",
+      "exibir": "Figo",
+      "dica": "Fruta doce de pele roxa"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 6,
+      "col": 8,
+      "resposta": "CONTA",
+      "exibir": "Conta",
+      "dica": "O que se paga ao fim da refeição"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 8,
+      "col": 4,
+      "resposta": "MARINAR",
+      "exibir": "Marinar",
+      "dica": "Deixar a carne em tempero antes de cozinhar"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 8,
+      "col": 6,
+      "resposta": "ROSCA",
+      "exibir": "Rosca",
+      "dica": "Pão doce em forma de anel"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 10,
+      "col": 1,
+      "resposta": "TRAVESSA",
+      "exibir": "Travessa",
+      "dica": "Prato fundo de servir"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 2,
+      "resposta": "SALGADO",
+      "exibir": "Salgado",
+      "dica": "Oposto ao doce"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-04T02:43:09.393Z"
+}

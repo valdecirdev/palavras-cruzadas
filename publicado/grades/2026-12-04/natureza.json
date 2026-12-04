@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-04-natureza",
+  "origem": "diaria",
+  "data": "2026-12-04",
+  "tema": "natureza",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 0,
+      "resposta": "GEADA",
+      "exibir": "Geada",
+      "dica": "Gelo fino da madrugada"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 3,
+      "resposta": "CREPUSCULO",
+      "exibir": "Crepúsculo",
+      "dica": "Luz do fim da tarde"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 6,
+      "resposta": "JACARANDA",
+      "exibir": "Jacarandá",
+      "dica": "Árvore de flores roxas e madeira nobre"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 0,
+      "col": 10,
+      "resposta": "AMAZONAS",
+      "exibir": "Amazonas",
+      "dica": "Maior rio do mundo em volume"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 1,
+      "col": 0,
+      "resposta": "ESTRELA",
+      "exibir": "Estrela",
+      "dica": "Astro que brilha de noite"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 2,
+      "col": 6,
+      "resposta": "CAO",
+      "exibir": "Cão",
+      "dica": "Melhor amigo do homem"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 3,
+      "col": 3,
+      "resposta": "PENA",
+      "exibir": "Pena",
+      "dica": "Cobertura da ave"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 5,
+      "col": 1,
+      "resposta": "LIBELULA",
+      "exibir": "Libélula",
+      "dica": "Inseto de quatro asas e voo rápido"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 5,
+      "col": 8,
+      "resposta": "ZUMBIDO",
+      "exibir": "Zumbido",
+      "dica": "Som das abelhas"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 6,
+      "col": 3,
+      "resposta": "CARNAUBA",
+      "exibir": "Carnaúba",
+      "dica": "Palmeira da qual se tira cera"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 8,
+      "col": 0,
+      "resposta": "NEBLINA",
+      "exibir": "Neblina",
+      "dica": "Névoa baixa"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 8,
+      "col": 5,
+      "resposta": "NEVE",
+      "exibir": "Neve",
+      "dica": "Flocos brancos do inverno"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 9,
+      "col": 7,
+      "resposta": "UIVO",
+      "exibir": "Uivo",
+      "dica": "Som do lobo"
+    },
+    {
+      "num": 14,
+      "dir": "V",
+      "lin": 9,
+      "col": 10,
+      "resposta": "ONCA",
+      "exibir": "Onça",
+      "dica": "Maior felino das Américas"
+    },
+    {
+      "num": 15,
+      "dir": "H",
+      "lin": 11,
+      "col": 1,
+      "resposta": "LIMOEIRO",
+      "exibir": "Limoeiro",
+      "dica": "Árvore do limão"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-04T02:43:08.825Z"
+}

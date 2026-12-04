@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-04-esportes",
+  "origem": "diaria",
+  "data": "2026-12-04",
+  "tema": "esportes",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 5,
+      "resposta": "CHAMA",
+      "exibir": "Chama",
+      "dica": "Fogo da tocha olímpica"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 1,
+      "col": 3,
+      "resposta": "HAMILTON",
+      "exibir": "Hamilton",
+      "dica": "Heptacampeão da Fórmula 1"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 2,
+      "col": 2,
+      "resposta": "CADARCO",
+      "exibir": "Cadarço",
+      "dica": "Amarra o calçado"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 3,
+      "col": 10,
+      "resposta": "PELOTA",
+      "exibir": "Pelota",
+      "dica": "Bola, em espanhol"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 4,
+      "col": 0,
+      "resposta": "DUPLA",
+      "exibir": "Dupla",
+      "dica": "Formato do vôlei de praia"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 4,
+      "col": 3,
+      "resposta": "ITALIA",
+      "exibir": "Itália",
+      "dica": "Tetracampeã mundial, casa de Pirlo"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 6,
+      "col": 0,
+      "resposta": "PORTUGAL",
+      "exibir": "Portugal",
+      "dica": "Pátria de Cristiano Ronaldo"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 7,
+      "col": 8,
+      "resposta": "CAMPEA",
+      "exibir": "Campeã",
+      "dica": "Vencedora do torneio"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 8,
+      "col": 2,
+      "resposta": "ENTERRADA",
+      "exibir": "Enterrada",
+      "dica": "Cesta em que se bate a bola no aro"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 8,
+      "col": 4,
+      "resposta": "TRAVA",
+      "exibir": "Trava",
+      "dica": "Pino da chuteira"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 8,
+      "col": 6,
+      "resposta": "RIVAL",
+      "exibir": "Rival",
+      "dica": "Oponente de longa data"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 9,
+      "col": 1,
+      "resposta": "LUGE",
+      "exibir": "Luge",
+      "dica": "Trenó deitado"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 10,
+      "col": 0,
+      "resposta": "ZUMBA",
+      "exibir": "Zumba",
+      "dica": "Aula de dança aeróbica"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 11,
+      "col": 4,
+      "resposta": "VIAGEM",
+      "exibir": "Viagem",
+      "dica": "Deslocamento para jogar fora"
+    },
+    {
+      "num": 15,
+      "dir": "H",
+      "lin": 12,
+      "col": 0,
+      "resposta": "ZEBRA",
+      "exibir": "Zebra",
+      "dica": "Resultado improvável"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-04T02:43:09.756Z"
+}
