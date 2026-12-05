@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-06-ciencia",
+  "origem": "diaria",
+  "data": "2026-12-06",
+  "tema": "ciencia",
+  "linhas": 13,
+  "colunas": 10,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 1,
+      "resposta": "GRAVE",
+      "exibir": "Grave",
+      "dica": "Som grosso"
+    },
+    {
+      "num": 2,
+      "dir": "H",
+      "lin": 0,
+      "col": 5,
+      "resposta": "PRIMO",
+      "exibir": "Primo",
+      "dica": "Número divisível só por um e por si mesmo"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 7,
+      "resposta": "ILHA",
+      "exibir": "Ilha",
+      "dica": "Terra cercada de água"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 2,
+      "col": 0,
+      "resposta": "MANTO",
+      "exibir": "Manto",
+      "dica": "Camada abaixo da crosta"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 2,
+      "col": 3,
+      "resposta": "TERRA",
+      "exibir": "Terra",
+      "dica": "Planeta onde vivemos"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 3,
+      "col": 5,
+      "resposta": "ASA",
+      "exibir": "Asa",
+      "dica": "Permite o voo"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 3,
+      "col": 6,
+      "resposta": "SEDIMENTO",
+      "exibir": "Sedimento",
+      "dica": "Material depositado pela água"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 4,
+      "col": 0,
+      "resposta": "METRO",
+      "exibir": "Metro",
+      "dica": "Unidade de comprimento"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 4,
+      "col": 0,
+      "resposta": "MECANICA",
+      "exibir": "Mecânica",
+      "dica": "Ciência das máquinas e do movimento"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 4,
+      "col": 9,
+      "resposta": "BACTERIAS",
+      "exibir": "Bactérias",
+      "dica": "Seres de uma só célula, no plural"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 6,
+      "col": 0,
+      "resposta": "CALAFRIO",
+      "exibir": "Calafrio",
+      "dica": "Tremor súbito"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 6,
+      "col": 2,
+      "resposta": "LULA",
+      "exibir": "Lula",
+      "dica": "Molusco de tentáculos"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 6,
+      "col": 4,
+      "resposta": "FILTRO",
+      "exibir": "Filtro",
+      "dica": "Separa sólidos de líquidos"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 9,
+      "col": 2,
+      "resposta": "ANTENA",
+      "exibir": "Antena",
+      "dica": "Capta sinais"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 11,
+      "col": 2,
+      "resposta": "ZOOLOGIA",
+      "exibir": "Zoologia",
+      "dica": "Ciência que estuda os animais"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-05T11:08:01.018Z"
+}

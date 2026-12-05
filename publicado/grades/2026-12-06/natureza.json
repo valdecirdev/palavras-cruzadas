@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-06-natureza",
+  "origem": "diaria",
+  "data": "2026-12-06",
+  "tema": "natureza",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 1,
+      "resposta": "BRASIL",
+      "exibir": "Brasil",
+      "dica": "País com a maior floresta tropical"
+    },
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 1,
+      "resposta": "BOI",
+      "exibir": "Boi",
+      "dica": "Animal do campo que muge"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 3,
+      "resposta": "ANTILOPE",
+      "exibir": "Antílope",
+      "dica": "Mamífero veloz de chifres"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 5,
+      "resposta": "IRRIGACAO",
+      "exibir": "Irrigação",
+      "dica": "Rega das plantações"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 0,
+      "col": 8,
+      "resposta": "ANZOL",
+      "exibir": "Anzol",
+      "dica": "Gancho da pesca"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 1,
+      "col": 10,
+      "resposta": "EXTINTO",
+      "exibir": "Extinto",
+      "dica": "Que desapareceu para sempre"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 3,
+      "col": 2,
+      "resposta": "HIBISCO",
+      "exibir": "Hibisco",
+      "dica": "Flor grande de cinco pétalas"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 5,
+      "col": 0,
+      "resposta": "GATO",
+      "exibir": "Gato",
+      "dica": "Felino doméstico"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 5,
+      "col": 7,
+      "resposta": "PAPAGAIO",
+      "exibir": "Papagaio",
+      "dica": "Ave que imita a fala"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 7,
+      "col": 2,
+      "resposta": "RELAMPAGO",
+      "exibir": "Relâmpago",
+      "dica": "Clarão que rasga o céu na tempestade"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 9,
+      "col": 2,
+      "resposta": "FERA",
+      "exibir": "Fera",
+      "dica": "Animal selvagem e perigoso"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 9,
+      "col": 9,
+      "resposta": "GRAO",
+      "exibir": "Grão",
+      "dica": "Semente de cereal"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 10,
+      "col": 1,
+      "resposta": "SECO",
+      "exibir": "Seco",
+      "dica": "Sem umidade"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 10,
+      "col": 6,
+      "resposta": "BAGRE",
+      "exibir": "Bagre",
+      "dica": "Peixe de bigodes"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 1,
+      "resposta": "CARNIVORO",
+      "exibir": "Carnívoro",
+      "dica": "Animal que come carne"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-05T11:08:00.065Z"
+}

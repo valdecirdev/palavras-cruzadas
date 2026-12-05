@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-06-esportes",
+  "origem": "diaria",
+  "data": "2026-12-06",
+  "tema": "esportes",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 1,
+      "resposta": "BISPO",
+      "exibir": "Bispo",
+      "dica": "Peça que anda na diagonal"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 7,
+      "resposta": "BASTAO",
+      "exibir": "Bastão",
+      "dica": "Objeto passado no revezamento"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 9,
+      "resposta": "PONTA",
+      "exibir": "Ponta",
+      "dica": "Atacante que joga pela beirada"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 1,
+      "col": 1,
+      "resposta": "INTERVALO",
+      "exibir": "Intervalo",
+      "dica": "Pausa entre os dois tempos"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 1,
+      "col": 5,
+      "resposta": "RADIO",
+      "exibir": "Rádio",
+      "dica": "Meio de acompanhar o jogo no carro"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 4,
+      "col": 0,
+      "resposta": "BOXE",
+      "exibir": "Boxe",
+      "dica": "Luta com luvas"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 5,
+      "col": 4,
+      "resposta": "SOCO",
+      "exibir": "Soco",
+      "dica": "Golpe do boxe"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 5,
+      "col": 4,
+      "resposta": "SPRINT",
+      "exibir": "Sprint",
+      "dica": "Corrida de velocidade"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 5,
+      "col": 6,
+      "resposta": "CAPACETE",
+      "exibir": "Capacete",
+      "dica": "Protege a cabeça do ciclista"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 6,
+      "col": 0,
+      "resposta": "PLATINI",
+      "exibir": "Platini",
+      "dica": "Craque francês de 1984"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 7,
+      "col": 2,
+      "resposta": "RINGUE",
+      "exibir": "Ringue",
+      "dica": "Quadrilátero do boxe"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 7,
+      "col": 8,
+      "resposta": "BEBETO",
+      "exibir": "Bebeto",
+      "dica": "Atacante do tetra que embalou o bebê"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 7,
+      "col": 10,
+      "resposta": "MARCA",
+      "exibir": "Marca",
+      "dica": "Resultado numérico do atleta"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 8,
+      "col": 0,
+      "resposta": "AGILIDADE",
+      "exibir": "Agilidade",
+      "dica": "Rapidez de movimentos"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 11,
+      "col": 6,
+      "resposta": "TETRA",
+      "exibir": "Tetra",
+      "dica": "Quarto título do Brasil"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-05T11:08:00.783Z"
+}

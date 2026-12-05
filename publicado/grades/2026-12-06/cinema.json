@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-06-cinema",
+  "origem": "diaria",
+  "data": "2026-12-06",
+  "tema": "cinema",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 2,
+      "resposta": "PIRAMIDE",
+      "exibir": "Pirâmide",
+      "dica": "Tumba monumental do Egito"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 8,
+      "resposta": "DESERTO",
+      "exibir": "Deserto",
+      "dica": "Cenário de \"Mad Max\""
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 2,
+      "col": 1,
+      "resposta": "PASSAROS",
+      "exibir": "Pássaros",
+      "dica": "Ameaça de outro clássico de Hitchcock"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 2,
+      "col": 1,
+      "resposta": "PUMBA",
+      "exibir": "Pumba",
+      "dica": "Javali amigo de Timão"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 2,
+      "col": 10,
+      "resposta": "RAIVA",
+      "exibir": "Raiva",
+      "dica": "Emoção vermelha de \"Divertida Mente\""
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 4,
+      "col": 5,
+      "resposta": "STALLONE",
+      "exibir": "Stallone",
+      "dica": "Intérprete de Rocky e Rambo"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 4,
+      "col": 8,
+      "resposta": "REI",
+      "exibir": "Rei",
+      "dica": "Soberano nos filmes de época"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 5,
+      "col": 3,
+      "resposta": "DIALOGO",
+      "exibir": "Diálogo",
+      "dica": "Conversa entre personagens"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 6,
+      "col": 1,
+      "resposta": "ANIMACAO",
+      "exibir": "Animação",
+      "dica": "Filme feito de desenhos em movimento"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 7,
+      "col": 9,
+      "resposta": "FARAO",
+      "exibir": "Faraó",
+      "dica": "Rei do Egito antigo"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 8,
+      "col": 1,
+      "resposta": "KIKO",
+      "exibir": "Kiko",
+      "dica": "Garoto de bochechas inchadas do seriado"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 8,
+      "col": 5,
+      "resposta": "LENDA",
+      "exibir": "Lenda",
+      "dica": "Filme ou ator que virou mito"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 8,
+      "col": 7,
+      "resposta": "NAVIO",
+      "exibir": "Navio",
+      "dica": "Veículo de Titanic e piratas"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 9,
+      "col": 0,
+      "resposta": "PILOTO",
+      "exibir": "Piloto",
+      "dica": "Herói de \"Top Gun\""
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 11,
+      "col": 5,
+      "resposta": "EPICO",
+      "exibir": "Épico",
+      "dica": "Filme de grandes batalhas e aventuras"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-05T11:08:00.256Z"
+}

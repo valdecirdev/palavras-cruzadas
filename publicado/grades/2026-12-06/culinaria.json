@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-06-culinaria",
+  "origem": "diaria",
+  "data": "2026-12-06",
+  "tema": "culinaria",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 0,
+      "resposta": "CHAPA",
+      "exibir": "Chapa",
+      "dica": "Superfície quente do sanduíche"
+    },
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 0,
+      "resposta": "CALICE",
+      "exibir": "Cálice",
+      "dica": "Copo de pé pequeno"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 7,
+      "resposta": "FERVURA",
+      "exibir": "Fervura",
+      "dica": "Estado da água borbulhando"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 5,
+      "resposta": "LANCHE",
+      "exibir": "Lanche",
+      "dica": "Refeição leve entre as principais"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 2,
+      "col": 2,
+      "resposta": "CALABRESA",
+      "exibir": "Calabresa",
+      "dica": "Linguiça defumada da pizza"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 2,
+      "col": 9,
+      "resposta": "SORVETE",
+      "exibir": "Sorvete",
+      "dica": "Sobremesa gelada de casquinha"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 4,
+      "col": 0,
+      "resposta": "CHIMICHURRI",
+      "exibir": "Chimichurri",
+      "dica": "Molho argentino de ervas"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 4,
+      "col": 3,
+      "resposta": "MAISENA",
+      "exibir": "Maisena",
+      "dica": "Amido de milho para engrossar"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 6,
+      "col": 1,
+      "resposta": "QUIBE",
+      "exibir": "Quibe",
+      "dica": "Bolinho de trigo e carne de origem árabe"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 6,
+      "col": 1,
+      "resposta": "QUIABO",
+      "exibir": "Quiabo",
+      "dica": "Legume baboso do caruru"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 7,
+      "col": 6,
+      "resposta": "BACURI",
+      "exibir": "Bacuri",
+      "dica": "Fruta amazônica de casca grossa"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 8,
+      "col": 0,
+      "resposta": "PIMENTAO",
+      "exibir": "Pimentão",
+      "dica": "Hortaliça de várias cores, oca por dentro"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 9,
+      "col": 8,
+      "resposta": "NORI",
+      "exibir": "Nori",
+      "dica": "Alga do sushi"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 10,
+      "col": 5,
+      "resposta": "GULOSO",
+      "exibir": "Guloso",
+      "dica": "Quem adora comer"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 12,
+      "col": 3,
+      "resposta": "DELICIA",
+      "exibir": "Delícia",
+      "dica": "Algo muito gostoso"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-05T11:08:00.502Z"
+}
