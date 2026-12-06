@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-07-cinema",
+  "origem": "diaria",
+  "data": "2026-12-07",
+  "tema": "cinema",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 1,
+      "resposta": "POTTER",
+      "exibir": "Potter",
+      "dica": "Sobrenome do bruxo de Hogwarts"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 5,
+      "resposta": "KATANA",
+      "exibir": "Katana",
+      "dica": "Espada curva japonesa"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 1,
+      "col": 0,
+      "resposta": "MONICA",
+      "exibir": "Mônica",
+      "dica": "Menina dentuça de vestido vermelho"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 2,
+      "col": 10,
+      "resposta": "AUTOGRAFO",
+      "exibir": "Autógrafo",
+      "dica": "Assinatura de um astro"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 3,
+      "col": 1,
+      "resposta": "TARZAN",
+      "exibir": "Tarzan",
+      "dica": "Homem criado por macacos"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 3,
+      "col": 8,
+      "resposta": "JERRY",
+      "exibir": "Jerry",
+      "dica": "Ratinho esperto de Tom"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 5,
+      "col": 4,
+      "resposta": "CASARAO",
+      "exibir": "Casarão",
+      "dica": "Mansão do filme de terror"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 5,
+      "col": 6,
+      "resposta": "STREEP",
+      "exibir": "Streep",
+      "dica": "Meryl, recordista de indicações ao Oscar"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 6,
+      "col": 2,
+      "resposta": "PSICOSE",
+      "exibir": "Psicose",
+      "dica": "Clássico de Hitchcock no chuveiro"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 7,
+      "col": 4,
+      "resposta": "ENSAIO",
+      "exibir": "Ensaio",
+      "dica": "Treino antes de gravar"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 8,
+      "col": 1,
+      "resposta": "MINNIE",
+      "exibir": "Minnie",
+      "dica": "Namorada do Mickey"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 9,
+      "col": 8,
+      "resposta": "BELA",
+      "exibir": "Bela",
+      "dica": "Moça apaixonada pela Fera"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 10,
+      "col": 1,
+      "resposta": "YODA",
+      "exibir": "Yoda",
+      "dica": "Mestre verde e baixinho de \"Star Wars\""
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 10,
+      "col": 6,
+      "resposta": "PRETO",
+      "exibir": "Preto",
+      "dica": "Cor do cinema antigo, junto com o branco"
+    },
+    {
+      "num": 15,
+      "dir": "H",
+      "lin": 12,
+      "col": 0,
+      "resposta": "OTELO",
+      "exibir": "Otelo",
+      "dica": "Grande, ator das chanchadas"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-06T10:50:29.939Z"
+}

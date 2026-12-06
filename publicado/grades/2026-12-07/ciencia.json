@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-07-ciencia",
+  "origem": "diaria",
+  "data": "2026-12-07",
+  "tema": "ciencia",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 3,
+      "resposta": "ELETRON",
+      "exibir": "Elétron",
+      "dica": "Partícula de carga negativa"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 6,
+      "resposta": "TAXONOMIA",
+      "exibir": "Taxonomia",
+      "dica": "Ciência da classificação"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 9,
+      "resposta": "NOBEL",
+      "exibir": "Nobel",
+      "dica": "Prêmio mais importante da ciência"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 2,
+      "resposta": "MOTOR",
+      "exibir": "Motor",
+      "dica": "Máquina que produz movimento"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 3,
+      "col": 2,
+      "resposta": "TIREOIDE",
+      "exibir": "Tireoide",
+      "dica": "Glândula do pescoço"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 3,
+      "col": 4,
+      "resposta": "RAIZ",
+      "exibir": "Raiz",
+      "dica": "Parte da planta que fixa e absorve água"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 5,
+      "col": 0,
+      "resposta": "CARNIVORO",
+      "exibir": "Carnívoro",
+      "dica": "Animal que come carne"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 5,
+      "col": 0,
+      "resposta": "CALORIA",
+      "exibir": "Caloria",
+      "dica": "Unidade de energia dos alimentos"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 6,
+      "col": 9,
+      "resposta": "PLACA",
+      "exibir": "Placa",
+      "dica": "Pedaço móvel da crosta terrestre"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 7,
+      "col": 3,
+      "resposta": "POMADA",
+      "exibir": "Pomada",
+      "dica": "Remédio de passar na pele"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 8,
+      "col": 2,
+      "resposta": "MONTANHA",
+      "exibir": "Montanha",
+      "dica": "Grande elevação do relevo"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 10,
+      "col": 6,
+      "resposta": "LAVA",
+      "exibir": "Lava",
+      "dica": "Rocha derretida que escorre do vulcão"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 10,
+      "col": 7,
+      "resposta": "AVE",
+      "exibir": "Ave",
+      "dica": "Animal de penas"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 11,
+      "col": 0,
+      "resposta": "ACIDEZ",
+      "exibir": "Acidez",
+      "dica": "Quanto um meio é ácido"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 6,
+      "resposta": "PEIXE",
+      "exibir": "Peixe",
+      "dica": "Animal de brânquias"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-06T10:50:30.538Z"
+}

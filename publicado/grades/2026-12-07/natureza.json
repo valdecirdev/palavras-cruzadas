@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-07-natureza",
+  "origem": "diaria",
+  "data": "2026-12-07",
+  "tema": "natureza",
+  "linhas": 13,
+  "colunas": 10,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 4,
+      "resposta": "CABRA",
+      "exibir": "Cabra",
+      "dica": "Animal que dá leite e sobe pedras"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 9,
+      "resposta": "VARA",
+      "exibir": "Vara",
+      "dica": "Haste de pescar"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 1,
+      "col": 1,
+      "resposta": "CANA",
+      "exibir": "Cana",
+      "dica": "Planta do açúcar"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 2,
+      "resposta": "ARANHA",
+      "exibir": "Aranha",
+      "dica": "Tece teias"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 2,
+      "col": 0,
+      "resposta": "POMAR",
+      "exibir": "Pomar",
+      "dica": "Plantação de árvores frutíferas"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 2,
+      "col": 4,
+      "resposta": "BROTAR",
+      "exibir": "Brotar",
+      "dica": "Nascer da terra"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 2,
+      "col": 7,
+      "resposta": "TERMITA",
+      "exibir": "Térmita",
+      "dica": "Inseto que constrói cupinzeiros"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 4,
+      "col": 0,
+      "resposta": "MANDACARU",
+      "exibir": "Mandacaru",
+      "dica": "Cacto que floresce no sertão"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 4,
+      "col": 5,
+      "resposta": "CERVO",
+      "exibir": "Cervo",
+      "dica": "Animal de chifres ramificados"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 6,
+      "col": 4,
+      "resposta": "ARGILA",
+      "exibir": "Argila",
+      "dica": "Terra de fazer vasos"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 7,
+      "col": 1,
+      "resposta": "FLOR",
+      "exibir": "Flor",
+      "dica": "Parte colorida que vira fruto"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 8,
+      "col": 0,
+      "resposta": "FLAMBOYANT",
+      "exibir": "Flamboyant",
+      "dica": "Árvore de flores vermelhas"
+    },
+    {
+      "num": 13,
+      "dir": "V",
+      "lin": 8,
+      "col": 9,
+      "resposta": "TRUTA",
+      "exibir": "Truta",
+      "dica": "Peixe de água fria"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 10,
+      "col": 1,
+      "resposta": "ROCA",
+      "exibir": "Roça",
+      "dica": "Plantação no campo"
+    },
+    {
+      "num": 15,
+      "dir": "H",
+      "lin": 12,
+      "col": 4,
+      "resposta": "PETALA",
+      "exibir": "Pétala",
+      "dica": "Parte colorida da flor"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-06T10:50:29.786Z"
+}

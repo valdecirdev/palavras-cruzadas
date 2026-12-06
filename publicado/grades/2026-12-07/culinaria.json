@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-07-culinaria",
+  "origem": "diaria",
+  "data": "2026-12-07",
+  "tema": "culinaria",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 1,
+      "resposta": "DENDE",
+      "exibir": "Dendê",
+      "dica": "Óleo de palma baiano"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 5,
+      "resposta": "LIMA",
+      "exibir": "Lima",
+      "dica": "Cítrico verde e pequeno"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 7,
+      "resposta": "FEIRA",
+      "exibir": "Feira",
+      "dica": "Mercado de barracas e frutas"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 0,
+      "col": 9,
+      "resposta": "TROPEIRO",
+      "exibir": "Tropeiro",
+      "dica": "Feijão com farinha, ovos e torresmo"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 1,
+      "col": 4,
+      "resposta": "LIXEIRA",
+      "exibir": "Lixeira",
+      "dica": "Recipiente do lixo"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 3,
+      "col": 1,
+      "resposta": "DIETA",
+      "exibir": "Dieta",
+      "dica": "Controle do que se come"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 3,
+      "col": 3,
+      "resposta": "EMBALAGEM",
+      "exibir": "Embalagem",
+      "dica": "Envoltório do produto"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 4,
+      "col": 6,
+      "resposta": "MATE",
+      "exibir": "Mate",
+      "dica": "Chá gelado da praia"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 4,
+      "col": 6,
+      "resposta": "MERCEARIA",
+      "exibir": "Mercearia",
+      "dica": "Pequeno comércio de mantimentos"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 5,
+      "col": 0,
+      "resposta": "CAMU",
+      "exibir": "Camu",
+      "dica": "Fruta amazônica rica em vitamina C"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 6,
+      "col": 0,
+      "resposta": "ALFAJOR",
+      "exibir": "Alfajor",
+      "dica": "Doce argentino de doce de leite"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 8,
+      "col": 10,
+      "resposta": "OLIVA",
+      "exibir": "Oliva",
+      "dica": "Fruta do azeite"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 9,
+      "col": 1,
+      "resposta": "DOCE",
+      "exibir": "Doce",
+      "dica": "Sabor oposto ao salgado"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 9,
+      "col": 3,
+      "resposta": "GIRASSOL",
+      "exibir": "Girassol",
+      "dica": "Óleo claro de sementes amarelas"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 11,
+      "col": 1,
+      "resposta": "CAMOMILA",
+      "exibir": "Camomila",
+      "dica": "Chá calmante de flor"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-06T10:50:30.135Z"
+}

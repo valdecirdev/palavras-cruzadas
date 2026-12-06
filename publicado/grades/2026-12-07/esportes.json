@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-07-esportes",
+  "origem": "diaria",
+  "data": "2026-12-07",
+  "tema": "esportes",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 0,
+      "resposta": "AQUECIMENTO",
+      "exibir": "Aquecimento",
+      "dica": "Preparação antes da partida"
+    },
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 0,
+      "resposta": "ATLETISMO",
+      "exibir": "Atletismo",
+      "dica": "Conjunto de corridas, saltos e lançamentos"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 4,
+      "resposta": "CENI",
+      "exibir": "Ceni",
+      "dica": "Goleiro que marcou mais de cem gols"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 2,
+      "col": 2,
+      "resposta": "ACRESCIMO",
+      "exibir": "Acréscimo",
+      "dica": "Minutos extras dados pelo árbitro"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 2,
+      "col": 8,
+      "resposta": "BANANA",
+      "exibir": "Banana",
+      "dica": "Fruta de energia do atleta"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 2,
+      "col": 10,
+      "resposta": "RODRYGO",
+      "exibir": "Rodrygo",
+      "dica": "Atacante brasileiro do Real"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 3,
+      "col": 2,
+      "resposta": "CRISTIANO",
+      "exibir": "Cristiano",
+      "dica": "Ronaldo, o CR7"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 5,
+      "col": 4,
+      "resposta": "BARRA",
+      "exibir": "Barra",
+      "dica": "Instrumento do exercício de puxar o corpo"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 5,
+      "col": 4,
+      "resposta": "BARREIRA",
+      "exibir": "Barreira",
+      "dica": "Obstáculo das provas de corrida"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 5,
+      "col": 6,
+      "resposta": "RAIA",
+      "exibir": "Raia",
+      "dica": "Corredor da piscina"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 7,
+      "col": 2,
+      "resposta": "CORRIDA",
+      "exibir": "Corrida",
+      "dica": "Prova de velocidade a pé"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 9,
+      "col": 7,
+      "resposta": "ALVO",
+      "exibir": "Alvo",
+      "dica": "Mira do arqueiro"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 9,
+      "col": 9,
+      "resposta": "ONDA",
+      "exibir": "Onda",
+      "dica": "Terreno do surfista"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 10,
+      "col": 1,
+      "resposta": "PODIO",
+      "exibir": "Pódio",
+      "dica": "Lugar dos três primeiros"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 12,
+      "col": 4,
+      "resposta": "ARGOLAS",
+      "exibir": "Argolas",
+      "dica": "Aparelho da ginástica masculina"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-06T10:50:30.359Z"
+}
