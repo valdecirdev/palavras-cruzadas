@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-08-cinema",
+  "origem": "diaria",
+  "data": "2026-12-08",
+  "tema": "cinema",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 1,
+      "resposta": "EPISODIO",
+      "exibir": "Episódio",
+      "dica": "Capítulo de uma série"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 8,
+      "resposta": "AGENTE",
+      "exibir": "Agente",
+      "dica": "Espião 007"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 1,
+      "col": 1,
+      "resposta": "PERSONAGEM",
+      "exibir": "Personagem",
+      "dica": "Papel interpretado pelo ator"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 4,
+      "resposta": "SCARLETT",
+      "exibir": "Scarlett",
+      "dica": "Heroína sulista de \"E o Vento Levou\""
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 1,
+      "col": 10,
+      "resposta": "MAQUIAGEM",
+      "exibir": "Maquiagem",
+      "dica": "Pintura que transforma o rosto do artista"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 3,
+      "col": 3,
+      "resposta": "WATSON",
+      "exibir": "Watson",
+      "dica": "Amigo e ajudante de Sherlock"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 5,
+      "col": 7,
+      "resposta": "JEDI",
+      "exibir": "Jedi",
+      "dica": "Cavaleiro com sabre de luz"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 6,
+      "col": 0,
+      "resposta": "VIAGEM",
+      "exibir": "Viagem",
+      "dica": "Jornada dos filmes de estrada"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 7,
+      "col": 6,
+      "resposta": "MARIO",
+      "exibir": "Mario",
+      "dica": "Encanamento animado do videogame"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 7,
+      "col": 8,
+      "resposta": "RAINHA",
+      "exibir": "Rainha",
+      "dica": "Soberana de coroa e manto"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 8,
+      "col": 2,
+      "resposta": "ESTRADA",
+      "exibir": "Estrada",
+      "dica": "Cenário dos filmes de viagem"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 8,
+      "col": 3,
+      "resposta": "SOUL",
+      "exibir": "Soul",
+      "dica": "Animação sobre a alma e o jazz"
+    },
+    {
+      "num": 13,
+      "dir": "V",
+      "lin": 9,
+      "col": 1,
+      "resposta": "FALA",
+      "exibir": "Fala",
+      "dica": "O que o ator diz"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 10,
+      "col": 0,
+      "resposta": "SAMURAI",
+      "exibir": "Samurai",
+      "dica": "Guerreiro japonês de espada"
+    },
+    {
+      "num": 15,
+      "dir": "H",
+      "lin": 12,
+      "col": 7,
+      "resposta": "SACI",
+      "exibir": "Saci",
+      "dica": "Moleque de uma perna só do folclore"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-07T12:02:15.451Z"
+}

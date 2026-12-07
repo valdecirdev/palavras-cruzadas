@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-08-culinaria",
+  "origem": "diaria",
+  "data": "2026-12-08",
+  "tema": "culinaria",
+  "linhas": 13,
+  "colunas": 10,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 6,
+      "resposta": "GOMA",
+      "exibir": "Goma",
+      "dica": "Polvilho hidratado da tapioca"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 7,
+      "resposta": "ORGANICO",
+      "exibir": "Orgânico",
+      "dica": "Cultivado sem agrotóxico"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 9,
+      "resposta": "AVENTAL",
+      "exibir": "Avental",
+      "dica": "Veste que protege o cozinheiro"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 1,
+      "col": 1,
+      "resposta": "LIMAO",
+      "exibir": "Limão",
+      "dica": "Fruta ácida da caipirinha"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 1,
+      "resposta": "LOKUM",
+      "exibir": "Lokum",
+      "dica": "Doce turco gelatinoso"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 1,
+      "col": 4,
+      "resposta": "ABACAXI",
+      "exibir": "Abacaxi",
+      "dica": "Fruta de coroa espinhosa"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 3,
+      "col": 3,
+      "resposta": "CALDA",
+      "exibir": "Calda",
+      "dica": "Líquido doce que cobre sobremesas"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 5,
+      "col": 1,
+      "resposta": "MAMADEIRA",
+      "exibir": "Mamadeira",
+      "dica": "Garrafinha do bebê"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 5,
+      "col": 2,
+      "resposta": "AMASSAR",
+      "exibir": "Amassar",
+      "dica": "Esmagar um alimento"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 7,
+      "col": 0,
+      "resposta": "FRADINHO",
+      "exibir": "Fradinho",
+      "dica": "Feijão do acarajé"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 7,
+      "col": 0,
+      "resposta": "FARELO",
+      "exibir": "Farelo",
+      "dica": "Resto de biscoito"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 9,
+      "col": 4,
+      "resposta": "SAKE",
+      "exibir": "Sakê",
+      "dica": "Bebida japonesa de arroz"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 9,
+      "col": 7,
+      "resposta": "LATA",
+      "exibir": "Lata",
+      "dica": "Embalagem de milho e ervilha"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 10,
+      "col": 2,
+      "resposta": "ACAFRAO",
+      "exibir": "Açafrão",
+      "dica": "Tempero amarelo e caro"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 12,
+      "col": 4,
+      "resposta": "EMPADA",
+      "exibir": "Empada",
+      "dica": "Salgadinho de massa quebradiça"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-07T12:02:15.681Z"
+}

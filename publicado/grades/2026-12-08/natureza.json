@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-08-natureza",
+  "origem": "diaria",
+  "data": "2026-12-08",
+  "tema": "natureza",
+  "linhas": 13,
+  "colunas": 10,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 1,
+      "resposta": "MANGUEIRA",
+      "exibir": "Mangueira",
+      "dica": "Árvore que dá manga"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 4,
+      "resposta": "GALHADA",
+      "exibir": "Galhada",
+      "dica": "Chifres ramificados do cervo"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 2,
+      "col": 0,
+      "resposta": "PIRILAMPO",
+      "exibir": "Pirilampo",
+      "dica": "Inseto que pisca luz no escuro"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 3,
+      "col": 9,
+      "resposta": "SOLO",
+      "exibir": "Solo",
+      "dica": "Camada superficial da Terra"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 4,
+      "col": 0,
+      "resposta": "FLORA",
+      "exibir": "Flora",
+      "dica": "Conjunto das plantas de uma região"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 4,
+      "col": 7,
+      "resposta": "VOO",
+      "exibir": "Voo",
+      "dica": "Deslocamento pelo ar"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 6,
+      "col": 1,
+      "resposta": "EUCALIPTO",
+      "exibir": "Eucalipto",
+      "dica": "Árvore alta de folhas aromáticas"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 6,
+      "col": 1,
+      "resposta": "ENXADA",
+      "exibir": "Enxada",
+      "dica": "Ferramenta de capinar"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 6,
+      "col": 3,
+      "resposta": "CAGADO",
+      "exibir": "Cágado",
+      "dica": "Tartaruga de água doce"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 6,
+      "col": 6,
+      "resposta": "ICEBERG",
+      "exibir": "Iceberg",
+      "dica": "Bloco de gelo flutuante"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 6,
+      "col": 8,
+      "resposta": "TANGARA",
+      "exibir": "Tangará",
+      "dica": "Ave de dança de acasalamento"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 9,
+      "col": 0,
+      "resposta": "PATA",
+      "exibir": "Pata",
+      "dica": "Pé do animal"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 10,
+      "col": 5,
+      "resposta": "SECA",
+      "exibir": "Seca",
+      "dica": "Período sem chuva"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 11,
+      "col": 0,
+      "resposta": "MATO",
+      "exibir": "Mato",
+      "dica": "Vegetação rasteira e espessa"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 5,
+      "resposta": "EGUA",
+      "exibir": "Égua",
+      "dica": "Fêmea do cavalo"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-07T12:02:15.240Z"
+}

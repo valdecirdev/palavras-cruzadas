@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-08-ciencia",
+  "origem": "diaria",
+  "data": "2026-12-08",
+  "tema": "ciencia",
+  "linhas": 13,
+  "colunas": 10,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 2,
+      "resposta": "FRACAO",
+      "exibir": "Fração",
+      "dica": "Parte de um inteiro"
+    },
+    {
+      "num": 2,
+      "dir": "H",
+      "lin": 0,
+      "col": 5,
+      "resposta": "IRIS",
+      "exibir": "Íris",
+      "dica": "Parte colorida do olho"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 8,
+      "resposta": "SECA",
+      "exibir": "Seca",
+      "dica": "Falta prolongada de chuva"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 4,
+      "resposta": "MARTE",
+      "exibir": "Marte",
+      "dica": "Planeta vermelho"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 2,
+      "col": 0,
+      "resposta": "BIODIESEL",
+      "exibir": "Biodiesel",
+      "dica": "Combustível de origem vegetal"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 2,
+      "col": 2,
+      "resposta": "ALAVANCA",
+      "exibir": "Alavanca",
+      "dica": "Máquina simples de apoio e braço"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 2,
+      "col": 6,
+      "resposta": "ALGEBRA",
+      "exibir": "Álgebra",
+      "dica": "Ramo da matemática com letras"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 4,
+      "col": 9,
+      "resposta": "COMBUSTAO",
+      "exibir": "Combustão",
+      "dica": "Queima com oxigênio"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 5,
+      "col": 0,
+      "resposta": "DRONE",
+      "exibir": "Drone",
+      "dica": "Aeronave sem piloto"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 5,
+      "col": 6,
+      "resposta": "EIXO",
+      "exibir": "Eixo",
+      "dica": "Linha imaginária da rotação"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 7,
+      "col": 0,
+      "resposta": "EQUADOR",
+      "exibir": "Equador",
+      "dica": "Linha que divide a Terra em hemisférios"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 7,
+      "col": 3,
+      "resposta": "AGULHA",
+      "exibir": "Agulha",
+      "dica": "Ponta da seringa"
+    },
+    {
+      "num": 13,
+      "dir": "V",
+      "lin": 9,
+      "col": 7,
+      "resposta": "VALE",
+      "exibir": "Vale",
+      "dica": "Depressão entre montanhas"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 10,
+      "col": 2,
+      "resposta": "PLANTA",
+      "exibir": "Planta",
+      "dica": "Ser vivo que faz fotossíntese"
+    },
+    {
+      "num": 15,
+      "dir": "H",
+      "lin": 12,
+      "col": 2,
+      "resposta": "MAMIFERO",
+      "exibir": "Mamífero",
+      "dica": "Animal que amamenta"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-07T12:02:16.194Z"
+}

@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-08-esportes",
+  "origem": "diaria",
+  "data": "2026-12-08",
+  "tema": "esportes",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 2,
+      "resposta": "DEFESA",
+      "exibir": "Defesa",
+      "dica": "Setor do time que protege o gol"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 3,
+      "resposta": "ESPANHA",
+      "exibir": "Espanha",
+      "dica": "Campeã mundial em 2010"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 2,
+      "col": 1,
+      "resposta": "FABI",
+      "exibir": "Fabi",
+      "dica": "Libero brasileira do vôlei"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 2,
+      "col": 5,
+      "resposta": "PASSE",
+      "exibir": "Passe",
+      "dica": "Entrega da bola ao companheiro"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 2,
+      "col": 7,
+      "resposta": "TATICA",
+      "exibir": "Tática",
+      "dica": "Estratégia do técnico"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 2,
+      "col": 9,
+      "resposta": "COLETIVO",
+      "exibir": "Coletivo",
+      "dica": "Treino dividido em dois times"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 3,
+      "col": 0,
+      "resposta": "MARACANAZO",
+      "exibir": "Maracanazo",
+      "dica": "Derrota brasileira na final de 1950"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 6,
+      "col": 0,
+      "resposta": "CHORO",
+      "exibir": "Choro",
+      "dica": "Reação de emoção após a derrota ou a vitória"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 6,
+      "col": 2,
+      "resposta": "MARE",
+      "exibir": "Maré",
+      "dica": "Variação do nível do mar"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 6,
+      "col": 2,
+      "resposta": "MAIO",
+      "exibir": "Maiô",
+      "dica": "Roupa de natação feminina"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 8,
+      "col": 0,
+      "resposta": "ONIBUS",
+      "exibir": "Ônibus",
+      "dica": "Transporta a delegação"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 8,
+      "col": 5,
+      "resposta": "SOLO",
+      "exibir": "Solo",
+      "dica": "Prova de coreografia da ginástica"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 9,
+      "col": 5,
+      "resposta": "OCULOS",
+      "exibir": "Óculos",
+      "dica": "Protegem os olhos na piscina"
+    },
+    {
+      "num": 13,
+      "dir": "V",
+      "lin": 9,
+      "col": 8,
+      "resposta": "LACO",
+      "exibir": "Laço",
+      "dica": "Instrumento do vaqueiro"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 11,
+      "col": 4,
+      "resposta": "GOLACO",
+      "exibir": "Golaço",
+      "dica": "Gol espetacular"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-07T12:02:15.949Z"
+}
