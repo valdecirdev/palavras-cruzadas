@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-09-esportes",
+  "origem": "diaria",
+  "data": "2026-12-09",
+  "tema": "esportes",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 3,
+      "resposta": "TORRE",
+      "exibir": "Torre",
+      "dica": "Peça que anda em linha reta"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 5,
+      "resposta": "VARZEA",
+      "exibir": "Várzea",
+      "dica": "Futebol amador"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 1,
+      "col": 2,
+      "resposta": "JOGADOR",
+      "exibir": "Jogador",
+      "dica": "Quem joga uma partida"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 2,
+      "col": 9,
+      "resposta": "VAGA",
+      "exibir": "Vaga",
+      "dica": "Lugar na próxima fase"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 3,
+      "col": 2,
+      "resposta": "CRUZAR",
+      "exibir": "Cruzar",
+      "dica": "Levantar a bola na área"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 5,
+      "col": 4,
+      "resposta": "CAIBRA",
+      "exibir": "Cãibra",
+      "dica": "Contração dolorosa do músculo"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 5,
+      "col": 8,
+      "resposta": "RETRANCA",
+      "exibir": "Retranca",
+      "dica": "Defesa exagerada"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 7,
+      "col": 0,
+      "resposta": "PATINS",
+      "exibir": "Patins",
+      "dica": "Calçado com rodinhas"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 7,
+      "col": 10,
+      "resposta": "PORTAO",
+      "exibir": "Portão",
+      "dica": "Entrada do estádio"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 8,
+      "col": 4,
+      "resposta": "PEITO",
+      "exibir": "Peito",
+      "dica": "Nado do sapinho"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 8,
+      "col": 6,
+      "resposta": "TURNO",
+      "exibir": "Turno",
+      "dica": "Primeira ou segunda metade do campeonato"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 9,
+      "col": 2,
+      "resposta": "VARA",
+      "exibir": "Vara",
+      "dica": "Instrumento do salto de altura máxima"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 10,
+      "col": 2,
+      "resposta": "ALISSON",
+      "exibir": "Alisson",
+      "dica": "Goleiro brasileiro do Liverpool"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 0,
+      "resposta": "SLALOM",
+      "exibir": "Slalom",
+      "dica": "Esqui em zigue-zague"
+    },
+    {
+      "num": 15,
+      "dir": "H",
+      "lin": 12,
+      "col": 7,
+      "resposta": "NADO",
+      "exibir": "Nado",
+      "dica": "Estilo de natação"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-08T13:40:16.257Z"
+}

@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-09-ciencia",
+  "origem": "diaria",
+  "data": "2026-12-09",
+  "tema": "ciencia",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 0,
+      "resposta": "CHUMBO",
+      "exibir": "Chumbo",
+      "dica": "Metal pesado e tóxico"
+    },
+    {
+      "num": 2,
+      "dir": "H",
+      "lin": 0,
+      "col": 3,
+      "resposta": "EVAPORAR",
+      "exibir": "Evaporar",
+      "dica": "Passar de líquido a gás"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 4,
+      "resposta": "VISAO",
+      "exibir": "Visão",
+      "dica": "Sentido dos olhos"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 2,
+      "resposta": "GERADOR",
+      "exibir": "Gerador",
+      "dica": "Produz eletricidade"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 3,
+      "col": 0,
+      "resposta": "MARCAPASSO",
+      "exibir": "Marcapasso",
+      "dica": "Aparelho que regula o coração"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 3,
+      "col": 8,
+      "resposta": "SOCIOLOGIA",
+      "exibir": "Sociologia",
+      "dica": "Estudo da sociedade"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 4,
+      "col": 10,
+      "resposta": "FOLHA",
+      "exibir": "Folha",
+      "dica": "Faz a fotossíntese"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 5,
+      "col": 5,
+      "resposta": "EMOCAO",
+      "exibir": "Emoção",
+      "dica": "Reação como alegria ou medo"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 7,
+      "col": 0,
+      "resposta": "HERBIVORO",
+      "exibir": "Herbívoro",
+      "dica": "Animal que come plantas"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 7,
+      "col": 1,
+      "resposta": "ESFERA",
+      "exibir": "Esfera",
+      "dica": "Sólido redondo"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 7,
+      "col": 3,
+      "resposta": "BACO",
+      "exibir": "Baço",
+      "dica": "Órgão que filtra o sangue"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 9,
+      "col": 3,
+      "resposta": "CARVAO",
+      "exibir": "Carvão",
+      "dica": "Combustível mineral negro"
+    },
+    {
+      "num": 13,
+      "dir": "V",
+      "lin": 9,
+      "col": 5,
+      "resposta": "RUBI",
+      "exibir": "Rubi",
+      "dica": "Pedra preciosa vermelha"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 10,
+      "col": 0,
+      "resposta": "PESO",
+      "exibir": "Peso",
+      "dica": "Força que a gravidade exerce"
+    },
+    {
+      "num": 15,
+      "dir": "H",
+      "lin": 12,
+      "col": 3,
+      "resposta": "CRISTAL",
+      "exibir": "Cristal",
+      "dica": "Sólido de átomos ordenados"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-08T13:40:16.541Z"
+}

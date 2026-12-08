@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-09-cinema",
+  "origem": "diaria",
+  "data": "2026-12-09",
+  "tema": "cinema",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 5,
+      "resposta": "GORILA",
+      "exibir": "Gorila",
+      "dica": "Grande macaco de \"King Kong\""
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 7,
+      "resposta": "TANQUE",
+      "exibir": "Tanque",
+      "dica": "Veículo blindado da guerra"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 9,
+      "resposta": "BALOO",
+      "exibir": "Baloo",
+      "dica": "Urso bonachão de \"Mogli\""
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 2,
+      "resposta": "PODER",
+      "exibir": "Poder",
+      "dica": "O que torna o herói único"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 1,
+      "col": 4,
+      "resposta": "LOCACAO",
+      "exibir": "Locação",
+      "dica": "Lugar real escolhido para filmar"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 3,
+      "col": 2,
+      "resposta": "DIDI",
+      "exibir": "Didi",
+      "dica": "Trapalhão de gravata"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 5,
+      "col": 0,
+      "resposta": "CARRUAGEM",
+      "exibir": "Carruagem",
+      "dica": "Veículo antigo de cavalos"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 5,
+      "col": 0,
+      "resposta": "COPIA",
+      "exibir": "Cópia",
+      "dica": "Reprodução do filme"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 5,
+      "col": 6,
+      "resposta": "GENIAL",
+      "exibir": "Genial",
+      "dica": "Palavra para elogiar um filme"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 5,
+      "col": 8,
+      "resposta": "MAGALI",
+      "exibir": "Magali",
+      "dica": "Menina que adora melancia"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 7,
+      "col": 3,
+      "resposta": "QUADRO",
+      "exibir": "Quadro",
+      "dica": "Imagem estática na tela"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 8,
+      "col": 5,
+      "resposta": "FILA",
+      "exibir": "Fila",
+      "dica": "Espera na bilheteria"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 9,
+      "col": 0,
+      "resposta": "AVIAO",
+      "exibir": "Avião",
+      "dica": "Cena de combate aéreo"
+    },
+    {
+      "num": 13,
+      "dir": "V",
+      "lin": 9,
+      "col": 1,
+      "resposta": "VILA",
+      "exibir": "Vilã",
+      "dica": "Mulher má da trama"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 10,
+      "col": 6,
+      "resposta": "LOIS",
+      "exibir": "Lois",
+      "dica": "Lane, repórter amada de Clark"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-08T13:40:15.624Z"
+}

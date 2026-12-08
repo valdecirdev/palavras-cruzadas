@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-09-natureza",
+  "origem": "diaria",
+  "data": "2026-12-09",
+  "tema": "natureza",
+  "linhas": 13,
+  "colunas": 10,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 2,
+      "resposta": "GANSO",
+      "exibir": "Ganso",
+      "dica": "Ave de lagos que grasna"
+    },
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 2,
+      "resposta": "GORILA",
+      "exibir": "Gorila",
+      "dica": "Primata gigante da África"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 6,
+      "resposta": "OASIS",
+      "exibir": "Oásis",
+      "dica": "Ponto de água no deserto"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 8,
+      "resposta": "MANADA",
+      "exibir": "Manada",
+      "dica": "Grupo de elefantes ou búfalos"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 2,
+      "col": 0,
+      "resposta": "HORTENSIA",
+      "exibir": "Hortênsia",
+      "dica": "Arbusto de flores em bolas"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 2,
+      "col": 0,
+      "resposta": "HERBIVORO",
+      "exibir": "Herbívoro",
+      "dica": "Animal que come plantas"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 2,
+      "col": 4,
+      "resposta": "ESTRELAS",
+      "exibir": "Estrelas",
+      "dica": "Pontos brilhantes da noite"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 4,
+      "col": 2,
+      "resposta": "LOTUS",
+      "exibir": "Lótus",
+      "dica": "Flor sagrada que nasce na água"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 6,
+      "col": 7,
+      "resposta": "MAR",
+      "exibir": "Mar",
+      "dica": "Imensa massa de água salgada"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 7,
+      "col": 6,
+      "resposta": "HARPIA",
+      "exibir": "Harpia",
+      "dica": "Maior águia brasileira"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 8,
+      "col": 3,
+      "resposta": "CARACOL",
+      "exibir": "Caracol",
+      "dica": "Molusco que carrega a casa nas costas"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 8,
+      "col": 9,
+      "resposta": "LHAMA",
+      "exibir": "Lhama",
+      "dica": "Animal andino de lã"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 10,
+      "col": 0,
+      "resposta": "ONDA",
+      "exibir": "Onda",
+      "dica": "Movimento do mar"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 10,
+      "col": 6,
+      "resposta": "PUMA",
+      "exibir": "Puma",
+      "dica": "Felino das Américas"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 12,
+      "col": 2,
+      "resposta": "BORRACHA",
+      "exibir": "Borracha",
+      "dica": "Produto da seringueira"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-08T13:40:15.359Z"
+}

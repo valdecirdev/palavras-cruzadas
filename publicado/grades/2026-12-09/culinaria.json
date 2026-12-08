@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-09-culinaria",
+  "origem": "diaria",
+  "data": "2026-12-09",
+  "tema": "culinaria",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 5,
+      "resposta": "CARVAO",
+      "exibir": "Carvão",
+      "dica": "Combustível da churrasqueira"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 10,
+      "resposta": "OSSO",
+      "exibir": "Osso",
+      "dica": "Parte dura da carne"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 2,
+      "col": 4,
+      "resposta": "GOMO",
+      "exibir": "Gomo",
+      "dica": "Parte da laranja"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 2,
+      "col": 7,
+      "resposta": "RICOTA",
+      "exibir": "Ricota",
+      "dica": "Queijo fresco e macio"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 3,
+      "col": 1,
+      "resposta": "FIGADO",
+      "exibir": "Fígado",
+      "dica": "Víscera escura, de acebolado"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 3,
+      "col": 3,
+      "resposta": "LOMBINHO",
+      "exibir": "Lombinho",
+      "dica": "Corte de porco macio"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 5,
+      "col": 3,
+      "resposta": "BOMBONS",
+      "exibir": "Bombons",
+      "dica": "Chocolates individuais"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 5,
+      "col": 5,
+      "resposta": "MOUSSAKA",
+      "exibir": "Moussaka",
+      "dica": "Prato grego de berinjela e carne"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 7,
+      "col": 3,
+      "resposta": "GOULASH",
+      "exibir": "Goulash",
+      "dica": "Cozido húngaro de carne e páprica"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 7,
+      "col": 3,
+      "resposta": "GELO",
+      "exibir": "Gelo",
+      "dica": "Cubos para resfriar a bebida"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 8,
+      "col": 0,
+      "resposta": "POTE",
+      "exibir": "Pote",
+      "dica": "Recipiente com tampa"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 8,
+      "col": 0,
+      "resposta": "PURE",
+      "exibir": "Purê",
+      "dica": "Batata amassada cremosa"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 9,
+      "col": 7,
+      "resposta": "TALO",
+      "exibir": "Talo",
+      "dica": "Haste de legumes"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 10,
+      "col": 2,
+      "resposta": "CORACAO",
+      "exibir": "Coração",
+      "dica": "Espetinho de churrasco de galinha"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 12,
+      "col": 1,
+      "resposta": "OREGANO",
+      "exibir": "Orégano",
+      "dica": "Erva que enfeita a pizza"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-08T13:40:15.919Z"
+}
