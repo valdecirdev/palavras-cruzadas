@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-10-natureza",
+  "origem": "diaria",
+  "data": "2026-12-10",
+  "tema": "natureza",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 0,
+      "resposta": "RECIFE",
+      "exibir": "Recife",
+      "dica": "Barreira de rochas ou corais no mar"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 8,
+      "resposta": "DUNA",
+      "exibir": "Duna",
+      "dica": "Montinho de areia formado pelo vento"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 2,
+      "resposta": "GRALHA",
+      "exibir": "Gralha",
+      "dica": "Ave de grasnar alto"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 6,
+      "resposta": "BALEIA",
+      "exibir": "Baleia",
+      "dica": "Maior animal do planeta"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 1,
+      "col": 10,
+      "resposta": "CAATINGA",
+      "exibir": "Caatinga",
+      "dica": "Bioma do sertão nordestino"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 2,
+      "col": 5,
+      "resposta": "RAINHA",
+      "exibir": "Rainha",
+      "dica": "Líder da colmeia"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 3,
+      "col": 4,
+      "resposta": "BODE",
+      "exibir": "Bode",
+      "dica": "Macho da cabra"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 4,
+      "col": 0,
+      "resposta": "FILHOTE",
+      "exibir": "Filhote",
+      "dica": "Animal recém-nascido"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 5,
+      "col": 8,
+      "resposta": "PANTERA",
+      "exibir": "Pantera",
+      "dica": "Felino negro"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 6,
+      "col": 1,
+      "resposta": "CADEIA",
+      "exibir": "Cadeia",
+      "dica": "Alimentar, quem come quem"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 6,
+      "col": 1,
+      "resposta": "CANARIO",
+      "exibir": "Canário",
+      "dica": "Ave de canto amarela"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 8,
+      "col": 4,
+      "resposta": "CANTO",
+      "exibir": "Canto",
+      "dica": "Som melodioso do pássaro"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 9,
+      "col": 0,
+      "resposta": "CACHALOTE",
+      "exibir": "Cachalote",
+      "dica": "Baleia de cabeça enorme"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 11,
+      "col": 4,
+      "resposta": "TORNADO",
+      "exibir": "Tornado",
+      "dica": "Redemoinho que destrói"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 0,
+      "resposta": "CORVO",
+      "exibir": "Corvo",
+      "dica": "Ave negra e inteligente"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-09T15:27:08.421Z"
+}

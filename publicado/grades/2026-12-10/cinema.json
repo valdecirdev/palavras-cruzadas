@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-10-cinema",
+  "origem": "diaria",
+  "data": "2026-12-10",
+  "tema": "cinema",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 0,
+      "resposta": "GABLE",
+      "exibir": "Gable",
+      "dica": "Clark, o Rhett de \"E o Vento Levou\""
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 3,
+      "resposta": "NOVELA",
+      "exibir": "Novela",
+      "dica": "Folhetim da televisão"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 9,
+      "resposta": "COLORIDO",
+      "exibir": "Colorido",
+      "dica": "Oposto ao filme em preto e branco"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 1,
+      "col": 2,
+      "resposta": "KONG",
+      "exibir": "Kong",
+      "dica": "Gorila gigante do Empire State"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 1,
+      "col": 7,
+      "resposta": "THOR",
+      "exibir": "Thor",
+      "dica": "Deus do trovão, de martelo"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 2,
+      "col": 6,
+      "resposta": "PACINO",
+      "exibir": "Pacino",
+      "dica": "Al, o Michael Corleone"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 3,
+      "col": 0,
+      "resposta": "LICENCA",
+      "exibir": "Licença",
+      "dica": "Para matar, no lema de 007"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 4,
+      "col": 6,
+      "resposta": "COFRE",
+      "exibir": "Cofre",
+      "dica": "Guarda o tesouro no filme de roubo"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 5,
+      "col": 2,
+      "resposta": "BAMBI",
+      "exibir": "Bambi",
+      "dica": "Cervo órfão da Disney"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 6,
+      "col": 1,
+      "resposta": "TATU",
+      "exibir": "Tatu",
+      "dica": "Bicho que dá nome ao Jeca"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 7,
+      "col": 0,
+      "resposta": "CAPITAO",
+      "exibir": "Capitão",
+      "dica": "América, de escudo estrelado"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 8,
+      "col": 8,
+      "resposta": "ZORRO",
+      "exibir": "Zorro",
+      "dica": "Justiceiro mascarado e espadachim"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 9,
+      "col": 0,
+      "resposta": "MUSICAL",
+      "exibir": "Musical",
+      "dica": "Filme em que se canta e dança"
+    },
+    {
+      "num": 14,
+      "dir": "V",
+      "lin": 9,
+      "col": 4,
+      "resposta": "CACA",
+      "exibir": "Caça",
+      "dica": "Avião de combate"
+    },
+    {
+      "num": 15,
+      "dir": "H",
+      "lin": 12,
+      "col": 3,
+      "resposta": "LADRAO",
+      "exibir": "Ladrão",
+      "dica": "Quem rouba no filme de assalto"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-09T15:27:08.634Z"
+}

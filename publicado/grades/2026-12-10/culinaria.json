@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-10-culinaria",
+  "origem": "diaria",
+  "data": "2026-12-10",
+  "tema": "culinaria",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 3,
+      "resposta": "PONTO",
+      "exibir": "Ponto",
+      "dica": "Grau de cozimento da carne"
+    },
+    {
+      "num": 2,
+      "dir": "H",
+      "lin": 1,
+      "col": 2,
+      "resposta": "FOCACCIA",
+      "exibir": "Focaccia",
+      "dica": "Pão italiano achatado e azeitado"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 9,
+      "resposta": "ATEMOIA",
+      "exibir": "Atemoia",
+      "dica": "Fruta de gomos e caroços pretos"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 3,
+      "col": 6,
+      "resposta": "TRIGO",
+      "exibir": "Trigo",
+      "dica": "Cereal que vira farinha de pão"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 4,
+      "col": 3,
+      "resposta": "OSTRA",
+      "exibir": "Ostra",
+      "dica": "Molusco servido cru com limão"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 6,
+      "col": 0,
+      "resposta": "BIFE",
+      "exibir": "Bife",
+      "dica": "Fatia de carne frita"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 6,
+      "col": 3,
+      "resposta": "GERGELIM",
+      "exibir": "Gergelim",
+      "dica": "Semente de pães e do tahine"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 6,
+      "col": 3,
+      "resposta": "GUARANA",
+      "exibir": "Guaraná",
+      "dica": "Refrigerante e fruta da Amazônia"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 8,
+      "col": 0,
+      "resposta": "FUBA",
+      "exibir": "Fubá",
+      "dica": "Farinha amarela de milho"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 8,
+      "col": 5,
+      "resposta": "LEITE",
+      "exibir": "Leite",
+      "dica": "Bebida branca das vacas"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 8,
+      "col": 8,
+      "resposta": "GLACE",
+      "exibir": "Glacê",
+      "dica": "Cobertura branca de açúcar"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 8,
+      "col": 10,
+      "resposta": "BRASA",
+      "exibir": "Brasa",
+      "dica": "Carvão aceso"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 10,
+      "col": 2,
+      "resposta": "GALINHADA",
+      "exibir": "Galinhada",
+      "dica": "Arroz com frango e açafrão"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 12,
+      "col": 0,
+      "resposta": "INHAME",
+      "exibir": "Inhame",
+      "dica": "Tubérculo marrom e cozido"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 7,
+      "resposta": "PERA",
+      "exibir": "Pera",
+      "dica": "Fruta de formato afunilado"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-09T15:27:08.878Z"
+}

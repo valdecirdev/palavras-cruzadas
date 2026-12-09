@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-10-ciencia",
+  "origem": "diaria",
+  "data": "2026-12-10",
+  "tema": "ciencia",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 0,
+      "resposta": "ENFERMEIRO",
+      "exibir": "Enfermeiro",
+      "dica": "Cuida dos pacientes"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 2,
+      "resposta": "FEMUR",
+      "exibir": "Fêmur",
+      "dica": "Maior osso do corpo"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 4,
+      "resposta": "RESFRIADO",
+      "exibir": "Resfriado",
+      "dica": "Doença leve de nariz entupido"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 2,
+      "col": 2,
+      "resposta": "MASSA",
+      "exibir": "Massa",
+      "dica": "Quantidade de matéria de um corpo"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 3,
+      "col": 8,
+      "resposta": "WIFI",
+      "exibir": "Wifi",
+      "dica": "Internet sem fio"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 4,
+      "col": 6,
+      "resposta": "VEIA",
+      "exibir": "Veia",
+      "dica": "Leva sangue de volta ao coração"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 6,
+      "col": 0,
+      "resposta": "DECIBEL",
+      "exibir": "Decibel",
+      "dica": "Unidade do volume do som"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 6,
+      "col": 3,
+      "resposta": "MATERIA",
+      "exibir": "Matéria",
+      "dica": "Tudo que ocupa espaço e tem massa"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 6,
+      "col": 7,
+      "resposta": "RNA",
+      "exibir": "RNA",
+      "dica": "Molécula que copia o DNA"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 7,
+      "col": 2,
+      "resposta": "ROBO",
+      "exibir": "Robô",
+      "dica": "Máquina programável"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 7,
+      "col": 10,
+      "resposta": "BOCEJO",
+      "exibir": "Bocejo",
+      "dica": "Abertura da boca de sono"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 8,
+      "col": 0,
+      "resposta": "CLOROPLASTO",
+      "exibir": "Cloroplasto",
+      "dica": "Parte da célula que faz fotossíntese"
+    },
+    {
+      "num": 13,
+      "dir": "V",
+      "lin": 8,
+      "col": 5,
+      "resposta": "PASTA",
+      "exibir": "Pasta",
+      "dica": "Organiza arquivos no computador"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 10,
+      "col": 5,
+      "resposta": "SANGUE",
+      "exibir": "Sangue",
+      "dica": "Líquido vermelho que circula"
+    },
+    {
+      "num": 15,
+      "dir": "H",
+      "lin": 12,
+      "col": 0,
+      "resposta": "LABORATORIO",
+      "exibir": "Laboratório",
+      "dica": "Local de experimentos e testes"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-09T15:27:09.397Z"
+}

@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-10-esportes",
+  "origem": "diaria",
+  "data": "2026-12-10",
+  "tema": "esportes",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 5,
+      "resposta": "GRUPO",
+      "exibir": "Grupo",
+      "dica": "Divisão inicial de uma copa"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 7,
+      "resposta": "FRANGO",
+      "exibir": "Frango",
+      "dica": "Gol fácil que o goleiro engole"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 2,
+      "resposta": "LENCOL",
+      "exibir": "Lençol",
+      "dica": "Passe por cima, sem deixar chance ao rival"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 9,
+      "resposta": "GRAMADO",
+      "exibir": "Gramado",
+      "dica": "Piso do estádio"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 2,
+      "col": 1,
+      "resposta": "BERMUDA",
+      "exibir": "Bermuda",
+      "dica": "Calção de treino"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 4,
+      "col": 2,
+      "resposta": "CANOAGEM",
+      "exibir": "Canoagem",
+      "dica": "Esporte de remar em embarcação estreita"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 6,
+      "col": 0,
+      "resposta": "GOLEADA",
+      "exibir": "Goleada",
+      "dica": "Vitória com muitos gols de diferença"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 6,
+      "col": 3,
+      "resposta": "EQUIPE",
+      "exibir": "Equipe",
+      "dica": "Grupo que compete junto"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 8,
+      "col": 0,
+      "resposta": "TOUCA",
+      "exibir": "Touca",
+      "dica": "Protege o cabelo na natação"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 8,
+      "col": 5,
+      "resposta": "GAME",
+      "exibir": "Game",
+      "dica": "Parte de um set no tênis"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 8,
+      "col": 7,
+      "resposta": "JAPAO",
+      "exibir": "Japão",
+      "dica": "País do sol nascente e do judô"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 8,
+      "col": 10,
+      "resposta": "CHAVE",
+      "exibir": "Chave",
+      "dica": "De braço, golpe de imobilização"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 9,
+      "col": 2,
+      "resposta": "VIRADA",
+      "exibir": "Virada",
+      "dica": "Quando o time perde e depois vence"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 11,
+      "col": 0,
+      "resposta": "COLETE",
+      "exibir": "Colete",
+      "dica": "Peça colorida que separa os times no treino"
+    },
+    {
+      "num": 15,
+      "dir": "H",
+      "lin": 12,
+      "col": 6,
+      "resposta": "TOQUE",
+      "exibir": "Toque",
+      "dica": "Passe com a ponta dos dedos"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-09T15:27:09.165Z"
+}
