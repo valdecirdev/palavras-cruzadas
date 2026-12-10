@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-11-esportes",
+  "origem": "diaria",
+  "data": "2026-12-11",
+  "tema": "esportes",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 4,
+      "resposta": "GRITO",
+      "exibir": "Grito",
+      "dica": "Festa da torcida no gol"
+    },
+    {
+      "num": 2,
+      "dir": "H",
+      "lin": 0,
+      "col": 6,
+      "resposta": "RAMPA",
+      "exibir": "Rampa",
+      "dica": "Estrutura do skate"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 9,
+      "resposta": "PEDAL",
+      "exibir": "Pedal",
+      "dica": "Peça que move a bicicleta"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 2,
+      "col": 2,
+      "resposta": "TRIPLO",
+      "exibir": "Triplo",
+      "dica": "Salto em três etapas"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 2,
+      "col": 2,
+      "resposta": "TABULEIRO",
+      "exibir": "Tabuleiro",
+      "dica": "Campo de xadrez"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 4,
+      "col": 1,
+      "resposta": "ABDOMINAL",
+      "exibir": "Abdominal",
+      "dica": "Exercício que trabalha a barriga"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 4,
+      "col": 5,
+      "resposta": "MINEIRAO",
+      "exibir": "Mineirão",
+      "dica": "Gigante de Belo Horizonte"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 5,
+      "col": 0,
+      "resposta": "BEISEBOL",
+      "exibir": "Beisebol",
+      "dica": "Esporte de bastão e home run"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 5,
+      "col": 10,
+      "resposta": "PESCA",
+      "exibir": "Pesca",
+      "dica": "Esporte de anzol e vara"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 6,
+      "col": 4,
+      "resposta": "ENTORSE",
+      "exibir": "Entorse",
+      "dica": "Torção do tornozelo"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 8,
+      "col": 0,
+      "resposta": "SPINNING",
+      "exibir": "Spinning",
+      "dica": "Aula de bicicleta ergométrica"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 9,
+      "col": 8,
+      "resposta": "ZAGA",
+      "exibir": "Zaga",
+      "dica": "Defesa do time"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 10,
+      "col": 4,
+      "resposta": "FAIXA",
+      "exibir": "Faixa",
+      "dica": "Do capitão no braço"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 12,
+      "col": 0,
+      "resposta": "LIDER",
+      "exibir": "Líder",
+      "dica": "Primeiro colocado"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 6,
+      "resposta": "PRATA",
+      "exibir": "Prata",
+      "dica": "Medalha do segundo lugar"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-10T17:14:33.711Z"
+}

@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-11-natureza",
+  "origem": "diaria",
+  "data": "2026-12-11",
+  "tema": "natureza",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 0,
+      "resposta": "ARAUCARIA",
+      "exibir": "Araucária",
+      "dica": "Pinheiro símbolo do Sul do Brasil"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 4,
+      "resposta": "CHEIA",
+      "exibir": "Cheia",
+      "dica": "Subida do nível do rio"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 10,
+      "resposta": "AQUARIO",
+      "exibir": "Aquário",
+      "dica": "Tanque com peixes"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 2,
+      "col": 1,
+      "resposta": "ALPES",
+      "exibir": "Alpes",
+      "dica": "Montanhas da Europa"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 2,
+      "col": 1,
+      "resposta": "ANEMONA",
+      "exibir": "Anêmona",
+      "dica": "Animal do mar que parece flor"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 4,
+      "col": 1,
+      "resposta": "ENTARDECER",
+      "exibir": "Entardecer",
+      "dica": "Final da tarde"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 4,
+      "col": 3,
+      "resposta": "TUBERCULO",
+      "exibir": "Tubérculo",
+      "dica": "Raiz que armazena alimento"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 4,
+      "col": 8,
+      "resposta": "CARNICA",
+      "exibir": "Carniça",
+      "dica": "Resto de animal morto"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 6,
+      "col": 0,
+      "resposta": "POMBO",
+      "exibir": "Pombo",
+      "dica": "Ave das praças"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 7,
+      "col": 6,
+      "resposta": "GELADO",
+      "exibir": "Gelado",
+      "dica": "Muito frio"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 8,
+      "col": 0,
+      "resposta": "BARRO",
+      "exibir": "Barro",
+      "dica": "Terra molhada"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 8,
+      "col": 0,
+      "resposta": "BANDO",
+      "exibir": "Bando",
+      "dica": "Grupo de aves"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 10,
+      "col": 5,
+      "resposta": "PAVAO",
+      "exibir": "Pavão",
+      "dica": "Ave de cauda colorida em leque"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 10,
+      "col": 9,
+      "resposta": "OVO",
+      "exibir": "Ovo",
+      "dica": "Origem de aves e répteis"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 12,
+      "col": 2,
+      "resposta": "BOTAO",
+      "exibir": "Botão",
+      "dica": "Flor ainda fechada"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-10T17:14:32.817Z"
+}

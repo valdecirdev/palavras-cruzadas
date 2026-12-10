@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-11-culinaria",
+  "origem": "diaria",
+  "data": "2026-12-11",
+  "tema": "culinaria",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 4,
+      "resposta": "SOPA",
+      "exibir": "Sopa",
+      "dica": "Prato líquido e quente"
+    },
+    {
+      "num": 2,
+      "dir": "H",
+      "lin": 0,
+      "col": 6,
+      "resposta": "TABUA",
+      "exibir": "Tábua",
+      "dica": "Superfície de cortar alimentos"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 6,
+      "resposta": "TACO",
+      "exibir": "Taco",
+      "dica": "Tortilha dobrada com recheio"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 8,
+      "resposta": "BUFE",
+      "exibir": "Bufê",
+      "dica": "Mesa de comidas variadas"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 0,
+      "col": 10,
+      "resposta": "AMORA",
+      "exibir": "Amora",
+      "dica": "Fruta escura da geleia"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 1,
+      "col": 0,
+      "resposta": "CALDO",
+      "exibir": "Caldo",
+      "dica": "Líquido saboroso de cozimento"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 3,
+      "col": 1,
+      "resposta": "CHUCHU",
+      "exibir": "Chuchu",
+      "dica": "Legume verde e sem muito sabor"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 3,
+      "col": 3,
+      "resposta": "SABOREAR",
+      "exibir": "Saborear",
+      "dica": "Aproveitar o gosto"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 3,
+      "col": 7,
+      "resposta": "RISOTO",
+      "exibir": "Risoto",
+      "dica": "Arroz cremoso de origem italiana"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 5,
+      "col": 3,
+      "resposta": "MASTIGAR",
+      "exibir": "Mastigar",
+      "dica": "Triturar com os dentes"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 5,
+      "col": 5,
+      "resposta": "DUZIA",
+      "exibir": "Dúzia",
+      "dica": "Doze unidades"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 5,
+      "col": 9,
+      "resposta": "BELISCAR",
+      "exibir": "Beliscar",
+      "dica": "Comer aos poucos"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 6,
+      "col": 1,
+      "resposta": "CHARUTO",
+      "exibir": "Charuto",
+      "dica": "Folha de repolho ou uva recheada"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 9,
+      "col": 2,
+      "resposta": "PICAR",
+      "exibir": "Picar",
+      "dica": "Cortar em pedaços miúdos"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 11,
+      "col": 1,
+      "resposta": "FRALDINHA",
+      "exibir": "Fraldinha",
+      "dica": "Corte bovino do churrasco"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-10T17:14:33.362Z"
+}

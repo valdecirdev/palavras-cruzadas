@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-11-ciencia",
+  "origem": "diaria",
+  "data": "2026-12-11",
+  "tema": "ciencia",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 3,
+      "resposta": "FLUTUAR",
+      "exibir": "Flutuar",
+      "dica": "Ficar sobre a água"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 6,
+      "resposta": "TRANSPLANTE",
+      "exibir": "Transplante",
+      "dica": "Troca de órgão"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 2,
+      "resposta": "EUCLIDES",
+      "exibir": "Euclides",
+      "dica": "Pai da geometria"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 10,
+      "resposta": "CACTO",
+      "exibir": "Cacto",
+      "dica": "Planta do deserto"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 2,
+      "col": 1,
+      "resposta": "SUBSTANCIA",
+      "exibir": "Substância",
+      "dica": "Tipo de matéria com composição definida"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 2,
+      "col": 4,
+      "resposta": "SONDA",
+      "exibir": "Sonda",
+      "dica": "Nave não tripulada de exploração"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 2,
+      "col": 8,
+      "resposta": "CICLO",
+      "exibir": "Ciclo",
+      "dica": "Sequência que se repete"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 4,
+      "col": 0,
+      "resposta": "POLEN",
+      "exibir": "Pólen",
+      "dica": "Pó fértil da flor"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 4,
+      "col": 0,
+      "resposta": "PATA",
+      "exibir": "Pata",
+      "dica": "Membro de animal"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 5,
+      "col": 6,
+      "resposta": "POLVO",
+      "exibir": "Polvo",
+      "dica": "Molusco de oito braços"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 8,
+      "col": 4,
+      "resposta": "PENA",
+      "exibir": "Pena",
+      "dica": "Cobertura da ave"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 8,
+      "col": 4,
+      "resposta": "PILHA",
+      "exibir": "Pilha",
+      "dica": "Fonte portátil de eletricidade"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 9,
+      "col": 8,
+      "resposta": "MARE",
+      "exibir": "Maré",
+      "dica": "Sobe e desce do mar causado pela Lua"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 10,
+      "col": 2,
+      "resposta": "COLMEIA",
+      "exibir": "Colmeia",
+      "dica": "Casa das abelhas"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 12,
+      "col": 2,
+      "resposta": "ANALISE",
+      "exibir": "Análise",
+      "dica": "Exame detalhado"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-10T17:14:33.987Z"
+}

@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-11-cinema",
+  "origem": "diaria",
+  "data": "2026-12-11",
+  "tema": "cinema",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 0,
+      "resposta": "SUBMARINO",
+      "exibir": "Submarino",
+      "dica": "Cenário de \"A Caçada ao Outubro Vermelho\""
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 6,
+      "resposta": "ESTRELA",
+      "exibir": "Estrela",
+      "dica": "Atriz ou ator muito famoso"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 10,
+      "resposta": "RAPUNZEL",
+      "exibir": "Rapunzel",
+      "dica": "Princesa de longas tranças"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 1,
+      "col": 4,
+      "resposta": "RESENHA",
+      "exibir": "Resenha",
+      "dica": "Texto que analisa o filme"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 4,
+      "resposta": "RAFIKI",
+      "exibir": "Rafiki",
+      "dica": "Mandril sábio de \"O Rei Leão\""
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 1,
+      "col": 8,
+      "resposta": "NAVE",
+      "exibir": "Nave",
+      "dica": "Veículo de ficção científica"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 2,
+      "col": 0,
+      "resposta": "BOMBA",
+      "exibir": "Bomba",
+      "dica": "Perigo dos filmes de guerra"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 2,
+      "col": 2,
+      "resposta": "MOANA",
+      "exibir": "Moana",
+      "dica": "Heroína polinésia da Disney"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 4,
+      "col": 2,
+      "resposta": "ANIME",
+      "exibir": "Anime",
+      "dica": "Desenho animado japonês"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 6,
+      "col": 8,
+      "resposta": "NARUTO",
+      "exibir": "Naruto",
+      "dica": "Ninja de cabelo amarelo"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 7,
+      "col": 3,
+      "resposta": "FROZEN",
+      "exibir": "Frozen",
+      "dica": "Animação do reino gelado de Arendelle"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 7,
+      "col": 7,
+      "resposta": "WALL",
+      "exibir": "Wall",
+      "dica": "Robô lixeiro apaixonado por Eva"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 8,
+      "col": 0,
+      "resposta": "OPERA",
+      "exibir": "Ópera",
+      "dica": "Teatro cantado"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 10,
+      "col": 5,
+      "resposta": "PISTA",
+      "exibir": "Pista",
+      "dica": "Indício que ajuda o detetive"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 0,
+      "resposta": "BRANCA",
+      "exibir": "Branca",
+      "dica": "Neve, a princesa dos sete anões"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-10T17:14:33.068Z"
+}
