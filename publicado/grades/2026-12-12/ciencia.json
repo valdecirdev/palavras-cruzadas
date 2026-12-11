@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-12-ciencia",
+  "origem": "diaria",
+  "data": "2026-12-12",
+  "tema": "ciencia",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 10,
+      "resposta": "HEMACIA",
+      "exibir": "Hemácia",
+      "dica": "Célula vermelha do sangue"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 1,
+      "col": 1,
+      "resposta": "RESPIRACAO",
+      "exibir": "Respiração",
+      "dica": "Troca de gases do corpo"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 4,
+      "resposta": "VOLT",
+      "exibir": "Volt",
+      "dica": "Unidade da tensão"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 1,
+      "col": 6,
+      "resposta": "LENTE",
+      "exibir": "Lente",
+      "dica": "Peça de vidro que desvia a luz"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 6,
+      "resposta": "LIBRAS",
+      "exibir": "Libras",
+      "dica": "Língua de sinais brasileira"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 2,
+      "col": 0,
+      "resposta": "NERVO",
+      "exibir": "Nervo",
+      "dica": "Fibra que leva sinais ao cérebro"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 4,
+      "col": 1,
+      "resposta": "POSTURA",
+      "exibir": "Postura",
+      "dica": "Posição do corpo ao sentar"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 6,
+      "col": 3,
+      "resposta": "COSMOS",
+      "exibir": "Cosmos",
+      "dica": "Outro nome para universo"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 6,
+      "col": 6,
+      "resposta": "SENHA",
+      "exibir": "Senha",
+      "dica": "Segredo de acesso"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 6,
+      "col": 9,
+      "resposta": "HIBRIDO",
+      "exibir": "Híbrido",
+      "dica": "Carro que usa dois tipos de energia"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 7,
+      "col": 0,
+      "resposta": "DADOS",
+      "exibir": "Dados",
+      "dica": "Informações coletadas no estudo"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 8,
+      "col": 7,
+      "resposta": "LIMAO",
+      "exibir": "Limão",
+      "dica": "Fruta ácida"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 9,
+      "col": 6,
+      "resposta": "LIVRO",
+      "exibir": "Livro",
+      "dica": "Fonte de conhecimento"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 10,
+      "col": 0,
+      "resposta": "MOFO",
+      "exibir": "Mofo",
+      "dica": "Bolor"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 6,
+      "resposta": "BOSON",
+      "exibir": "Bóson",
+      "dica": "Partícula de Higgs"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-11T18:38:38.984Z"
+}

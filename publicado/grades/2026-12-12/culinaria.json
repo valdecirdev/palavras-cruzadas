@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-12-culinaria",
+  "origem": "diaria",
+  "data": "2026-12-12",
+  "tema": "culinaria",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 0,
+      "resposta": "LOUCA",
+      "exibir": "Louça",
+      "dica": "Pratos e copos"
+    },
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 0,
+      "resposta": "LISTA",
+      "exibir": "Lista",
+      "dica": "De compras, planejamento do mercado"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 3,
+      "resposta": "CHOPE",
+      "exibir": "Chope",
+      "dica": "Cerveja gelada de barril"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 0,
+      "col": 6,
+      "resposta": "PEIXE",
+      "exibir": "Peixe",
+      "dica": "Alimento que vive na água"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 0,
+      "col": 10,
+      "resposta": "ESCORREDOR",
+      "exibir": "Escorredor",
+      "dica": "Seca a louça lavada"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 1,
+      "col": 5,
+      "resposta": "GORJETA",
+      "exibir": "Gorjeta",
+      "dica": "Agrado deixado ao garçom"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 2,
+      "col": 7,
+      "resposta": "GLITTER",
+      "exibir": "Glitter",
+      "dica": "Brilho comestível de decoração"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 3,
+      "col": 3,
+      "resposta": "PIRULITO",
+      "exibir": "Pirulito",
+      "dica": "Doce de palito"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 5,
+      "col": 4,
+      "resposta": "CESTA",
+      "exibir": "Cesta",
+      "dica": "Recipiente trançado de frutas"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 6,
+      "col": 2,
+      "resposta": "IOGURTE",
+      "exibir": "Iogurte",
+      "dica": "Leite fermentado cremoso"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 7,
+      "col": 1,
+      "resposta": "VODCA",
+      "exibir": "Vodca",
+      "dica": "Destilado russo"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 7,
+      "col": 4,
+      "resposta": "CANELA",
+      "exibir": "Canela",
+      "dica": "Casca aromática para doces"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 8,
+      "col": 6,
+      "resposta": "FRITO",
+      "exibir": "Frito",
+      "dica": "Preparado no óleo quente"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 10,
+      "col": 0,
+      "resposta": "FERMENTAR",
+      "exibir": "Fermentar",
+      "dica": "Crescer a massa"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 1,
+      "resposta": "MELADO",
+      "exibir": "Melado",
+      "dica": "Caldo grosso de cana"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-11T18:38:38.367Z"
+}

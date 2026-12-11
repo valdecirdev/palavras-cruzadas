@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-12-natureza",
+  "origem": "diaria",
+  "data": "2026-12-12",
+  "tema": "natureza",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 2,
+      "resposta": "SERRA",
+      "exibir": "Serra",
+      "dica": "Cadeia de montanhas"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 6,
+      "resposta": "JEQUITIBA",
+      "exibir": "Jequitibá",
+      "dica": "Árvore gigante da Mata Atlântica"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 1,
+      "col": 1,
+      "resposta": "PELAGEM",
+      "exibir": "Pelagem",
+      "dica": "Conjunto dos pelos do animal"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 10,
+      "resposta": "TROVAO",
+      "exibir": "Trovão",
+      "dica": "Estrondo do céu"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 3,
+      "col": 8,
+      "resposta": "FOLHAS",
+      "exibir": "Folhas",
+      "dica": "Parte verde da planta"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 4,
+      "col": 1,
+      "resposta": "CARNEIRO",
+      "exibir": "Carneiro",
+      "dica": "Macho da ovelha"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 4,
+      "col": 1,
+      "resposta": "CAVERNA",
+      "exibir": "Caverna",
+      "dica": "Cavidade na rocha"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 4,
+      "col": 3,
+      "resposta": "RAMO",
+      "exibir": "Ramo",
+      "dica": "Galho fino"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 6,
+      "col": 5,
+      "resposta": "PINHAO",
+      "exibir": "Pinhão",
+      "dica": "Semente do pinheiro-do-paraná"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 7,
+      "col": 0,
+      "resposta": "REMO",
+      "exibir": "Remo",
+      "dica": "Move a canoa"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 8,
+      "col": 5,
+      "resposta": "FAISAO",
+      "exibir": "Faisão",
+      "dica": "Ave de plumas vistosas"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 8,
+      "col": 10,
+      "resposta": "OSTRA",
+      "exibir": "Ostra",
+      "dica": "Molusco que produz pérolas"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 9,
+      "col": 3,
+      "resposta": "MOFO",
+      "exibir": "Mofo",
+      "dica": "Bolor"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 10,
+      "col": 0,
+      "resposta": "LAGOSTIM",
+      "exibir": "Lagostim",
+      "dica": "Pequeno crustáceo de água doce"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 5,
+      "resposta": "SAVANA",
+      "exibir": "Savana",
+      "dica": "Planície de capim com poucas árvores"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-11T18:38:37.830Z"
+}

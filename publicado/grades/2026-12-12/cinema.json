@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-12-cinema",
+  "origem": "diaria",
+  "data": "2026-12-12",
+  "tema": "cinema",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 8,
+      "resposta": "WAKANDA",
+      "exibir": "Wakanda",
+      "dica": "Reino de Pantera Negra"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 10,
+      "resposta": "EDITOR",
+      "exibir": "Editor",
+      "dica": "Quem monta a versão final"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 1,
+      "col": 2,
+      "resposta": "CORINGA",
+      "exibir": "Coringa",
+      "dica": "Vilão sorridente de Gotham"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 3,
+      "col": 4,
+      "resposta": "CEMITERIO",
+      "exibir": "Cemitério",
+      "dica": "Cenário de zumbis e fantasmas"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 3,
+      "col": 6,
+      "resposta": "CRAIG",
+      "exibir": "Craig",
+      "dica": "Daniel, o 007 de \"Cassino Royale\""
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 4,
+      "col": 3,
+      "resposta": "PEDRINHO",
+      "exibir": "Pedrinho",
+      "dica": "Menino aventureiro do Sítio"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 6,
+      "col": 3,
+      "resposta": "DIGITAL",
+      "exibir": "Digital",
+      "dica": "Formato que substituiu a película"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 6,
+      "col": 9,
+      "resposta": "LUZES",
+      "exibir": "Luzes",
+      "dica": "Se apagam quando o filme inicia"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 7,
+      "col": 1,
+      "resposta": "CAVALO",
+      "exibir": "Cavalo",
+      "dica": "Montaria do faroeste"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 8,
+      "col": 0,
+      "resposta": "SABRE",
+      "exibir": "Sabre",
+      "dica": "Espada de luz de \"Star Wars\""
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 8,
+      "col": 7,
+      "resposta": "BUZZ",
+      "exibir": "Buzz",
+      "dica": "Astronauta de brinquedo de \"Toy Story\""
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 9,
+      "col": 6,
+      "resposta": "CARS",
+      "exibir": "Cars",
+      "dica": "Carros animados de Relâmpago McQueen"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 10,
+      "col": 0,
+      "resposta": "CAVEIRA",
+      "exibir": "Caveira",
+      "dica": "Símbolo de perigo e de piratas"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 0,
+      "resposta": "NOTA",
+      "exibir": "Nota",
+      "dica": "Avaliação do filme, de zero a dez"
+    },
+    {
+      "num": 15,
+      "dir": "H",
+      "lin": 12,
+      "col": 6,
+      "resposta": "SITIO",
+      "exibir": "Sítio",
+      "dica": "Do Picapau Amarelo, série de Monteiro Lobato"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-11T18:38:38.082Z"
+}

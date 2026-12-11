@@ -1,0 +1,139 @@
+{
+  "schema": 3,
+  "id": "2026-12-12-esportes",
+  "origem": "diaria",
+  "data": "2026-12-12",
+  "tema": "esportes",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 1,
+      "resposta": "MERGULHAR",
+      "exibir": "Mergulhar",
+      "dica": "Entrar na água de cabeça"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 3,
+      "resposta": "BANDEJA",
+      "exibir": "Bandeja",
+      "dica": "Cesta com um passo de arremesso"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 0,
+      "col": 5,
+      "resposta": "GRAMA",
+      "exibir": "Grama",
+      "dica": "Cobre o campo"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 5,
+      "resposta": "GELO",
+      "exibir": "Gelo",
+      "dica": "Compressa para aliviar a pancada"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 0,
+      "col": 8,
+      "resposta": "MANCHETE",
+      "exibir": "Manchete",
+      "dica": "Toque com os antebraços"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 1,
+      "col": 10,
+      "resposta": "VONTADE",
+      "exibir": "Vontade",
+      "dica": "Garra para vencer"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 2,
+      "col": 1,
+      "resposta": "RONALDINHO",
+      "exibir": "Ronaldinho",
+      "dica": "Craque brasileiro de sorriso largo"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 4,
+      "col": 0,
+      "resposta": "MUSEU",
+      "exibir": "Museu",
+      "dica": "Guarda a história do clube"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 5,
+      "col": 6,
+      "resposta": "JUVENTUS",
+      "exibir": "Juventus",
+      "dica": "Velha Senhora da Itália"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 7,
+      "col": 4,
+      "resposta": "CAVALO",
+      "exibir": "Cavalo",
+      "dica": "Aparelho com alças da ginástica"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 8,
+      "col": 0,
+      "resposta": "DRENAGEM",
+      "exibir": "Drenagem",
+      "dica": "Escoamento da água do campo"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 10,
+      "col": 1,
+      "resposta": "PENALTI",
+      "exibir": "Pênalti",
+      "dica": "Tiro livre da marca da cal"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 12,
+      "col": 0,
+      "resposta": "BANHO",
+      "exibir": "Banho",
+      "dica": "Relaxamento depois do treino"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 12,
+      "col": 6,
+      "resposta": "SALDO",
+      "exibir": "Saldo",
+      "dica": "Diferença entre gols marcados e sofridos"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-11T18:38:38.738Z"
+}
