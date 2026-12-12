@@ -1,0 +1,139 @@
+{
+  "schema": 3,
+  "id": "2026-12-13-esportes",
+  "origem": "diaria",
+  "data": "2026-12-13",
+  "tema": "esportes",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 1,
+      "resposta": "HOLOFOTE",
+      "exibir": "Holofote",
+      "dica": "Foco de luz do estádio"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 3,
+      "resposta": "LUVAS",
+      "exibir": "Luvas",
+      "dica": "Equipamento do guarda-meta"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 2,
+      "col": 5,
+      "resposta": "VELOCISTA",
+      "exibir": "Velocista",
+      "dica": "Corredor de cem metros"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 2,
+      "col": 7,
+      "resposta": "MACA",
+      "exibir": "Maca",
+      "dica": "Transporta o jogador machucado"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 3,
+      "col": 0,
+      "resposta": "FLEXIVEL",
+      "exibir": "Flexível",
+      "dica": "Que dobra o corpo com facilidade"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 3,
+      "col": 2,
+      "resposta": "CAMERA",
+      "exibir": "Câmera",
+      "dica": "Registra o jogo para a TV"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 4,
+      "col": 9,
+      "resposta": "GIBA",
+      "exibir": "Giba",
+      "dica": "Ídolo do vôlei brasileiro"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 5,
+      "col": 2,
+      "resposta": "UFC",
+      "exibir": "UFC",
+      "dica": "Maior evento de MMA"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 5,
+      "col": 4,
+      "resposta": "ROMARIO",
+      "exibir": "Romário",
+      "dica": "Baixinho artilheiro do tetra"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 7,
+      "col": 2,
+      "resposta": "CAMISETA",
+      "exibir": "Camiseta",
+      "dica": "Roupa de treino"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 7,
+      "col": 8,
+      "resposta": "TRILHA",
+      "exibir": "Trilha",
+      "dica": "Caminho natural percorrido a pé"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 8,
+      "col": 10,
+      "resposta": "TEMPO",
+      "exibir": "Tempo",
+      "dica": "Cada metade do jogo de futebol"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 9,
+      "col": 0,
+      "resposta": "ESPORTE",
+      "exibir": "Esporte",
+      "dica": "Atividade física com regras e disputa"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 1,
+      "resposta": "CAMPEONATO",
+      "exibir": "Campeonato",
+      "dica": "Disputa com vários jogos"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-12T17:17:57.416Z"
+}

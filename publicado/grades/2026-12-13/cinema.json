@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-13-cinema",
+  "origem": "diaria",
+  "data": "2026-12-13",
+  "tema": "cinema",
+  "linhas": 13,
+  "colunas": 10,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 0,
+      "resposta": "PAPEL",
+      "exibir": "Papel",
+      "dica": "Figura que o ator interpreta"
+    },
+    {
+      "num": 2,
+      "dir": "H",
+      "lin": 0,
+      "col": 4,
+      "resposta": "SELVA",
+      "exibir": "Selva",
+      "dica": "Cenário de Tarzan"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 7,
+      "resposta": "VENEZA",
+      "exibir": "Veneza",
+      "dica": "Cidade de canais italianos"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 2,
+      "resposta": "TROPA",
+      "exibir": "Tropa",
+      "dica": "Elite de Padilha"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 1,
+      "col": 9,
+      "resposta": "PALCO",
+      "exibir": "Palco",
+      "dica": "Lugar do teatro, vizinho do cinema"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 2,
+      "col": 0,
+      "resposta": "PERNALONGA",
+      "exibir": "Pernalonga",
+      "dica": "Coelho que adora cenoura"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 2,
+      "col": 4,
+      "resposta": "AINDA",
+      "exibir": "Ainda",
+      "dica": "Estou Aqui, filme brasileiro premiado"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 5,
+      "col": 1,
+      "resposta": "CANDIDATO",
+      "exibir": "Candidato",
+      "dica": "Indicado ao prêmio"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 5,
+      "col": 1,
+      "resposta": "CIDADE",
+      "exibir": "Cidade",
+      "dica": "De Deus, retrato das favelas"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 5,
+      "col": 6,
+      "resposta": "DISNEY",
+      "exibir": "Disney",
+      "dica": "Estúdio de Mickey e princesas"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 5,
+      "col": 8,
+      "resposta": "TUBARAO",
+      "exibir": "Tubarão",
+      "dica": "Peixe assassino do clássico de Spielberg"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 8,
+      "col": 0,
+      "resposta": "HACKMAN",
+      "exibir": "Hackman",
+      "dica": "Gene, ator de \"Operação França\""
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 8,
+      "col": 4,
+      "resposta": "MOORE",
+      "exibir": "Moore",
+      "dica": "Roger, o 007 dos anos 70"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 10,
+      "col": 0,
+      "resposta": "GENIO",
+      "exibir": "Gênio",
+      "dica": "Ser azul que sai da lâmpada"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 0,
+      "resposta": "LETREIRO",
+      "exibir": "Letreiro",
+      "dica": "Texto que aparece na tela"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-12T17:17:56.906Z"
+}

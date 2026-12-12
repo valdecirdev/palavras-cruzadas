@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-13-culinaria",
+  "origem": "diaria",
+  "data": "2026-12-13",
+  "tema": "culinaria",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 1,
+      "resposta": "LASANHA",
+      "exibir": "Lasanha",
+      "dica": "Massa em camadas com molho"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 3,
+      "resposta": "SHOYU",
+      "exibir": "Shoyu",
+      "dica": "Molho de soja japonês"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 2,
+      "col": 2,
+      "resposta": "DONUT",
+      "exibir": "Donut",
+      "dica": "Rosquinha frita com cobertura"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 3,
+      "col": 7,
+      "resposta": "CACAU",
+      "exibir": "Cacau",
+      "dica": "Fruto que gera o chocolate"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 4,
+      "col": 2,
+      "resposta": "TUCUNARE",
+      "exibir": "Tucunaré",
+      "dica": "Peixe de rio muito pescado"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 4,
+      "col": 9,
+      "resposta": "ENSOPADO",
+      "exibir": "Ensopado",
+      "dica": "Cozido com caldo"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 6,
+      "col": 3,
+      "resposta": "CARTOLA",
+      "exibir": "Cartola",
+      "dica": "Sobremesa pernambucana de banana frita e queijo"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 7,
+      "col": 0,
+      "resposta": "TAMPA",
+      "exibir": "Tampa",
+      "dica": "Cobre a panela"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 7,
+      "col": 6,
+      "resposta": "SUGO",
+      "exibir": "Sugo",
+      "dica": "Molho de tomate, em italiano"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 7,
+      "col": 6,
+      "resposta": "SAMOSA",
+      "exibir": "Samosa",
+      "dica": "Pastel indiano triangular"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 8,
+      "col": 0,
+      "resposta": "ACEROLA",
+      "exibir": "Acerola",
+      "dica": "Frutinha rica em vitamina C"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 9,
+      "col": 6,
+      "resposta": "MELAO",
+      "exibir": "Melão",
+      "dica": "Fruta redonda de miolo alaranjado"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 10,
+      "col": 2,
+      "resposta": "LOMBO",
+      "exibir": "Lombo",
+      "dica": "Corte magro do porco"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 11,
+      "col": 6,
+      "resposta": "SABOR",
+      "exibir": "Sabor",
+      "dica": "Gosto do alimento"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 2,
+      "resposta": "FATIA",
+      "exibir": "Fatia",
+      "dica": "Pedaço de bolo"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-12T17:17:57.137Z"
+}

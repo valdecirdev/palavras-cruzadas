@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-13-ciencia",
+  "origem": "diaria",
+  "data": "2026-12-13",
+  "tema": "ciencia",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 1,
+      "resposta": "BOLOR",
+      "exibir": "Bolor",
+      "dica": "Fungo do pão velho"
+    },
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 1,
+      "resposta": "BYTE",
+      "exibir": "Byte",
+      "dica": "Oito bits"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 8,
+      "resposta": "ENSAIO",
+      "exibir": "Ensaio",
+      "dica": "Experimento em laboratório"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 6,
+      "resposta": "FLOR",
+      "exibir": "Flor",
+      "dica": "Parte reprodutiva da planta"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 2,
+      "col": 3,
+      "resposta": "ALGA",
+      "exibir": "Alga",
+      "dica": "Planta aquática"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 3,
+      "col": 0,
+      "resposta": "REFLEXO",
+      "exibir": "Reflexo",
+      "dica": "Imagem devolvida pelo espelho"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 3,
+      "col": 0,
+      "resposta": "RESULTADO",
+      "exibir": "Resultado",
+      "dica": "Fim do experimento"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 4,
+      "col": 6,
+      "resposta": "RUIDO",
+      "exibir": "Ruído",
+      "dica": "Som desagradável"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 5,
+      "col": 5,
+      "resposta": "ROLDANA",
+      "exibir": "Roldana",
+      "dica": "Roda com corda que ajuda a levantar"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 6,
+      "col": 7,
+      "resposta": "BALEIA",
+      "exibir": "Baleia",
+      "dica": "Maior mamífero do planeta"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 6,
+      "col": 9,
+      "resposta": "DIVISAO",
+      "exibir": "Divisão",
+      "dica": "Operação de repartir"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 7,
+      "col": 3,
+      "resposta": "CALCARIO",
+      "exibir": "Calcário",
+      "dica": "Rocha de conchas e corais"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 7,
+      "col": 3,
+      "resposta": "CHIP",
+      "exibir": "Chip",
+      "dica": "Circuito minúsculo"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 9,
+      "col": 0,
+      "resposta": "ANTIMATERIA",
+      "exibir": "Antimatéria",
+      "dica": "Oposto da matéria comum"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 11,
+      "col": 4,
+      "resposta": "PALADAR",
+      "exibir": "Paladar",
+      "dica": "Sentido da língua"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-12T17:17:57.611Z"
+}

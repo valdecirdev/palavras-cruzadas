@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-13-natureza",
+  "origem": "diaria",
+  "data": "2026-12-13",
+  "tema": "natureza",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 5,
+      "resposta": "FEIJAO",
+      "exibir": "Feijão",
+      "dica": "Leguminosa de vagens"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 8,
+      "resposta": "JARDIM",
+      "exibir": "Jardim",
+      "dica": "Canteiro de flores"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 2,
+      "resposta": "MORRO",
+      "exibir": "Morro",
+      "dica": "Pequena elevação"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 4,
+      "resposta": "VIDEIRA",
+      "exibir": "Videira",
+      "dica": "Planta da uva"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 2,
+      "col": 2,
+      "resposta": "OLIVEIRA",
+      "exibir": "Oliveira",
+      "dica": "Árvore da azeitona"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 5,
+      "col": 1,
+      "resposta": "COLINA",
+      "exibir": "Colina",
+      "dica": "Elevação suave do terreno"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 5,
+      "col": 6,
+      "resposta": "ARTICO",
+      "exibir": "Ártico",
+      "dica": "Polo norte do planeta"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 5,
+      "col": 10,
+      "resposta": "BIOMA",
+      "exibir": "Bioma",
+      "dica": "Grande conjunto de ecossistemas"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 7,
+      "col": 1,
+      "resposta": "ESPANTALHO",
+      "exibir": "Espantalho",
+      "dica": "Boneco que afasta pássaros"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 7,
+      "col": 1,
+      "resposta": "ESTEPE",
+      "exibir": "Estepe",
+      "dica": "Planície seca e fria da Ásia"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 7,
+      "col": 3,
+      "resposta": "PELO",
+      "exibir": "Pelo",
+      "dica": "Cobertura do mamífero"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 7,
+      "col": 8,
+      "resposta": "LIRIO",
+      "exibir": "Lírio",
+      "dica": "Flor elegante usada em buquês"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 9,
+      "col": 6,
+      "resposta": "CERCA",
+      "exibir": "Cerca",
+      "dica": "Limite do pasto"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 10,
+      "col": 0,
+      "resposta": "BESOURO",
+      "exibir": "Besouro",
+      "dica": "Inseto de asas duras"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 1,
+      "resposta": "ESPUMA",
+      "exibir": "Espuma",
+      "dica": "Branco que cobre a onda"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-12T17:17:56.720Z"
+}
