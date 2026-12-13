@@ -1,0 +1,139 @@
+{
+  "schema": 3,
+  "id": "2026-12-14-cinema",
+  "origem": "diaria",
+  "data": "2026-12-14",
+  "tema": "cinema",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 3,
+      "resposta": "EFEITO",
+      "exibir": "Efeito",
+      "dica": "Truque visual da produção"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 7,
+      "resposta": "TEXTO",
+      "exibir": "Texto",
+      "dica": "Falas decoradas pelo ator"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 3,
+      "col": 3,
+      "resposta": "EFEITOS",
+      "exibir": "Efeitos",
+      "dica": "Truques visuais e sonoros"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 3,
+      "col": 4,
+      "resposta": "FRAME",
+      "exibir": "Frame",
+      "dica": "Quadro único de uma cena"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 4,
+      "col": 1,
+      "resposta": "DUBLAGEM",
+      "exibir": "Dublagem",
+      "dica": "Voz gravada em outro idioma"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 5,
+      "col": 0,
+      "resposta": "MUMIA",
+      "exibir": "Múmia",
+      "dica": "Corpo enfaixado que ganha vida no cinema"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 5,
+      "col": 6,
+      "resposta": "CURUPIRA",
+      "exibir": "Curupira",
+      "dica": "Protetor da floresta com pés virados"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 5,
+      "col": 8,
+      "resposta": "MAQUETE",
+      "exibir": "Maquete",
+      "dica": "Modelo reduzido de cenário"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 5,
+      "col": 10,
+      "resposta": "SALOON",
+      "exibir": "Saloon",
+      "dica": "Bar do faroeste"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 6,
+      "col": 4,
+      "resposta": "MOURA",
+      "exibir": "Moura",
+      "dica": "Sobrenome do ator de \"Tropa de Elite\""
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 7,
+      "col": 0,
+      "resposta": "ELITE",
+      "exibir": "Elite",
+      "dica": "Tropa de ..., filme de Padilha"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 8,
+      "col": 5,
+      "resposta": "FUTURO",
+      "exibir": "Futuro",
+      "dica": "Época de muitas ficções científicas"
+    },
+    {
+      "num": 13,
+      "dir": "V",
+      "lin": 9,
+      "col": 3,
+      "resposta": "HULK",
+      "exibir": "Hulk",
+      "dica": "Gigante verde furioso"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 11,
+      "col": 1,
+      "resposta": "MULHER",
+      "exibir": "Mulher",
+      "dica": "Maravilha, heroína amazona"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-13T16:37:10.467Z"
+}

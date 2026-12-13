@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-14-natureza",
+  "origem": "diaria",
+  "data": "2026-12-14",
+  "tema": "natureza",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 5,
+      "resposta": "TRILHA",
+      "exibir": "Trilha",
+      "dica": "Caminho estreito no meio da mata"
+    },
+    {
+      "num": 2,
+      "dir": "H",
+      "lin": 1,
+      "col": 3,
+      "resposta": "FURACAO",
+      "exibir": "Furacão",
+      "dica": "Tempestade giratória e destruidora"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 8,
+      "resposta": "ABISMO",
+      "exibir": "Abismo",
+      "dica": "Precipício"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 2,
+      "col": 1,
+      "resposta": "JANGADA",
+      "exibir": "Jangada",
+      "dica": "Embarcação de troncos do Nordeste"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 2,
+      "col": 10,
+      "resposta": "TOURO",
+      "exibir": "Touro",
+      "dica": "Macho bravo do gado"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 3,
+      "col": 0,
+      "resposta": "PACA",
+      "exibir": "Paca",
+      "dica": "Roedor de manchas brancas"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 3,
+      "col": 5,
+      "resposta": "LATIDO",
+      "exibir": "Latido",
+      "dica": "Som do cachorro"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 5,
+      "col": 1,
+      "resposta": "GUARA",
+      "exibir": "Guará",
+      "dica": "Ave vermelha dos manguezais"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 5,
+      "col": 4,
+      "resposta": "ROLINHA",
+      "exibir": "Rolinha",
+      "dica": "Pombinha comum de quintal"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 6,
+      "col": 7,
+      "resposta": "BOTO",
+      "exibir": "Boto",
+      "dica": "Golfinho rosa do rio Amazonas"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 7,
+      "col": 4,
+      "resposta": "LUZ",
+      "exibir": "Luz",
+      "dica": "Claridade do dia"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 8,
+      "col": 7,
+      "resposta": "MARE",
+      "exibir": "Maré",
+      "dica": "Subida e descida do mar"
+    },
+    {
+      "num": 13,
+      "dir": "V",
+      "lin": 8,
+      "col": 10,
+      "resposta": "BURRO",
+      "exibir": "Burro",
+      "dica": "Cruza de égua e jumento"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 9,
+      "col": 2,
+      "resposta": "MANCHAS",
+      "exibir": "Manchas",
+      "dica": "Marcas da onça e da girafa"
+    },
+    {
+      "num": 15,
+      "dir": "H",
+      "lin": 11,
+      "col": 2,
+      "resposta": "AMANHECER",
+      "exibir": "Amanhecer",
+      "dica": "Início do dia"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-13T16:37:10.292Z"
+}

@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-14-ciencia",
+  "origem": "diaria",
+  "data": "2026-12-14",
+  "tema": "ciencia",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 0,
+      "resposta": "FERRO",
+      "exibir": "Ferro",
+      "dica": "Metal que enferruja"
+    },
+    {
+      "num": 2,
+      "dir": "H",
+      "lin": 0,
+      "col": 5,
+      "resposta": "GEMEO",
+      "exibir": "Gêmeo",
+      "dica": "Um de dois irmãos do mesmo parto"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 6,
+      "resposta": "ENZIMA",
+      "exibir": "Enzima",
+      "dica": "Proteína que acelera reações"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 3,
+      "resposta": "PATENTE",
+      "exibir": "Patente",
+      "dica": "Registro de uma invenção"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 2,
+      "col": 0,
+      "resposta": "RADAR",
+      "exibir": "Radar",
+      "dica": "Detecta objetos por ondas"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 2,
+      "col": 8,
+      "resposta": "SENTIDO",
+      "exibir": "Sentido",
+      "dica": "Visão, audição ou tato"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 3,
+      "col": 5,
+      "resposta": "PIXEL",
+      "exibir": "Pixel",
+      "dica": "Pontinho da imagem digital"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 5,
+      "col": 1,
+      "resposta": "CONSTANTE",
+      "exibir": "Constante",
+      "dica": "Valor que não muda"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 5,
+      "col": 1,
+      "resposta": "CRANIO",
+      "exibir": "Crânio",
+      "dica": "Protege o cérebro"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 6,
+      "col": 10,
+      "resposta": "FRUTO",
+      "exibir": "Fruto",
+      "dica": "Parte que envolve a semente"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 7,
+      "col": 1,
+      "resposta": "ACELERADOR",
+      "exibir": "Acelerador",
+      "dica": "Máquina que lança partículas"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 7,
+      "col": 5,
+      "resposta": "ETANOL",
+      "exibir": "Etanol",
+      "dica": "Combustível da cana"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 9,
+      "col": 0,
+      "resposta": "LIGACAO",
+      "exibir": "Ligação",
+      "dica": "União entre átomos"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 10,
+      "col": 7,
+      "resposta": "LIXO",
+      "exibir": "Lixo",
+      "dica": "Resto descartado"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 1,
+      "resposta": "SINAL",
+      "exibir": "Sinal",
+      "dica": "Informação transmitida"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-13T16:37:11.151Z"
+}

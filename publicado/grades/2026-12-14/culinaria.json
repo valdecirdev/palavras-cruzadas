@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-14-culinaria",
+  "origem": "diaria",
+  "data": "2026-12-14",
+  "tema": "culinaria",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 2,
+      "resposta": "SEDE",
+      "exibir": "Sede",
+      "dica": "Vontade de beber"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 4,
+      "resposta": "JILO",
+      "exibir": "Jiló",
+      "dica": "Legume verde e amargo"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 6,
+      "resposta": "FAMINTO",
+      "exibir": "Faminto",
+      "dica": "Com muita fome"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 1,
+      "col": 1,
+      "resposta": "MEDIDA",
+      "exibir": "Medida",
+      "dica": "Xícara ou colher que mede ingredientes"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 3,
+      "col": 8,
+      "resposta": "SALSINHA",
+      "exibir": "Salsinha",
+      "dica": "Cheiro-verde de folhas lisas"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 4,
+      "col": 1,
+      "resposta": "CATUPIRY",
+      "exibir": "Catupiry",
+      "dica": "Requeijão cremoso famoso nos salgados"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 4,
+      "col": 3,
+      "resposta": "CARA",
+      "exibir": "Cará",
+      "dica": "Tubérculo parecido com o inhame"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 5,
+      "col": 0,
+      "resposta": "SARAPATEL",
+      "exibir": "Sarapatel",
+      "dica": "Prato de miúdos de porco"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 6,
+      "col": 10,
+      "resposta": "PICANTE",
+      "exibir": "Picante",
+      "dica": "Sabor da pimenta"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 7,
+      "col": 0,
+      "resposta": "CURAU",
+      "exibir": "Curau",
+      "dica": "Doce cremoso de milho verde"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 7,
+      "col": 7,
+      "resposta": "SIRI",
+      "exibir": "Siri",
+      "dica": "Crustáceo de casca azulada, no catado"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 8,
+      "col": 5,
+      "resposta": "MISTO",
+      "exibir": "Misto",
+      "dica": "Sanduíche quente de queijo e presunto"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 9,
+      "col": 7,
+      "resposta": "CHIA",
+      "exibir": "Chia",
+      "dica": "Semente que forma gel na água"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 10,
+      "col": 0,
+      "resposta": "CREMOSO",
+      "exibir": "Cremoso",
+      "dica": "Macio e untuoso"
+    },
+    {
+      "num": 15,
+      "dir": "H",
+      "lin": 12,
+      "col": 2,
+      "resposta": "SACOLA",
+      "exibir": "Sacola",
+      "dica": "Leva as compras"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-13T16:37:10.676Z"
+}

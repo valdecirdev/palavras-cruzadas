@@ -1,0 +1,139 @@
+{
+  "schema": 3,
+  "id": "2026-12-14-esportes",
+  "origem": "diaria",
+  "data": "2026-12-14",
+  "tema": "esportes",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 1,
+      "resposta": "ZICO",
+      "exibir": "Zico",
+      "dica": "Galinho de Quintino"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 3,
+      "resposta": "MODRIC",
+      "exibir": "Modric",
+      "dica": "Meia croata melhor do mundo"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 5,
+      "resposta": "VELEIRO",
+      "exibir": "Veleiro",
+      "dica": "Barco de vela"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 0,
+      "col": 8,
+      "resposta": "HOLANDA",
+      "exibir": "Holanda",
+      "dica": "Laranja mecânica"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 1,
+      "col": 0,
+      "resposta": "TIMONEIRO",
+      "exibir": "Timoneiro",
+      "dica": "Quem comanda o leme"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 1,
+      "col": 10,
+      "resposta": "ZAGUEIRO",
+      "exibir": "Zagueiro",
+      "dica": "Defensor central do time"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 6,
+      "col": 1,
+      "resposta": "SORRISO",
+      "exibir": "Sorriso",
+      "dica": "Reação do campeão"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 6,
+      "col": 4,
+      "resposta": "FORCA",
+      "exibir": "Força",
+      "dica": "Potência dos músculos"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 6,
+      "col": 4,
+      "resposta": "FLEXAO",
+      "exibir": "Flexão",
+      "dica": "Exercício de braços no chão"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 6,
+      "col": 6,
+      "resposta": "REFLEXO",
+      "exibir": "Reflexo",
+      "dica": "Reação rápida do goleiro"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 7,
+      "col": 0,
+      "resposta": "HOTEL",
+      "exibir": "Hotel",
+      "dica": "Hospedagem do time visitante"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 8,
+      "col": 4,
+      "resposta": "ESFORCO",
+      "exibir": "Esforço",
+      "dica": "Dedicação do atleta"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 10,
+      "col": 3,
+      "resposta": "TALENTO",
+      "exibir": "Talento",
+      "dica": "Habilidade natural do craque"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 12,
+      "col": 5,
+      "resposta": "ROUND",
+      "exibir": "Round",
+      "dica": "Cada rodada de uma luta"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-13T16:37:10.949Z"
+}
