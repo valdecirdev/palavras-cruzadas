@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-15-culinaria",
+  "origem": "diaria",
+  "data": "2026-12-15",
+  "tema": "culinaria",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 0,
+      "resposta": "MALTE",
+      "exibir": "Malte",
+      "dica": "Cevada germinada"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 2,
+      "resposta": "LENHA",
+      "exibir": "Lenha",
+      "dica": "Combustível do forno de pizza"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 7,
+      "resposta": "QUILO",
+      "exibir": "Quilo",
+      "dica": "Restaurante que cobra pelo peso"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 5,
+      "resposta": "SALMAO",
+      "exibir": "Salmão",
+      "dica": "Peixe rosado do sushi"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 2,
+      "col": 0,
+      "resposta": "CONTRAFILE",
+      "exibir": "Contrafilé",
+      "dica": "Corte bovino de bifes"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 2,
+      "col": 0,
+      "resposta": "COZINHAR",
+      "exibir": "Cozinhar",
+      "dica": "Preparar a comida"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 2,
+      "col": 9,
+      "resposta": "ESPETINHO",
+      "exibir": "Espetinho",
+      "dica": "Carne no palito"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 4,
+      "col": 2,
+      "resposta": "ATUM",
+      "exibir": "Atum",
+      "dica": "Peixe das latas e dos sushis"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 6,
+      "col": 7,
+      "resposta": "FUMACA",
+      "exibir": "Fumaça",
+      "dica": "Sai da panela quente"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 7,
+      "col": 2,
+      "resposta": "PILAO",
+      "exibir": "Pilão",
+      "dica": "Utensílio para amassar no socado"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 7,
+      "col": 6,
+      "resposta": "FUNIL",
+      "exibir": "Funil",
+      "dica": "Utensílio que ajuda a passar líquidos"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 8,
+      "col": 0,
+      "resposta": "ANIS",
+      "exibir": "Anis",
+      "dica": "Semente aromática do chá"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 8,
+      "col": 5,
+      "resposta": "PIRES",
+      "exibir": "Pires",
+      "dica": "Pratinho sob a xícara"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 9,
+      "col": 4,
+      "resposta": "PICANHA",
+      "exibir": "Picanha",
+      "dica": "Corte nobre do churrasco brasileiro"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 11,
+      "col": 1,
+      "resposta": "COSTELA",
+      "exibir": "Costela",
+      "dica": "Corte de carne com osso para assar"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-14T17:57:38.816Z"
+}

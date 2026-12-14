@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-15-natureza",
+  "origem": "diaria",
+  "data": "2026-12-15",
+  "tema": "natureza",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 7,
+      "resposta": "ANTA",
+      "exibir": "Anta",
+      "dica": "Maior mamífero terrestre do Brasil"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 9,
+      "resposta": "SOMBRA",
+      "exibir": "Sombra",
+      "dica": "Proteção de uma árvore"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 1,
+      "col": 5,
+      "resposta": "PINGO",
+      "exibir": "Pingo",
+      "dica": "Gota de chuva"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 2,
+      "col": 3,
+      "resposta": "JAGUATIRICA",
+      "exibir": "Jaguatirica",
+      "dica": "Felino pintado de porte médio"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 3,
+      "col": 0,
+      "resposta": "PIRACEMA",
+      "exibir": "Piracema",
+      "dica": "Subida dos peixes para desovar"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 3,
+      "col": 0,
+      "resposta": "PORCO",
+      "exibir": "Porco",
+      "dica": "Animal da lama"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 3,
+      "col": 6,
+      "resposta": "MARGARIDA",
+      "exibir": "Margarida",
+      "dica": "Flor de pétalas brancas e miolo amarelo"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 5,
+      "col": 5,
+      "resposta": "GRAMA",
+      "exibir": "Grama",
+      "dica": "Capim baixo que forra o chão"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 6,
+      "col": 0,
+      "resposta": "COPA",
+      "exibir": "Copa",
+      "dica": "Parte alta da árvore"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 6,
+      "col": 10,
+      "resposta": "CANOA",
+      "exibir": "Canoa",
+      "dica": "Barco de remo de um tronco"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 7,
+      "col": 3,
+      "resposta": "TAMANDUA",
+      "exibir": "Tamanduá",
+      "dica": "Come formigas com língua comprida"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 9,
+      "col": 6,
+      "resposta": "ISTMO",
+      "exibir": "Istmo",
+      "dica": "Faixa estreita de terra entre mares"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 10,
+      "col": 0,
+      "resposta": "SABIA",
+      "exibir": "Sabiá",
+      "dica": "Ave canora símbolo do Brasil"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 11,
+      "col": 5,
+      "resposta": "PANDA",
+      "exibir": "Panda",
+      "dica": "Urso de preto e branco que come bambu"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 0,
+      "resposta": "LULA",
+      "exibir": "Lula",
+      "dica": "Molusco de tentáculos"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-14T17:57:38.437Z"
+}

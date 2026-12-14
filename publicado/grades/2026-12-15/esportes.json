@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-15-esportes",
+  "origem": "diaria",
+  "data": "2026-12-15",
+  "tema": "esportes",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 3,
+      "resposta": "VICE",
+      "exibir": "Vice",
+      "dica": "Segundo colocado"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 6,
+      "resposta": "MMA",
+      "exibir": "MMA",
+      "dica": "Artes marciais mistas"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 1,
+      "col": 0,
+      "resposta": "PRAIA",
+      "exibir": "Praia",
+      "dica": "Cenário do vôlei de areia"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 0,
+      "resposta": "PARALELAS",
+      "exibir": "Paralelas",
+      "dica": "Barras do ginasta"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 2,
+      "col": 5,
+      "resposta": "RACA",
+      "exibir": "Raça",
+      "dica": "Determinação em campo"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 2,
+      "col": 5,
+      "resposta": "RODEIO",
+      "exibir": "Rodeio",
+      "dica": "Prova de montaria em touros"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 2,
+      "col": 7,
+      "resposta": "COORDENACAO",
+      "exibir": "Coordenação",
+      "dica": "Harmonia entre os movimentos"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 3,
+      "col": 2,
+      "resposta": "PEAO",
+      "exibir": "Peão",
+      "dica": "Quem monta no touro"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 3,
+      "col": 10,
+      "resposta": "BAHIA",
+      "exibir": "Bahia",
+      "dica": "Esquadrão de Aço"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 5,
+      "col": 2,
+      "resposta": "CADEIRA",
+      "exibir": "Cadeira",
+      "dica": "Assento do estádio"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 7,
+      "col": 3,
+      "resposta": "PROMESSA",
+      "exibir": "Promessa",
+      "dica": "Jovem talento esperado"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 7,
+      "col": 4,
+      "resposta": "RADIO",
+      "exibir": "Rádio",
+      "dica": "Meio de acompanhar o jogo no carro"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 9,
+      "col": 2,
+      "resposta": "PEDALADA",
+      "exibir": "Pedalada",
+      "dica": "Drible de passar o pé sobre a bola"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 9,
+      "col": 9,
+      "resposta": "ARCO",
+      "exibir": "Arco",
+      "dica": "Instrumento do tiro com flechas"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 11,
+      "col": 3,
+      "resposta": "COBRANCA",
+      "exibir": "Cobrança",
+      "dica": "Chute de falta ou pênalti"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-14T17:57:39.076Z"
+}

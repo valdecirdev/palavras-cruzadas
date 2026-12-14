@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-15-ciencia",
+  "origem": "diaria",
+  "data": "2026-12-15",
+  "tema": "ciencia",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 3,
+      "resposta": "DOENCA",
+      "exibir": "Doença",
+      "dica": "Estado de mal-estar do corpo"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 6,
+      "resposta": "SABAO",
+      "exibir": "Sabão",
+      "dica": "Limpa com ajuda de base e gordura"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 8,
+      "resposta": "MINGUANTE",
+      "exibir": "Minguante",
+      "dica": "Fase da Lua que diminui"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 0,
+      "resposta": "ANIMAL",
+      "exibir": "Animal",
+      "dica": "Ser vivo que se move e se alimenta"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 1,
+      "col": 2,
+      "resposta": "CONTAGIO",
+      "exibir": "Contágio",
+      "dica": "Transmissão da doença"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 2,
+      "col": 10,
+      "resposta": "CROSTA",
+      "exibir": "Crosta",
+      "dica": "Camada mais externa da Terra"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 4,
+      "col": 5,
+      "resposta": "SOLUCO",
+      "exibir": "Soluço",
+      "dica": "Contração do diafragma"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 5,
+      "col": 0,
+      "resposta": "AVIAO",
+      "exibir": "Avião",
+      "dica": "Veículo voador do 14-Bis"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 6,
+      "col": 6,
+      "resposta": "USINA",
+      "exibir": "Usina",
+      "dica": "Fábrica de energia"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 7,
+      "col": 1,
+      "resposta": "LAMINA",
+      "exibir": "Lâmina",
+      "dica": "Vidro fino do microscópio"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 7,
+      "col": 3,
+      "resposta": "GAMETA",
+      "exibir": "Gameta",
+      "dica": "Célula reprodutiva"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 8,
+      "col": 1,
+      "resposta": "ARACNIDEO",
+      "exibir": "Aracnídeo",
+      "dica": "Animal de oito patas como a aranha"
+    },
+    {
+      "num": 13,
+      "dir": "V",
+      "lin": 8,
+      "col": 9,
+      "resposta": "ORGAO",
+      "exibir": "Órgão",
+      "dica": "Parte do corpo com função específica"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 10,
+      "col": 0,
+      "resposta": "DIGESTAO",
+      "exibir": "Digestão",
+      "dica": "Quebra dos alimentos no corpo"
+    },
+    {
+      "num": 15,
+      "dir": "H",
+      "lin": 12,
+      "col": 3,
+      "resposta": "ANFIBIO",
+      "exibir": "Anfíbio",
+      "dica": "Animal como sapo e rã"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-14T17:57:39.457Z"
+}

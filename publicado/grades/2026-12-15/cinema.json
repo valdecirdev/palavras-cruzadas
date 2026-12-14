@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-15-cinema",
+  "origem": "diaria",
+  "data": "2026-12-15",
+  "tema": "cinema",
+  "linhas": 12,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 0,
+      "resposta": "AQUAMAN",
+      "exibir": "Aquaman",
+      "dica": "Rei dos mares da DC"
+    },
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 0,
+      "resposta": "ALIEN",
+      "exibir": "Alien",
+      "dica": "O oitavo passageiro"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 1,
+      "col": 7,
+      "resposta": "GARRAS",
+      "exibir": "Garras",
+      "dica": "Armas retráteis do Wolverine"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 2,
+      "col": 3,
+      "resposta": "ZUMBI",
+      "exibir": "Zumbi",
+      "dica": "Morto-vivo dos filmes de terror"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 2,
+      "col": 6,
+      "resposta": "JACK",
+      "exibir": "Jack",
+      "dica": "O jovem pobre de \"Titanic\""
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 3,
+      "col": 0,
+      "resposta": "ESCURO",
+      "exibir": "Escuro",
+      "dica": "Estado da sala quando o filme começa"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 3,
+      "col": 10,
+      "resposta": "POKEMON",
+      "exibir": "Pokémon",
+      "dica": "Bichinhos de bolso"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 4,
+      "col": 6,
+      "resposta": "GRITO",
+      "exibir": "Grito",
+      "dica": "Marca do terror"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 5,
+      "col": 5,
+      "resposta": "MORDOR",
+      "exibir": "Mordor",
+      "dica": "Terra sombria do anel"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 6,
+      "col": 2,
+      "resposta": "SINOPSE",
+      "exibir": "Sinopse",
+      "dica": "Resumo curto da história do filme"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 6,
+      "col": 2,
+      "resposta": "STARK",
+      "exibir": "Stark",
+      "dica": "Sobrenome do Homem de Ferro"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 6,
+      "col": 8,
+      "resposta": "EDICAO",
+      "exibir": "Edição",
+      "dica": "Corte e organização das imagens"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 7,
+      "col": 0,
+      "resposta": "CIRCO",
+      "exibir": "Circo",
+      "dica": "Local de palhaços e trapezistas"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 8,
+      "col": 0,
+      "resposta": "IMAX",
+      "exibir": "Imax",
+      "dica": "Tela gigante de alta definição"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 10,
+      "col": 4,
+      "resposta": "DRAGAO",
+      "exibir": "Dragão",
+      "dica": "Fera que cospe fogo nas fantasias"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-14T17:57:38.608Z"
+}
