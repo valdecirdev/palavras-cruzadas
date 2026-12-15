@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-16-ciencia",
+  "origem": "diaria",
+  "data": "2026-12-16",
+  "tema": "ciencia",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 0,
+      "resposta": "SIMBOLO",
+      "exibir": "Símbolo",
+      "dica": "Abreviação do elemento químico"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 3,
+      "resposta": "BATIMENTO",
+      "exibir": "Batimento",
+      "dica": "Pulsar do coração"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 8,
+      "resposta": "TECIDO",
+      "exibir": "Tecido",
+      "dica": "Conjunto de células parecidas"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 1,
+      "col": 7,
+      "resposta": "TELA",
+      "exibir": "Tela",
+      "dica": "Mostra a imagem do aparelho"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 2,
+      "col": 1,
+      "resposta": "QUASAR",
+      "exibir": "Quasar",
+      "dica": "Núcleo brilhante de galáxia distante"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 3,
+      "col": 0,
+      "resposta": "CUPIM",
+      "exibir": "Cupim",
+      "dica": "Inseto que come madeira"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 3,
+      "col": 6,
+      "resposta": "BRONZE",
+      "exibir": "Bronze",
+      "dica": "Liga de cobre e estanho"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 4,
+      "col": 6,
+      "resposta": "REDE",
+      "exibir": "Rede",
+      "dica": "Computadores conectados"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 5,
+      "col": 0,
+      "resposta": "ESPELHO",
+      "exibir": "Espelho",
+      "dica": "Reflete a luz"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 6,
+      "col": 10,
+      "resposta": "OZONIO",
+      "exibir": "Ozônio",
+      "dica": "Gás que filtra raios ultravioleta"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 7,
+      "col": 0,
+      "resposta": "PRATA",
+      "exibir": "Prata",
+      "dica": "Metal brilhante de joias"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 7,
+      "col": 8,
+      "resposta": "REPTIL",
+      "exibir": "Réptil",
+      "dica": "Animal de pele escamosa"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 8,
+      "col": 5,
+      "resposta": "VENENO",
+      "exibir": "Veneno",
+      "dica": "Toxina de cobra"
+    },
+    {
+      "num": 14,
+      "dir": "V",
+      "lin": 10,
+      "col": 1,
+      "resposta": "FIO",
+      "exibir": "Fio",
+      "dica": "Condutor de eletricidade"
+    },
+    {
+      "num": 15,
+      "dir": "H",
+      "lin": 11,
+      "col": 0,
+      "resposta": "DIAGNOSTICO",
+      "exibir": "Diagnóstico",
+      "dica": "Descoberta da doença"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-15T22:04:55.314Z"
+}

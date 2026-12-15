@@ -1,0 +1,139 @@
+{
+  "schema": 3,
+  "id": "2026-12-16-cinema",
+  "origem": "diaria",
+  "data": "2026-12-16",
+  "tema": "cinema",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 0,
+      "resposta": "PARIS",
+      "exibir": "Paris",
+      "dica": "Cidade de \"Amélie Poulain\" e do romance"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 1,
+      "resposta": "ATUAR",
+      "exibir": "Atuar",
+      "dica": "Interpretar um papel"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 7,
+      "resposta": "NARIZINHO",
+      "exibir": "Narizinho",
+      "dica": "Menina do Reino das Águas Claras"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 5,
+      "resposta": "TELAO",
+      "exibir": "Telão",
+      "dica": "Superfície onde a imagem é projetada"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 2,
+      "col": 3,
+      "resposta": "DIETRICH",
+      "exibir": "Dietrich",
+      "dica": "Marlene, vamp alemã de cartola"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 2,
+      "col": 9,
+      "resposta": "CASTELO",
+      "exibir": "Castelo",
+      "dica": "Morada de reis e princesas"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 4,
+      "col": 0,
+      "resposta": "GRECIA",
+      "exibir": "Grécia",
+      "dica": "País dos deuses do Olimpo"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 4,
+      "col": 0,
+      "resposta": "GUERRA",
+      "exibir": "Guerra",
+      "dica": "Gênero de batalhas históricas"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 4,
+      "col": 3,
+      "resposta": "CARIBE",
+      "exibir": "Caribe",
+      "dica": "Mar de piratas"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 7,
+      "col": 0,
+      "resposta": "ROBIN",
+      "exibir": "Robin",
+      "dica": "Ajudante do Batman"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 8,
+      "col": 5,
+      "resposta": "FRODO",
+      "exibir": "Frodo",
+      "dica": "Hobbit que carrega o anel"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 8,
+      "col": 8,
+      "resposta": "DUMBO",
+      "exibir": "Dumbo",
+      "dica": "Elefante de orelhas enormes que voa"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 9,
+      "col": 0,
+      "resposta": "ARIEL",
+      "exibir": "Ariel",
+      "dica": "Sereia de \"A Pequena Sereia\""
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 12,
+      "col": 1,
+      "resposta": "CINEFILO",
+      "exibir": "Cinéfilo",
+      "dica": "Apaixonado por cinema"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-15T22:04:54.437Z"
+}

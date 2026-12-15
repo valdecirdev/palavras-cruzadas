@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-16-natureza",
+  "origem": "diaria",
+  "data": "2026-12-16",
+  "tema": "natureza",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 0,
+      "resposta": "CASCO",
+      "exibir": "Casco",
+      "dica": "Carapaça da tartaruga"
+    },
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 0,
+      "resposta": "CORREGO",
+      "exibir": "Córrego",
+      "dica": "Riacho estreito"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 3,
+      "resposta": "CASCA",
+      "exibir": "Casca",
+      "dica": "Cobertura do tronco"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 5,
+      "resposta": "ORCA",
+      "exibir": "Orca",
+      "dica": "Baleia assassina"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 2,
+      "col": 3,
+      "resposta": "SERTAO",
+      "exibir": "Sertão",
+      "dica": "Região seca do Nordeste"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 2,
+      "col": 10,
+      "resposta": "LESMA",
+      "exibir": "Lesma",
+      "dica": "Molusco sem casca que rasteja"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 4,
+      "col": 0,
+      "resposta": "ESCAMA",
+      "exibir": "Escama",
+      "dica": "Cobertura de peixes e répteis"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 4,
+      "col": 2,
+      "resposta": "CODORNA",
+      "exibir": "Codorna",
+      "dica": "Pequena ave de ovinhos"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 4,
+      "col": 7,
+      "resposta": "CARRAPATO",
+      "exibir": "Carrapato",
+      "dica": "Aracnídeo parasita"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 5,
+      "col": 6,
+      "resposta": "CAPIM",
+      "exibir": "Capim",
+      "dica": "Erva comum de pastos"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 7,
+      "col": 5,
+      "resposta": "HORTA",
+      "exibir": "Horta",
+      "dica": "Canteiro de verduras"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 7,
+      "col": 5,
+      "resposta": "HIENA",
+      "exibir": "Hiena",
+      "dica": "Animal que parece rir"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 7,
+      "col": 9,
+      "resposta": "ALGAS",
+      "exibir": "Algas",
+      "dica": "Plantas do mar"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 8,
+      "col": 0,
+      "resposta": "BURITI",
+      "exibir": "Buriti",
+      "dica": "Palmeira de brejos do Cerrado"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 10,
+      "col": 1,
+      "resposta": "MAMANGAVA",
+      "exibir": "Mamangava",
+      "dica": "Abelha grande e peluda"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-15T22:04:54.192Z"
+}

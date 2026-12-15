@@ -1,0 +1,139 @@
+{
+  "schema": 3,
+  "id": "2026-12-16-esportes",
+  "origem": "diaria",
+  "data": "2026-12-16",
+  "tema": "esportes",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 2,
+      "resposta": "MASSAGEM",
+      "exibir": "Massagem",
+      "dica": "Alívio muscular depois do jogo"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 6,
+      "resposta": "REVANCHE",
+      "exibir": "Revanche",
+      "dica": "Nova chance de enfrentar o rival"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 8,
+      "resposta": "REGATA",
+      "exibir": "Regata",
+      "dica": "Corrida de barcos"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 1,
+      "col": 1,
+      "resposta": "BASQUETE",
+      "exibir": "Basquete",
+      "dica": "Esporte de cesta e quadra"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 3,
+      "col": 10,
+      "resposta": "NILTON",
+      "exibir": "Nilton",
+      "dica": "Santos, a Enciclopédia do futebol"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 4,
+      "col": 4,
+      "resposta": "ZANETTI",
+      "exibir": "Zanetti",
+      "dica": "Argentino capitão da Inter"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 6,
+      "col": 4,
+      "resposta": "CARIOCA",
+      "exibir": "Carioca",
+      "dica": "Estadual do Rio de Janeiro"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 7,
+      "col": 1,
+      "resposta": "EMPATE",
+      "exibir": "Empate",
+      "dica": "Resultado sem vencedor"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 7,
+      "col": 8,
+      "resposta": "TROFEU",
+      "exibir": "Troféu",
+      "dica": "Prêmio entregue ao vencedor"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 8,
+      "col": 0,
+      "resposta": "DAMAS",
+      "exibir": "Damas",
+      "dica": "Jogo de peças redondas em casas escuras"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 9,
+      "col": 3,
+      "resposta": "KIMONO",
+      "exibir": "Kimono",
+      "dica": "Roupa de judô e karatê"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 9,
+      "col": 6,
+      "resposta": "OVAL",
+      "exibir": "Oval",
+      "dica": "Forma da bola do rúgbi"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 11,
+      "col": 4,
+      "resposta": "CHAPEU",
+      "exibir": "Chapéu",
+      "dica": "Drible por cima do adversário"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 0,
+      "resposta": "SUNGA",
+      "exibir": "Sunga",
+      "dica": "Roupa de natação masculina"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-15T22:04:55.060Z"
+}

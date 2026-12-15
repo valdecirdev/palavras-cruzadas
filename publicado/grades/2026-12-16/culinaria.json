@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-16-culinaria",
+  "origem": "diaria",
+  "data": "2026-12-16",
+  "tema": "culinaria",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 2,
+      "resposta": "RAPADURA",
+      "exibir": "Rapadura",
+      "dica": "Doce duro de caldo de cana"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 4,
+      "resposta": "POLVO",
+      "exibir": "Polvo",
+      "dica": "Molusco de oito braços cozido"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 1,
+      "resposta": "PINHA",
+      "exibir": "Pinha",
+      "dica": "Fruta do conde"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 2,
+      "col": 0,
+      "resposta": "MIGALHA",
+      "exibir": "Migalha",
+      "dica": "Pedacinho de pão"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 3,
+      "col": 7,
+      "resposta": "MEXERICA",
+      "exibir": "Mexerica",
+      "dica": "Fruta cítrica fácil de descascar"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 3,
+      "col": 10,
+      "resposta": "CANECA",
+      "exibir": "Caneca",
+      "dica": "Copo grande com alça"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 4,
+      "col": 3,
+      "resposta": "TORNEIRA",
+      "exibir": "Torneira",
+      "dica": "Libera água"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 6,
+      "col": 6,
+      "resposta": "DENTE",
+      "exibir": "Dente",
+      "dica": "De alho, cada gomo"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 7,
+      "col": 0,
+      "resposta": "PITA",
+      "exibir": "Pita",
+      "dica": "Pão árabe redondo e achatado"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 7,
+      "col": 0,
+      "resposta": "PEDACO",
+      "exibir": "Pedaço",
+      "dica": "Parte de um alimento"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 7,
+      "col": 2,
+      "resposta": "TOSTEX",
+      "exibir": "Tostex",
+      "dica": "Sanduíche prensado de queijo e presunto"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 7,
+      "col": 5,
+      "resposta": "CAESAR",
+      "exibir": "Caesar",
+      "dica": "Salada de alface e croutons"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 8,
+      "col": 4,
+      "resposta": "CARIOCA",
+      "exibir": "Carioca",
+      "dica": "Feijão de caldo claro"
+    },
+    {
+      "num": 13,
+      "dir": "V",
+      "lin": 8,
+      "col": 9,
+      "resposta": "CHIPS",
+      "exibir": "Chips",
+      "dica": "Fatias de batata crocantes"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 11,
+      "col": 0,
+      "resposta": "CHEDDAR",
+      "exibir": "Cheddar",
+      "dica": "Queijo laranja do hambúrguer"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-15T22:04:54.717Z"
+}
