@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-17-cinema",
+  "origem": "diaria",
+  "data": "2026-12-17",
+  "tema": "cinema",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 3,
+      "resposta": "BUSSOLA",
+      "exibir": "Bússola",
+      "dica": "Instrumento do Capitão Jack Sparrow"
+    },
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 3,
+      "resposta": "BALE",
+      "exibir": "Balé",
+      "dica": "Dança clássica de sapatilhas"
+    },
+    {
+      "num": 2,
+      "dir": "H",
+      "lin": 1,
+      "col": 0,
+      "resposta": "GALA",
+      "exibir": "Galã",
+      "dica": "Ator de beleza e charme"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 3,
+      "col": 2,
+      "resposta": "NETFLIX",
+      "exibir": "Netflix",
+      "dica": "Gigante do streaming em vermelho"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 3,
+      "col": 2,
+      "resposta": "NEO",
+      "exibir": "Neo",
+      "dica": "Escolhido de \"Matrix\""
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 3,
+      "col": 7,
+      "resposta": "ILUMINACAO",
+      "exibir": "Iluminação",
+      "dica": "Luz planejada para cada cena"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 5,
+      "col": 1,
+      "resposta": "MORPHEUS",
+      "exibir": "Morpheus",
+      "dica": "Mentor de Neo"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 5,
+      "col": 4,
+      "resposta": "PETER",
+      "exibir": "Peter",
+      "dica": "Parker, o Homem-Aranha"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 6,
+      "col": 9,
+      "resposta": "MARTELO",
+      "exibir": "Martelo",
+      "dica": "Arma do Thor"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 7,
+      "col": 1,
+      "resposta": "BOLT",
+      "exibir": "Bolt",
+      "dica": "Cão de superpoder de TV"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 7,
+      "col": 1,
+      "resposta": "BARBIE",
+      "exibir": "Barbie",
+      "dica": "Boneca que virou filme"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 7,
+      "col": 6,
+      "resposta": "VILAO",
+      "exibir": "Vilão",
+      "dica": "Personagem que atrapalha o herói"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 9,
+      "col": 4,
+      "resposta": "ROMA",
+      "exibir": "Roma",
+      "dica": "Cidade dos gladiadores e imperadores"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 11,
+      "col": 4,
+      "resposta": "DUVALL",
+      "exibir": "Duvall",
+      "dica": "Robert, o Tom Hagen e o coronel de Apocalypse Now"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 12,
+      "col": 0,
+      "resposta": "CENA",
+      "exibir": "Cena",
+      "dica": "Trecho filmado de uma vez"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-16T13:43:12.383Z"
+}

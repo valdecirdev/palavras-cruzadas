@@ -1,0 +1,139 @@
+{
+  "schema": 3,
+  "id": "2026-12-17-esportes",
+  "origem": "diaria",
+  "data": "2026-12-17",
+  "tema": "esportes",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 0,
+      "resposta": "FUTEBOL",
+      "exibir": "Futebol",
+      "dica": "Esporte do gol e da bola nos pés"
+    },
+    {
+      "num": 2,
+      "dir": "H",
+      "lin": 0,
+      "col": 2,
+      "resposta": "EQUITACAO",
+      "exibir": "Equitação",
+      "dica": "Arte de montar a cavalo"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 7,
+      "resposta": "ALI",
+      "exibir": "Ali",
+      "dica": "Muhammad, o maior de todos"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 0,
+      "col": 10,
+      "resposta": "OLIMPICO",
+      "exibir": "Olímpico",
+      "dica": "Adjetivo dos Jogos antigos"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 2,
+      "col": 2,
+      "resposta": "CROACIA",
+      "exibir": "Croácia",
+      "dica": "Vice-campeã mundial de 2018"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 2,
+      "col": 2,
+      "resposta": "CARRINHO",
+      "exibir": "Carrinho",
+      "dica": "Entrada deslizando no gramado"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 2,
+      "col": 8,
+      "resposta": "ATAQUE",
+      "exibir": "Ataque",
+      "dica": "Setor do time que busca o gol"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 4,
+      "col": 0,
+      "resposta": "BARCELONA",
+      "exibir": "Barcelona",
+      "dica": "Time catalão de Messi"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 6,
+      "col": 5,
+      "resposta": "LATERAL",
+      "exibir": "Lateral",
+      "dica": "Jogador que corre pelas beiradas"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 7,
+      "col": 2,
+      "resposta": "NOCAUTE",
+      "exibir": "Nocaute",
+      "dica": "Derrota por queda sem levantar"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 8,
+      "col": 9,
+      "resposta": "JOGOS",
+      "exibir": "Jogos",
+      "dica": "Disputa dos Pan-Americanos"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 9,
+      "col": 1,
+      "resposta": "TORNEIO",
+      "exibir": "Torneio",
+      "dica": "Competição com várias fases"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 11,
+      "col": 5,
+      "resposta": "AMADOR",
+      "exibir": "Amador",
+      "dica": "Quem não vive do esporte"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 12,
+      "col": 0,
+      "resposta": "FUTSAL",
+      "exibir": "Futsal",
+      "dica": "Futebol de salão"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-16T13:43:12.932Z"
+}

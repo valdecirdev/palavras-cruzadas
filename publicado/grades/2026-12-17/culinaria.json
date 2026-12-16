@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-17-culinaria",
+  "origem": "diaria",
+  "data": "2026-12-17",
+  "tema": "culinaria",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 0,
+      "resposta": "SODA",
+      "exibir": "Soda",
+      "dica": "Bebida com gás"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 3,
+      "resposta": "ABACATE",
+      "exibir": "Abacate",
+      "dica": "Fruta cremosa das vitaminas e guacamole"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 7,
+      "resposta": "MOLHO",
+      "exibir": "Molho",
+      "dica": "Cobertura líquida para massas"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 0,
+      "col": 9,
+      "resposta": "PIZZA",
+      "exibir": "Pizza",
+      "dica": "Massa redonda de origem italiana"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 1,
+      "col": 3,
+      "resposta": "BROCOLIS",
+      "exibir": "Brócolis",
+      "dica": "Árvore verde em miniatura no prato"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 3,
+      "col": 1,
+      "resposta": "CANUDO",
+      "exibir": "Canudo",
+      "dica": "Tubo para sugar a bebida"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 3,
+      "col": 5,
+      "resposta": "ROMA",
+      "exibir": "Romã",
+      "dica": "Fruta de muitos grãos vermelhos"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 4,
+      "col": 3,
+      "resposta": "ABOBORA",
+      "exibir": "Abóbora",
+      "dica": "Hortaliça laranja da Cinderela"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 4,
+      "col": 8,
+      "resposta": "RODIZIO",
+      "exibir": "Rodízio",
+      "dica": "Serviço contínuo de pedaços de carne"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 5,
+      "col": 10,
+      "resposta": "ESPRESSO",
+      "exibir": "Espresso",
+      "dica": "Café curto e forte"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 6,
+      "col": 0,
+      "resposta": "BULE",
+      "exibir": "Bule",
+      "dica": "Jarra de servir chá ou café"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 7,
+      "col": 6,
+      "resposta": "METADE",
+      "exibir": "Metade",
+      "dica": "Meio de um bolo"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 8,
+      "col": 4,
+      "resposta": "FREEZER",
+      "exibir": "Freezer",
+      "dica": "Congela alimentos"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 10,
+      "col": 2,
+      "resposta": "AREPA",
+      "exibir": "Arepa",
+      "dica": "Pão de milho venezuelano"
+    },
+    {
+      "num": 15,
+      "dir": "H",
+      "lin": 12,
+      "col": 1,
+      "resposta": "CHUTNEY",
+      "exibir": "Chutney",
+      "dica": "Conserva indiana picante"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-16T13:43:12.720Z"
+}

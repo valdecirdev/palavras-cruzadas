@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-17-natureza",
+  "origem": "diaria",
+  "data": "2026-12-17",
+  "tema": "natureza",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 1,
+      "resposta": "PRESA",
+      "exibir": "Presa",
+      "dica": "Dente comprido ou vítima do predador"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 4,
+      "resposta": "PEDRA",
+      "exibir": "Pedra",
+      "dica": "Fragmento duro de rocha"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 6,
+      "resposta": "JURITI",
+      "exibir": "Juriti",
+      "dica": "Pomba do mato"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 0,
+      "col": 8,
+      "resposta": "VIVEIRO",
+      "exibir": "Viveiro",
+      "dica": "Espaço de criar plantas ou aves"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 1,
+      "col": 3,
+      "resposta": "SEQUOIA",
+      "exibir": "Sequoia",
+      "dica": "Árvore gigantesca da Califórnia"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 3,
+      "col": 4,
+      "resposta": "RAIZES",
+      "exibir": "Raízes",
+      "dica": "Fixam a árvore no chão"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 4,
+      "col": 0,
+      "resposta": "FAUNA",
+      "exibir": "Fauna",
+      "dica": "Conjunto dos animais de uma região"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 4,
+      "col": 0,
+      "resposta": "FUNGO",
+      "exibir": "Fungo",
+      "dica": "Ser que cresce no mofo"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 4,
+      "col": 2,
+      "resposta": "UMIDO",
+      "exibir": "Úmido",
+      "dica": "Cheio de água no ar"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 5,
+      "col": 10,
+      "resposta": "CACHORRO",
+      "exibir": "Cachorro",
+      "dica": "Animal doméstico que late"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 7,
+      "col": 5,
+      "resposta": "ALCE",
+      "exibir": "Alce",
+      "dica": "Cervo gigante do norte"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 7,
+      "col": 7,
+      "resposta": "BAIACU",
+      "exibir": "Baiacu",
+      "dica": "Peixe que incha"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 8,
+      "col": 2,
+      "resposta": "OVELHA",
+      "exibir": "Ovelha",
+      "dica": "Fornece a lã"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 10,
+      "col": 1,
+      "resposta": "PLANETA",
+      "exibir": "Planeta",
+      "dica": "Mundo como a Terra"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 4,
+      "resposta": "ESQUILO",
+      "exibir": "Esquilo",
+      "dica": "Roedor de cauda peluda que guarda nozes"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-16T13:43:12.234Z"
+}

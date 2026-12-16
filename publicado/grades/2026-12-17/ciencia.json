@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-17-ciencia",
+  "origem": "diaria",
+  "data": "2026-12-17",
+  "tema": "ciencia",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 0,
+      "resposta": "MOUSE",
+      "exibir": "Mouse",
+      "dica": "Aponta e clica"
+    },
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 0,
+      "resposta": "MEMBRANA",
+      "exibir": "Membrana",
+      "dica": "Envoltório da célula"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 4,
+      "resposta": "ECOSSISTEMA",
+      "exibir": "Ecossistema",
+      "dica": "Seres vivos e ambiente em interação"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 8,
+      "resposta": "HORA",
+      "exibir": "Hora",
+      "dica": "Sessenta minutos"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 1,
+      "col": 4,
+      "resposta": "CASCO",
+      "exibir": "Casco",
+      "dica": "Proteção da tartaruga"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 1,
+      "col": 10,
+      "resposta": "TENDAO",
+      "exibir": "Tendão",
+      "dica": "Liga o músculo ao osso"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 2,
+      "col": 0,
+      "resposta": "MUSGO",
+      "exibir": "Musgo",
+      "dica": "Planta pequena de lugares úmidos"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 4,
+      "col": 7,
+      "resposta": "COLISAO",
+      "exibir": "Colisão",
+      "dica": "Choque entre corpos"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 5,
+      "col": 6,
+      "resposta": "FORCA",
+      "exibir": "Força",
+      "dica": "Empurra ou puxa"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 6,
+      "col": 2,
+      "resposta": "KEPLER",
+      "exibir": "Kepler",
+      "dica": "Astrônomo das leis das órbitas"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 7,
+      "col": 0,
+      "resposta": "ANESTESIA",
+      "exibir": "Anestesia",
+      "dica": "Elimina a dor na cirurgia"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 8,
+      "col": 10,
+      "resposta": "VENTO",
+      "exibir": "Vento",
+      "dica": "Ar em movimento"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 9,
+      "col": 6,
+      "resposta": "CAULE",
+      "exibir": "Caule",
+      "dica": "Sustenta a planta"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 10,
+      "col": 0,
+      "resposta": "QUEDA",
+      "exibir": "Queda",
+      "dica": "Movimento causado pela gravidade"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 4,
+      "resposta": "IMPULSO",
+      "exibir": "Impulso",
+      "dica": "Empurrão inicial"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-16T13:43:13.095Z"
+}
