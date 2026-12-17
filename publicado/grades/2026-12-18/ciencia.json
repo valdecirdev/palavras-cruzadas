@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-18-ciencia",
+  "origem": "diaria",
+  "data": "2026-12-18",
+  "tema": "ciencia",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 1,
+      "resposta": "PAVLOV",
+      "exibir": "Pavlov",
+      "dica": "Cientista do cão que salivava"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 3,
+      "resposta": "ADUBO",
+      "exibir": "Adubo",
+      "dica": "Alimento da terra"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 5,
+      "resposta": "MAGMA",
+      "exibir": "Magma",
+      "dica": "Rocha derretida sob a terra"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 1,
+      "col": 0,
+      "resposta": "HARDWARE",
+      "exibir": "Hardware",
+      "dica": "Parte física do computador"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 2,
+      "col": 8,
+      "resposta": "DIGERIR",
+      "exibir": "Digerir",
+      "dica": "Transformar o alimento"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 2,
+      "col": 10,
+      "resposta": "SOMBRA",
+      "exibir": "Sombra",
+      "dica": "Região sem luz"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 3,
+      "col": 5,
+      "resposta": "MEDICO",
+      "exibir": "Médico",
+      "dica": "Profissional que trata doentes"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 4,
+      "col": 0,
+      "resposta": "POLO",
+      "exibir": "Polo",
+      "dica": "Extremidade da Terra, norte ou sul"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 6,
+      "col": 4,
+      "resposta": "FERIDA",
+      "exibir": "Ferida",
+      "dica": "Corte na pele"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 6,
+      "col": 6,
+      "resposta": "NEUTRON",
+      "exibir": "Nêutron",
+      "dica": "Partícula sem carga no núcleo"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 7,
+      "col": 1,
+      "resposta": "ANGULO",
+      "exibir": "Ângulo",
+      "dica": "Abertura entre duas linhas"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 7,
+      "col": 3,
+      "resposta": "SELETIVA",
+      "exibir": "Seletiva",
+      "dica": "Tipo de coleta que separa o lixo"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 10,
+      "col": 4,
+      "resposta": "DARWIN",
+      "exibir": "Darwin",
+      "dica": "Naturalista da seleção natural"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 11,
+      "col": 0,
+      "resposta": "CLIMA",
+      "exibir": "Clima",
+      "dica": "Padrão do tempo ao longo dos anos"
+    },
+    {
+      "num": 15,
+      "dir": "H",
+      "lin": 12,
+      "col": 6,
+      "resposta": "NEVOA",
+      "exibir": "Névoa",
+      "dica": "Gotículas suspensas rente ao chão"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-17T08:49:15.751Z"
+}

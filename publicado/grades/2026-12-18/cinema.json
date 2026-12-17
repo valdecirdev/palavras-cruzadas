@@ -1,0 +1,139 @@
+{
+  "schema": 3,
+  "id": "2026-12-18-cinema",
+  "origem": "diaria",
+  "data": "2026-12-18",
+  "tema": "cinema",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 0,
+      "resposta": "SEREIA",
+      "exibir": "Sereia",
+      "dica": "Metade mulher, metade peixe"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 3,
+      "resposta": "EGITO",
+      "exibir": "Egito",
+      "dica": "País das pirâmides e das múmias"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 6,
+      "resposta": "JASON",
+      "exibir": "Jason",
+      "dica": "Assassino de máscara de hóquei"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 10,
+      "resposta": "MATADOR",
+      "exibir": "Matador",
+      "dica": "Assassino de aluguel"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 2,
+      "col": 0,
+      "resposta": "VADER",
+      "exibir": "Vader",
+      "dica": "Vilão de capacete negro de \"Star Wars\""
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 2,
+      "col": 5,
+      "resposta": "PATETA",
+      "exibir": "Pateta",
+      "dica": "Amigo do Mickey, de orelhas compridas"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 4,
+      "col": 0,
+      "resposta": "DEMONIO",
+      "exibir": "Demônio",
+      "dica": "Entidade maligna do terror"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 4,
+      "col": 2,
+      "resposta": "MISSAO",
+      "exibir": "Missão",
+      "dica": "Tarefa do agente em \"Impossível\""
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 6,
+      "col": 4,
+      "resposta": "BILHETE",
+      "exibir": "Bilhete",
+      "dica": "Papel que dá acesso à sessão"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 6,
+      "col": 8,
+      "resposta": "TRANCAS",
+      "exibir": "Tranças",
+      "dica": "Cabelo comprido da torre"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 7,
+      "col": 2,
+      "resposta": "STILLER",
+      "exibir": "Stiller",
+      "dica": "Ben, comediante de \"Zoolander\""
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 9,
+      "col": 1,
+      "resposta": "GOTHAM",
+      "exibir": "Gotham",
+      "dica": "Cidade escura do Batman"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 11,
+      "col": 4,
+      "resposta": "TSUNAMI",
+      "exibir": "Tsunami",
+      "dica": "Onda gigante de filme-desastre"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 1,
+      "resposta": "ROSE",
+      "exibir": "Rose",
+      "dica": "Heroína de \"Titanic\""
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-17T08:49:15.153Z"
+}

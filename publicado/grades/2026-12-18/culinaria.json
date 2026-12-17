@@ -1,0 +1,139 @@
+{
+  "schema": 3,
+  "id": "2026-12-18-culinaria",
+  "origem": "diaria",
+  "data": "2026-12-18",
+  "tema": "culinaria",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 1,
+      "resposta": "DAMASCO",
+      "exibir": "Damasco",
+      "dica": "Fruta alaranjada seca ou em calda"
+    },
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 1,
+      "resposta": "DEVORAR",
+      "exibir": "Devorar",
+      "dica": "Comer com muita pressa"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 3,
+      "resposta": "MERENDEIRA",
+      "exibir": "Merendeira",
+      "dica": "Quem prepara o lanche escolar"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 6,
+      "resposta": "CODORNA",
+      "exibir": "Codorna",
+      "dica": "Avezinha de ovinhos pintados"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 3,
+      "col": 0,
+      "resposta": "NOZES",
+      "exibir": "Nozes",
+      "dica": "Frutos secos do panetone"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 3,
+      "col": 9,
+      "resposta": "CENOURA",
+      "exibir": "Cenoura",
+      "dica": "Raiz alaranjada boa para a visão"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 4,
+      "col": 6,
+      "resposta": "RAMEN",
+      "exibir": "Ramen",
+      "dica": "Macarrão japonês em caldo"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 6,
+      "col": 5,
+      "resposta": "GARCOM",
+      "exibir": "Garçom",
+      "dica": "Quem serve à mesa"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 6,
+      "col": 5,
+      "resposta": "GASOSA",
+      "exibir": "Gasosa",
+      "dica": "Água efervescente"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 7,
+      "col": 0,
+      "resposta": "XICARA",
+      "exibir": "Xícara",
+      "dica": "Recipiente do café"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 8,
+      "col": 7,
+      "resposta": "CANJA",
+      "exibir": "Canja",
+      "dica": "Sopa de galinha e arroz"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 9,
+      "col": 0,
+      "resposta": "CACAROLA",
+      "exibir": "Caçarola",
+      "dica": "Panela larga com cabo"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 11,
+      "col": 0,
+      "resposta": "RUCULA",
+      "exibir": "Rúcula",
+      "dica": "Folha verde de gosto picante"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 12,
+      "col": 6,
+      "resposta": "RALAR",
+      "exibir": "Ralar",
+      "dica": "Desfiar no ralador"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-17T08:49:15.296Z"
+}

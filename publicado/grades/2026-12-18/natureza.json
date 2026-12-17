@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-18-natureza",
+  "origem": "diaria",
+  "data": "2026-12-18",
+  "tema": "natureza",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 6,
+      "resposta": "ROCHA",
+      "exibir": "Rocha",
+      "dica": "Pedra grande"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 8,
+      "resposta": "CAMPO",
+      "exibir": "Campo",
+      "dica": "Área aberta com pasto"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 3,
+      "resposta": "CLIMA",
+      "exibir": "Clima",
+      "dica": "Condições do tempo de uma região"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 2,
+      "col": 1,
+      "resposta": "TEXUGO",
+      "exibir": "Texugo",
+      "dica": "Animal escavador de listras"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 2,
+      "col": 6,
+      "resposta": "PAMPA",
+      "exibir": "Pampa",
+      "dica": "Planície do Sul do Brasil"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 2,
+      "col": 6,
+      "resposta": "PLANALTO",
+      "exibir": "Planalto",
+      "dica": "Terreno alto e relativamente plano"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 4,
+      "col": 5,
+      "resposta": "CABO",
+      "exibir": "Cabo",
+      "dica": "Ponta de terra no mar"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 5,
+      "col": 0,
+      "resposta": "JUBA",
+      "exibir": "Juba",
+      "dica": "Pelagem do pescoço do leão"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 5,
+      "col": 9,
+      "resposta": "BUFALO",
+      "exibir": "Búfalo",
+      "dica": "Boi selvagem de grandes chifres"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 6,
+      "col": 5,
+      "resposta": "PARQUE",
+      "exibir": "Parque",
+      "dica": "Área verde protegida"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 7,
+      "col": 0,
+      "resposta": "POLAR",
+      "exibir": "Polar",
+      "dica": "Clima gelado"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 7,
+      "col": 0,
+      "resposta": "PULGA",
+      "exibir": "Pulga",
+      "dica": "Inseto que salta e pica"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 7,
+      "col": 3,
+      "resposta": "ARRAIA",
+      "exibir": "Arraia",
+      "dica": "Peixe achatado de cauda com ferrão"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 9,
+      "col": 2,
+      "resposta": "CROCODILO",
+      "exibir": "Crocodilo",
+      "dica": "Réptil de rios e pântanos africanos"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 12,
+      "col": 2,
+      "resposta": "VAQUEIRO",
+      "exibir": "Vaqueiro",
+      "dica": "Lida com o gado no sertão"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-17T08:49:15.024Z"
+}

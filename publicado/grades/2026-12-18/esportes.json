@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-18-esportes",
+  "origem": "diaria",
+  "data": "2026-12-18",
+  "tema": "esportes",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 10,
+      "resposta": "SKATE",
+      "exibir": "Skate",
+      "dica": "Esporte sobre prancha com rodas"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 1,
+      "col": 6,
+      "resposta": "FALTA",
+      "exibir": "Falta",
+      "dica": "Infração marcada pelo juiz"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 8,
+      "resposta": "XEQUE",
+      "exibir": "Xeque",
+      "dica": "Ameaça ao rei no xadrez"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 2,
+      "col": 0,
+      "resposta": "PAN",
+      "exibir": "Pan",
+      "dica": "Americano, competição continental"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 2,
+      "col": 0,
+      "resposta": "PINTURA",
+      "exibir": "Pintura",
+      "dica": "Marcação das linhas do campo"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 2,
+      "col": 5,
+      "resposta": "CANETA",
+      "exibir": "Caneta",
+      "dica": "Drible entre as pernas"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 3,
+      "col": 3,
+      "resposta": "ISAQUIAS",
+      "exibir": "Isaquias",
+      "dica": "Queiroz, medalhista da canoagem"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 5,
+      "col": 2,
+      "resposta": "BANDAGEM",
+      "exibir": "Bandagem",
+      "dica": "Faixa que protege a articulação"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 5,
+      "col": 5,
+      "resposta": "DIETA",
+      "exibir": "Dieta",
+      "dica": "Controle de alimentação do atleta"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 6,
+      "col": 10,
+      "resposta": "MOCHILA",
+      "exibir": "Mochila",
+      "dica": "Guarda a roupa de treino"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 7,
+      "col": 0,
+      "resposta": "RECUPERACAO",
+      "exibir": "Recuperação",
+      "dica": "Volta à forma depois da lesão"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 7,
+      "col": 7,
+      "resposta": "ARO",
+      "exibir": "Aro",
+      "dica": "Anel de onde pende a rede do basquete"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 9,
+      "col": 2,
+      "resposta": "NADADOR",
+      "exibir": "Nadador",
+      "dica": "Quem pratica natação"
+    },
+    {
+      "num": 13,
+      "dir": "V",
+      "lin": 9,
+      "col": 6,
+      "resposta": "DAMA",
+      "exibir": "Dama",
+      "dica": "Peça mais poderosa do xadrez"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 3,
+      "resposta": "ESCALADA",
+      "exibir": "Escalada",
+      "dica": "Subida de paredões"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-17T08:49:15.491Z"
+}
