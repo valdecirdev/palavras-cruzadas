@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-19-natureza",
+  "origem": "diaria",
+  "data": "2026-12-19",
+  "tema": "natureza",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 2,
+      "resposta": "SARDINHA",
+      "exibir": "Sardinha",
+      "dica": "Peixinho do mar"
+    },
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 2,
+      "resposta": "SIRI",
+      "exibir": "Siri",
+      "dica": "Crustáceo nadador"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 9,
+      "resposta": "ABUTRE",
+      "exibir": "Abutre",
+      "dica": "Ave que come animais mortos"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 0,
+      "resposta": "CHUVA",
+      "exibir": "Chuva",
+      "dica": "Água que cai das nuvens"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 2,
+      "col": 0,
+      "resposta": "HERA",
+      "exibir": "Hera",
+      "dica": "Trepadeira que cobre muros"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 2,
+      "col": 5,
+      "resposta": "BOSQUE",
+      "exibir": "Bosque",
+      "dica": "Pequena floresta"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 4,
+      "col": 3,
+      "resposta": "MIMETISMO",
+      "exibir": "Mimetismo",
+      "dica": "Imitar outro ser para se proteger"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 4,
+      "col": 6,
+      "resposta": "CICLONE",
+      "exibir": "Ciclone",
+      "dica": "Vento em redemoinho gigante"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 5,
+      "col": 2,
+      "resposta": "SIMBIOSE",
+      "exibir": "Simbiose",
+      "dica": "Relação em que os dois lados ganham"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 6,
+      "col": 1,
+      "resposta": "RIACHO",
+      "exibir": "Riacho",
+      "dica": "Pequeno curso de água"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 6,
+      "col": 10,
+      "resposta": "GARRAS",
+      "exibir": "Garras",
+      "dica": "Unhas afiadas"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 8,
+      "col": 0,
+      "resposta": "PANTANO",
+      "exibir": "Pântano",
+      "dica": "Terreno encharcado"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 8,
+      "col": 8,
+      "resposta": "ADUBO",
+      "exibir": "Adubo",
+      "dica": "Alimento da terra"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 10,
+      "col": 5,
+      "resposta": "MEDUSA",
+      "exibir": "Medusa",
+      "dica": "Água-viva, de tentáculos urticantes"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 3,
+      "resposta": "OCEANO",
+      "exibir": "Oceano",
+      "dica": "Maior massa de água salgada"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-18T08:43:16.046Z"
+}

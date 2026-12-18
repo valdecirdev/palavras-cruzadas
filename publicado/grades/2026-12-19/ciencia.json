@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-19-ciencia",
+  "origem": "diaria",
+  "data": "2026-12-19",
+  "tema": "ciencia",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 0,
+      "resposta": "VERME",
+      "exibir": "Verme",
+      "dica": "Parasita alongado"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 1,
+      "resposta": "EOLICA",
+      "exibir": "Eólica",
+      "dica": "Energia que vem do vento"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 3,
+      "resposta": "MOLUSCO",
+      "exibir": "Molusco",
+      "dica": "Animal de corpo mole como o polvo"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 5,
+      "resposta": "FAISCA",
+      "exibir": "Faísca",
+      "dica": "Pequena descarga luminosa"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 2,
+      "col": 8,
+      "resposta": "ARTERIA",
+      "exibir": "Artéria",
+      "dica": "Leva sangue do coração"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 2,
+      "col": 10,
+      "resposta": "SOLUTO",
+      "exibir": "Soluto",
+      "dica": "Substância dissolvida"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 3,
+      "col": 3,
+      "resposta": "UNIVERSO",
+      "exibir": "Universo",
+      "dica": "Tudo o que existe"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 6,
+      "col": 0,
+      "resposta": "CIRCULO",
+      "exibir": "Círculo",
+      "dica": "Figura redonda"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 7,
+      "col": 2,
+      "resposta": "ESGOTO",
+      "exibir": "Esgoto",
+      "dica": "Água usada que vai embora"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 7,
+      "col": 4,
+      "resposta": "OSSEO",
+      "exibir": "Ósseo",
+      "dica": "Tecido dos ossos"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 7,
+      "col": 6,
+      "resposta": "DENGUE",
+      "exibir": "Dengue",
+      "dica": "Doença transmitida pelo Aedes"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 8,
+      "col": 2,
+      "resposta": "SISTEMA",
+      "exibir": "Sistema",
+      "dica": "Conjunto de órgãos que trabalham juntos"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 10,
+      "col": 6,
+      "resposta": "GEADA",
+      "exibir": "Geada",
+      "dica": "Gelo fino sobre a superfície no frio"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 11,
+      "col": 0,
+      "resposta": "LATAO",
+      "exibir": "Latão",
+      "dica": "Liga de cobre e zinco"
+    },
+    {
+      "num": 15,
+      "dir": "H",
+      "lin": 12,
+      "col": 5,
+      "resposta": "TESTE",
+      "exibir": "Teste",
+      "dica": "Prova que checa uma ideia"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-18T08:43:17.516Z"
+}

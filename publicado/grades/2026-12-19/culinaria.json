@@ -1,0 +1,139 @@
+{
+  "schema": 3,
+  "id": "2026-12-19-culinaria",
+  "origem": "diaria",
+  "data": "2026-12-19",
+  "tema": "culinaria",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 0,
+      "resposta": "QUINDIM",
+      "exibir": "Quindim",
+      "dica": "Doce amarelo de gema e coco"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 6,
+      "resposta": "MIOJO",
+      "exibir": "Miojo",
+      "dica": "Macarrão instantâneo"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 8,
+      "resposta": "CLARA",
+      "exibir": "Clara",
+      "dica": "Parte transparente do ovo"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 2,
+      "col": 1,
+      "resposta": "MANDIOCA",
+      "exibir": "Mandioca",
+      "dica": "Raiz que vira farinha"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 2,
+      "col": 2,
+      "resposta": "AROMA",
+      "exibir": "Aroma",
+      "dica": "Perfume da comida"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 4,
+      "col": 1,
+      "resposta": "PORCAO",
+      "exibir": "Porção",
+      "dica": "Quantidade servida"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 4,
+      "col": 4,
+      "resposta": "CHANTILLY",
+      "exibir": "Chantilly",
+      "dica": "Creme batido que cobre sobremesas"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 5,
+      "col": 7,
+      "resposta": "ENGOLIR",
+      "exibir": "Engolir",
+      "dica": "Passar o alimento para o estômago"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 5,
+      "col": 9,
+      "resposta": "TOALHA",
+      "exibir": "Toalha",
+      "dica": "Cobre a mesa"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 6,
+      "col": 1,
+      "resposta": "CASADINHO",
+      "exibir": "Casadinho",
+      "dica": "Biscoito recheado de doce de leite"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 6,
+      "col": 1,
+      "resposta": "COCADA",
+      "exibir": "Cocada",
+      "dica": "Doce de coco em barra ou colher"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 8,
+      "col": 6,
+      "resposta": "MOELA",
+      "exibir": "Moela",
+      "dica": "Víscera da galinha"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 9,
+      "col": 1,
+      "resposta": "AIPIM",
+      "exibir": "Aipim",
+      "dica": "Mandioca no Sudeste"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 11,
+      "col": 0,
+      "resposta": "PAELLA",
+      "exibir": "Paella",
+      "dica": "Arroz espanhol de frutos do mar"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-18T08:43:16.739Z"
+}

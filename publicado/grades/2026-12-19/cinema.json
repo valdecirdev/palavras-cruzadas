@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-19-cinema",
+  "origem": "diaria",
+  "data": "2026-12-19",
+  "tema": "cinema",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 1,
+      "resposta": "COCO",
+      "exibir": "Coco",
+      "dica": "Animação mexicana sobre o Dia dos Mortos"
+    },
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 1,
+      "resposta": "CHAVES",
+      "exibir": "Chaves",
+      "dica": "Menino do barril em série"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 10,
+      "resposta": "PLANO",
+      "exibir": "Plano",
+      "dica": "Maneira de enquadrar a cena"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 5,
+      "resposta": "BERGMAN",
+      "exibir": "Bergman",
+      "dica": "Ingmar, mestre sueco do cinema"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 2,
+      "col": 4,
+      "resposta": "REPLICA",
+      "exibir": "Réplica",
+      "dica": "Resposta rápida do ator"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 2,
+      "col": 8,
+      "resposta": "INCRIVEL",
+      "exibir": "Incrível",
+      "dica": "Adjetivo da família de super-heróis"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 4,
+      "col": 0,
+      "resposta": "PERSEGUICAO",
+      "exibir": "Perseguição",
+      "dica": "Cena de carros em alta velocidade"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 6,
+      "col": 2,
+      "resposta": "CAVALEIRO",
+      "exibir": "Cavaleiro",
+      "dica": "Herói de armadura nos filmes medievais"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 6,
+      "col": 3,
+      "resposta": "ATOR",
+      "exibir": "Ator",
+      "dica": "Interpreta personagens"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 7,
+      "col": 1,
+      "resposta": "TAPETE",
+      "exibir": "Tapete",
+      "dica": "Passarela vermelha de estreias"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 8,
+      "col": 1,
+      "resposta": "ATO",
+      "exibir": "Ato",
+      "dica": "Divisão do teatro ou do roteiro"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 8,
+      "col": 10,
+      "resposta": "DANCA",
+      "exibir": "Dança",
+      "dica": "Arte dos musicais"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 9,
+      "col": 5,
+      "resposta": "EMILIA",
+      "exibir": "Emília",
+      "dica": "Boneca falante do Sítio"
+    },
+    {
+      "num": 13,
+      "dir": "V",
+      "lin": 9,
+      "col": 6,
+      "resposta": "MUDO",
+      "exibir": "Mudo",
+      "dica": "Cinema anterior ao som"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 1,
+      "resposta": "ESPIAO",
+      "exibir": "Espião",
+      "dica": "Agente secreto em missões"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-18T08:43:16.263Z"
+}

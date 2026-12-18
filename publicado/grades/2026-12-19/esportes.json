@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-19-esportes",
+  "origem": "diaria",
+  "data": "2026-12-19",
+  "tema": "esportes",
+  "linhas": 13,
+  "colunas": 10,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 2,
+      "resposta": "VAR",
+      "exibir": "VAR",
+      "dica": "Tecnologia que revê lances"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 4,
+      "resposta": "GOL",
+      "exibir": "Gol",
+      "dica": "Objetivo do artilheiro"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 6,
+      "resposta": "BILHETERIA",
+      "exibir": "Bilheteria",
+      "dica": "Venda de ingressos"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 0,
+      "col": 8,
+      "resposta": "MAO",
+      "exibir": "Mão",
+      "dica": "Toque proibido ao jogador de linha"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 1,
+      "col": 1,
+      "resposta": "CAPOEIRA",
+      "exibir": "Capoeira",
+      "dica": "Luta-dança brasileira"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 3,
+      "col": 3,
+      "resposta": "SNOWBOARD",
+      "exibir": "Snowboard",
+      "dica": "Prancha de neve, em inglês"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 3,
+      "col": 9,
+      "resposta": "FOFAO",
+      "exibir": "Fofão",
+      "dica": "Levantadora lendária do vôlei"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 4,
+      "col": 0,
+      "resposta": "CRONOMETRO",
+      "exibir": "Cronômetro",
+      "dica": "Mede o tempo da prova"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 4,
+      "col": 0,
+      "resposta": "CRAQUE",
+      "exibir": "Craque",
+      "dica": "Jogador excepcional"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 6,
+      "col": 5,
+      "resposta": "ZEBRA",
+      "exibir": "Zebra",
+      "dica": "Resultado improvável"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 7,
+      "col": 2,
+      "resposta": "NBA",
+      "exibir": "NBA",
+      "dica": "Liga americana de basquete"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 8,
+      "col": 8,
+      "resposta": "GIRAR",
+      "exibir": "Girar",
+      "dica": "Mudar a direção com a bola"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 9,
+      "col": 0,
+      "resposta": "ESTATUA",
+      "exibir": "Estátua",
+      "dica": "Monumento do ídolo"
+    },
+    {
+      "num": 13,
+      "dir": "V",
+      "lin": 9,
+      "col": 1,
+      "resposta": "SET",
+      "exibir": "Set",
+      "dica": "Parte do jogo de tênis ou vôlei"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 11,
+      "col": 3,
+      "resposta": "DECISAO",
+      "exibir": "Decisão",
+      "dica": "Jogo que define o campeão"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-18T08:43:17.054Z"
+}
