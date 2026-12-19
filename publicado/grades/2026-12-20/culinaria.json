@@ -1,0 +1,139 @@
+{
+  "schema": 3,
+  "id": "2026-12-20-culinaria",
+  "origem": "diaria",
+  "data": "2026-12-20",
+  "tema": "culinaria",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 5,
+      "resposta": "FRUTA",
+      "exibir": "Fruta",
+      "dica": "Sobremesa natural e doce"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 7,
+      "resposta": "MIGNON",
+      "exibir": "Mignon",
+      "dica": "Corte nobre de carne"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 9,
+      "resposta": "GARFO",
+      "exibir": "Garfo",
+      "dica": "Talher de pontas"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 1,
+      "resposta": "INTEIRO",
+      "exibir": "Inteiro",
+      "dica": "Sem cortes"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 1,
+      "col": 3,
+      "resposta": "MARMITA",
+      "exibir": "Marmita",
+      "dica": "Comida embalada para levar"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 3,
+      "col": 3,
+      "resposta": "CONFETE",
+      "exibir": "Confete",
+      "dica": "Bolinhas coloridas de doces"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 4,
+      "col": 0,
+      "resposta": "REFOGADO",
+      "exibir": "Refogado",
+      "dica": "Cebola e alho dourados no óleo"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 7,
+      "col": 0,
+      "resposta": "POLENTA",
+      "exibir": "Polenta",
+      "dica": "Papa firme de milho"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 7,
+      "col": 0,
+      "resposta": "PASCOA",
+      "exibir": "Páscoa",
+      "dica": "Época dos ovos de chocolate"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 7,
+      "col": 5,
+      "resposta": "TAMARA",
+      "exibir": "Tâmara",
+      "dica": "Fruta doce do deserto"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 7,
+      "col": 8,
+      "resposta": "KIMCHI",
+      "exibir": "Kimchi",
+      "dica": "Conserva coreana picante"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 7,
+      "col": 10,
+      "resposta": "BADEJO",
+      "exibir": "Badejo",
+      "dica": "Peixe de carne branca firme"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 10,
+      "col": 4,
+      "resposta": "GANACHE",
+      "exibir": "Ganache",
+      "dica": "Creme de chocolate e creme de leite"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 12,
+      "col": 4,
+      "resposta": "PALMITO",
+      "exibir": "Palmito",
+      "dica": "Miolo macio de palmeira"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-19T08:30:13.352Z"
+}

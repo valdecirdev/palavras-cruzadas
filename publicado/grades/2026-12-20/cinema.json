@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-20-cinema",
+  "origem": "diaria",
+  "data": "2026-12-20",
+  "tema": "cinema",
+  "linhas": 13,
+  "colunas": 10,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 2,
+      "resposta": "FLASH",
+      "exibir": "Flash",
+      "dica": "Herói mais veloz da DC"
+    },
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 2,
+      "resposta": "FARAO",
+      "exibir": "Faraó",
+      "dica": "Rei do Egito antigo"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 1,
+      "col": 9,
+      "resposta": "BATMAN",
+      "exibir": "Batman",
+      "dica": "Cavaleiro das Trevas de Gotham"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 2,
+      "col": 1,
+      "resposta": "TRIBO",
+      "exibir": "Tribo",
+      "dica": "Grupo indígena de filmes de aventura"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 3,
+      "col": 7,
+      "resposta": "SET",
+      "exibir": "Set",
+      "dica": "Local onde se filma"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 3,
+      "col": 7,
+      "resposta": "SARGENTO",
+      "exibir": "Sargento",
+      "dica": "Instrutor de soldados"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 4,
+      "col": 1,
+      "resposta": "COMEDIA",
+      "exibir": "Comédia",
+      "dica": "Gênero feito para rir"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 4,
+      "col": 1,
+      "resposta": "CENTRAL",
+      "exibir": "Central",
+      "dica": "Do Brasil, filme indicado ao Oscar"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 4,
+      "col": 5,
+      "resposta": "DUBLE",
+      "exibir": "Dublê",
+      "dica": "Faz as cenas perigosas no lugar do ator"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 6,
+      "col": 3,
+      "resposta": "FREEMAN",
+      "exibir": "Freeman",
+      "dica": "Morgan, voz profunda"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 7,
+      "col": 1,
+      "resposta": "THRILLER",
+      "exibir": "Thriller",
+      "dica": "Gênero de tensão"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 9,
+      "col": 0,
+      "resposta": "TAKE",
+      "exibir": "Take",
+      "dica": "Cada gravação de uma cena"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 9,
+      "col": 9,
+      "resposta": "TOM",
+      "exibir": "Tom",
+      "dica": "Gato que persegue o Jerry"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 10,
+      "col": 6,
+      "resposta": "ROLO",
+      "exibir": "Rolo",
+      "dica": "Fita de filme enrolada"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 12,
+      "col": 1,
+      "resposta": "MONSTRO",
+      "exibir": "Monstro",
+      "dica": "Criatura assustadora das telas"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-19T08:30:12.966Z"
+}

@@ -1,0 +1,139 @@
+{
+  "schema": 3,
+  "id": "2026-12-20-ciencia",
+  "origem": "diaria",
+  "data": "2026-12-20",
+  "tema": "ciencia",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 1,
+      "resposta": "PULMAO",
+      "exibir": "Pulmão",
+      "dica": "Órgão da respiração"
+    },
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 1,
+      "resposta": "PULSO",
+      "exibir": "Pulso",
+      "dica": "Batimento sentido no braço"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 9,
+      "resposta": "MEDIA",
+      "exibir": "Média",
+      "dica": "Valor típico de um grupo"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 2,
+      "col": 1,
+      "resposta": "LAGARTA",
+      "exibir": "Lagarta",
+      "dica": "Fase antes da borboleta"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 4,
+      "col": 0,
+      "resposta": "CONDENSACAO",
+      "exibir": "Condensação",
+      "dica": "Passagem de gás para líquido"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 4,
+      "col": 0,
+      "resposta": "CONDUTOR",
+      "exibir": "Condutor",
+      "dica": "Material que deixa passar corrente"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 4,
+      "col": 2,
+      "resposta": "NUMERO",
+      "exibir": "Número",
+      "dica": "Quantidade em símbolo"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 4,
+      "col": 4,
+      "resposta": "ELETRICO",
+      "exibir": "Elétrico",
+      "dica": "Carro movido a bateria"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 6,
+      "col": 7,
+      "resposta": "LAGRIMA",
+      "exibir": "Lágrima",
+      "dica": "Líquido que lubrifica o olho"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 7,
+      "col": 2,
+      "resposta": "ESTUFA",
+      "exibir": "Estufa",
+      "dica": "Abrigo de plantas que retém calor"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 8,
+      "col": 10,
+      "resposta": "SEIVA",
+      "exibir": "Seiva",
+      "dica": "Líquido que circula na planta"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 10,
+      "col": 4,
+      "resposta": "CURIE",
+      "exibir": "Curie",
+      "dica": "Cientista polonesa duas vezes premiada com Nobel"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 11,
+      "col": 0,
+      "resposta": "REINO",
+      "exibir": "Reino",
+      "dica": "Maior categoria da classificação"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 12,
+      "col": 6,
+      "resposta": "BACIA",
+      "exibir": "Bacia",
+      "dica": "Osso do quadril"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-19T08:30:13.977Z"
+}

@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-20-esportes",
+  "origem": "diaria",
+  "data": "2026-12-20",
+  "tema": "esportes",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 1,
+      "resposta": "PAULISTAO",
+      "exibir": "Paulistão",
+      "dica": "Estadual de São Paulo"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 6,
+      "resposta": "CARECA",
+      "exibir": "Careca",
+      "dica": "Centroavante dos anos 80"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 1,
+      "col": 3,
+      "resposta": "CAIAQUE",
+      "exibir": "Caiaque",
+      "dica": "Barco leve de remo duplo"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 3,
+      "resposta": "COPA",
+      "exibir": "Copa",
+      "dica": "Torneio de seleções ou troféu"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 9,
+      "resposta": "EXPULSO",
+      "exibir": "Expulso",
+      "dica": "Jogador que saiu do jogo por falta grave"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 2,
+      "col": 0,
+      "resposta": "SUMO",
+      "exibir": "Sumô",
+      "dica": "Luta japonesa de grandes lutadores"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 3,
+      "col": 5,
+      "resposta": "REI",
+      "exibir": "Rei",
+      "dica": "Peça que não pode ser capturada"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 4,
+      "col": 0,
+      "resposta": "RIVAL",
+      "exibir": "Rival",
+      "dica": "Oponente de longa data"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 5,
+      "col": 5,
+      "resposta": "TABELA",
+      "exibir": "Tabela",
+      "dica": "Lista de jogos e resultados"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 5,
+      "col": 7,
+      "resposta": "BANCO",
+      "exibir": "Banco",
+      "dica": "Onde esperam os reservas"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 6,
+      "col": 4,
+      "resposta": "BOLA",
+      "exibir": "Bola",
+      "dica": "Objeto perseguido em vários jogos"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 7,
+      "col": 0,
+      "resposta": "PATROCINIO",
+      "exibir": "Patrocínio",
+      "dica": "Apoio financeiro de uma marca"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 9,
+      "col": 3,
+      "resposta": "DARDOS",
+      "exibir": "Dardos",
+      "dica": "Jogo de arremesso em alvo"
+    },
+    {
+      "num": 13,
+      "dir": "V",
+      "lin": 9,
+      "col": 5,
+      "resposta": "REMO",
+      "exibir": "Remo",
+      "dica": "Esporte de barco e pás"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 4,
+      "resposta": "BOIA",
+      "exibir": "Boia",
+      "dica": "Ajuda a flutuar"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-19T08:30:13.589Z"
+}

@@ -1,0 +1,139 @@
+{
+  "schema": 3,
+  "id": "2026-12-20-natureza",
+  "origem": "diaria",
+  "data": "2026-12-20",
+  "tema": "natureza",
+  "linhas": 12,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 1,
+      "resposta": "MONTANHA",
+      "exibir": "Montanha",
+      "dica": "Grande elevação de terra e rocha"
+    },
+    {
+      "num": 2,
+      "dir": "H",
+      "lin": 0,
+      "col": 4,
+      "resposta": "NILO",
+      "exibir": "Nilo",
+      "dica": "Longo rio do Egito"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 6,
+      "resposta": "LEITO",
+      "exibir": "Leito",
+      "dica": "Fundo do rio"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 0,
+      "col": 10,
+      "resposta": "PORTEIRA",
+      "exibir": "Porteira",
+      "dica": "Portão de fazenda"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 1,
+      "col": 3,
+      "resposta": "BRISA",
+      "exibir": "Brisa",
+      "dica": "Vento suave"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 1,
+      "col": 8,
+      "resposta": "PLANTIO",
+      "exibir": "Plantio",
+      "dica": "Ato de semear"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 2,
+      "col": 3,
+      "resposta": "RECICLAR",
+      "exibir": "Reciclar",
+      "dica": "Aproveitar de novo"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 4,
+      "col": 0,
+      "resposta": "PASSARO",
+      "exibir": "Pássaro",
+      "dica": "Animal de penas que voa"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 6,
+      "col": 6,
+      "resposta": "JASMIM",
+      "exibir": "Jasmim",
+      "dica": "Flor branca de perfume intenso"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 7,
+      "col": 3,
+      "resposta": "FUMAROLA",
+      "exibir": "Fumarola",
+      "dica": "Saída de gás vulcânico"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 7,
+      "col": 3,
+      "resposta": "FENDA",
+      "exibir": "Fenda",
+      "dica": "Rachadura na rocha"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 9,
+      "col": 0,
+      "resposta": "CISNE",
+      "exibir": "Cisne",
+      "dica": "Ave elegante de pescoço curvo"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 10,
+      "col": 5,
+      "resposta": "GIRAFA",
+      "exibir": "Girafa",
+      "dica": "Animal de pescoço comprido"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 11,
+      "col": 0,
+      "resposta": "DUNAS",
+      "exibir": "Dunas",
+      "dica": "Montes de areia"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-19T08:30:12.810Z"
+}
