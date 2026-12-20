@@ -1,0 +1,139 @@
+{
+  "schema": 3,
+  "id": "2026-12-21-natureza",
+  "origem": "diaria",
+  "data": "2026-12-21",
+  "tema": "natureza",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 6,
+      "resposta": "CRATERA",
+      "exibir": "Cratera",
+      "dica": "Boca do vulcão"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 10,
+      "resposta": "TRIGO",
+      "exibir": "Trigo",
+      "dica": "Cereal de espigas"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 1,
+      "col": 1,
+      "resposta": "TEMPORAL",
+      "exibir": "Temporal",
+      "dica": "Chuva forte com vento"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 3,
+      "col": 0,
+      "resposta": "CAULE",
+      "exibir": "Caule",
+      "dica": "Sustenta a planta"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 3,
+      "col": 0,
+      "resposta": "CARDUME",
+      "exibir": "Cardume",
+      "dica": "Grupo de peixes"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 3,
+      "col": 3,
+      "resposta": "LAGARTIXA",
+      "exibir": "Lagartixa",
+      "dica": "Réptil pequeno de paredes"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 4,
+      "col": 5,
+      "resposta": "VENENO",
+      "exibir": "Veneno",
+      "dica": "Substância tóxica do animal"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 6,
+      "col": 3,
+      "resposta": "ALPACA",
+      "exibir": "Alpaca",
+      "dica": "Animal andino de lã macia"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 6,
+      "col": 5,
+      "resposta": "PINGUIM",
+      "exibir": "Pinguim",
+      "dica": "Ave que não voa e vive no gelo"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 6,
+      "col": 7,
+      "resposta": "COLMEIA",
+      "exibir": "Colmeia",
+      "dica": "Casa das abelhas"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 6,
+      "col": 10,
+      "resposta": "PIOLHO",
+      "exibir": "Piolho",
+      "dica": "Parasita do cabelo"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 8,
+      "col": 7,
+      "resposta": "LIXO",
+      "exibir": "Lixo",
+      "dica": "Resíduo descartado"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 9,
+      "col": 0,
+      "resposta": "ESTIAGEM",
+      "exibir": "Estiagem",
+      "dica": "Falta prolongada de chuva"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 11,
+      "col": 0,
+      "resposta": "PARASITISMO",
+      "exibir": "Parasitismo",
+      "dica": "Relação em que um vive à custa do outro"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-20T08:42:50.794Z"
+}

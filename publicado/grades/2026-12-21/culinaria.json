@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-21-culinaria",
+  "origem": "diaria",
+  "data": "2026-12-21",
+  "tema": "culinaria",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 4,
+      "resposta": "ALGODAO",
+      "exibir": "Algodão",
+      "dica": "Doce de açúcar de feira"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 6,
+      "resposta": "GELO",
+      "exibir": "Gelo",
+      "dica": "Cubos para resfriar a bebida"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 9,
+      "resposta": "AMEIXA",
+      "exibir": "Ameixa",
+      "dica": "Fruta roxa que vira passa"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 3,
+      "resposta": "GOMAS",
+      "exibir": "Gomas",
+      "dica": "Doces de gelatina"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 2,
+      "col": 1,
+      "resposta": "PROVOLONE",
+      "exibir": "Provolone",
+      "dica": "Queijo defumado do churrasco"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 2,
+      "col": 1,
+      "resposta": "PATO",
+      "exibir": "Pato",
+      "dica": "Ave do magret"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 4,
+      "col": 7,
+      "resposta": "GRAO",
+      "exibir": "Grão",
+      "dica": "Semente de leguminosa"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 5,
+      "col": 3,
+      "resposta": "SANGRIA",
+      "exibir": "Sangria",
+      "dica": "Vinho com frutas picadas"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 5,
+      "col": 4,
+      "resposta": "AZEDINHO",
+      "exibir": "Azedinho",
+      "dica": "Levemente ácido"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 7,
+      "col": 2,
+      "resposta": "FRESCO",
+      "exibir": "Fresco",
+      "dica": "Recém-colhido"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 7,
+      "col": 6,
+      "resposta": "CHA",
+      "exibir": "Chá",
+      "dica": "Infusão de ervas"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 8,
+      "col": 1,
+      "resposta": "CRU",
+      "exibir": "Cru",
+      "dica": "Sem cozimento"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 8,
+      "col": 8,
+      "resposta": "TALO",
+      "exibir": "Talo",
+      "dica": "Haste de legumes"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 9,
+      "col": 0,
+      "resposta": "GRUMIXAMA",
+      "exibir": "Grumixama",
+      "dica": "Fruta roxa da Mata Atlântica"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 11,
+      "col": 3,
+      "resposta": "CHURRO",
+      "exibir": "Churro",
+      "dica": "Doce frito e comprido"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-20T08:42:51.341Z"
+}

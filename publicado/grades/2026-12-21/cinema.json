@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-21-cinema",
+  "origem": "diaria",
+  "data": "2026-12-21",
+  "tema": "cinema",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 3,
+      "resposta": "JASMINE",
+      "exibir": "Jasmine",
+      "dica": "Princesa de Agrabah"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 5,
+      "resposta": "RECRUTA",
+      "exibir": "Recruta",
+      "dica": "Soldado novo"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 9,
+      "resposta": "FRAJOLA",
+      "exibir": "Frajola",
+      "dica": "Gato que persegue o Piu-Piu"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 1,
+      "col": 3,
+      "resposta": "AVENTURA",
+      "exibir": "Aventura",
+      "dica": "Gênero de jornadas e descobertas"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 1,
+      "col": 7,
+      "resposta": "TRISTEZA",
+      "exibir": "Tristeza",
+      "dica": "Emoção azul de \"Divertida Mente\""
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 2,
+      "col": 1,
+      "resposta": "MINNIE",
+      "exibir": "Minnie",
+      "dica": "Namorada do Mickey"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 3,
+      "col": 5,
+      "resposta": "REI",
+      "exibir": "Rei",
+      "dica": "Soberano nos filmes de época"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 6,
+      "col": 0,
+      "resposta": "CINEMATECA",
+      "exibir": "Cinemateca",
+      "dica": "Arquivo que guarda filmes antigos"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 6,
+      "col": 4,
+      "resposta": "MARVEL",
+      "exibir": "Marvel",
+      "dica": "Casa dos Vingadores"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 7,
+      "col": 10,
+      "resposta": "TOQUIO",
+      "exibir": "Tóquio",
+      "dica": "Capital japonesa dos filmes de Godzilla"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 8,
+      "col": 3,
+      "resposta": "FRACASSO",
+      "exibir": "Fracasso",
+      "dica": "Filme que ninguém quis ver"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 9,
+      "col": 1,
+      "resposta": "ROBO",
+      "exibir": "Robô",
+      "dica": "Máquina humanoide da ficção"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 10,
+      "col": 0,
+      "resposta": "CONNERY",
+      "exibir": "Connery",
+      "dica": "Sean, o primeiro 007 clássico"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 0,
+      "resposta": "DOCE",
+      "exibir": "Doce",
+      "dica": "Bala vendida na bomboniere"
+    },
+    {
+      "num": 15,
+      "dir": "H",
+      "lin": 12,
+      "col": 6,
+      "resposta": "EPICO",
+      "exibir": "Épico",
+      "dica": "Filme de grandes batalhas e aventuras"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-20T08:42:50.931Z"
+}

@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-21-esportes",
+  "origem": "diaria",
+  "data": "2026-12-21",
+  "tema": "esportes",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 0,
+      "resposta": "SALTO",
+      "exibir": "Salto",
+      "dica": "Prova de altura ou distância"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 8,
+      "resposta": "MARTA",
+      "exibir": "Marta",
+      "dica": "Maior artilheira da seleção feminina brasileira"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 10,
+      "resposta": "TACA",
+      "exibir": "Taça",
+      "dica": "Prêmio de campeão"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 1,
+      "col": 3,
+      "resposta": "CABECADA",
+      "exibir": "Cabeçada",
+      "dica": "Bola jogada com a testa"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 3,
+      "resposta": "CAMISA",
+      "exibir": "Camisa",
+      "dica": "Uniforme do time"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 2,
+      "col": 0,
+      "resposta": "LIGA",
+      "exibir": "Liga",
+      "dica": "Conjunto de clubes numa competição"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 3,
+      "col": 5,
+      "resposta": "YOGA",
+      "exibir": "Yoga",
+      "dica": "Prática de posturas e respiração"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 4,
+      "col": 3,
+      "resposta": "IRONMAN",
+      "exibir": "Ironman",
+      "dica": "Triatlo de longuíssima duração"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 5,
+      "col": 1,
+      "resposta": "CATRACA",
+      "exibir": "Catraca",
+      "dica": "Passagem de entrada no estádio"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 6,
+      "col": 0,
+      "resposta": "MARACANA",
+      "exibir": "Maracanã",
+      "dica": "Estádio carioca de 1950"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 8,
+      "col": 0,
+      "resposta": "PROMOVIDO",
+      "exibir": "Promovido",
+      "dica": "Time que subiu de divisão"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 8,
+      "col": 3,
+      "resposta": "MATAR",
+      "exibir": "Matar",
+      "dica": "No peito, controlar a bola no ar"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 8,
+      "col": 5,
+      "resposta": "VOLEI",
+      "exibir": "Vôlei",
+      "dica": "Esporte de rede e saque"
+    },
+    {
+      "num": 13,
+      "dir": "V",
+      "lin": 8,
+      "col": 7,
+      "resposta": "DIDI",
+      "exibir": "Didi",
+      "dica": "Mestre da folha seca"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 2,
+      "resposta": "AREIA",
+      "exibir": "Areia",
+      "dica": "Piso do vôlei de praia"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-20T08:42:51.823Z"
+}

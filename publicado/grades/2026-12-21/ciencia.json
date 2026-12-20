@@ -1,0 +1,139 @@
+{
+  "schema": 3,
+  "id": "2026-12-21-ciencia",
+  "origem": "diaria",
+  "data": "2026-12-21",
+  "tema": "ciencia",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 3,
+      "resposta": "SODIO",
+      "exibir": "Sódio",
+      "dica": "Metal que reage com a água"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 7,
+      "resposta": "FAUNA",
+      "exibir": "Fauna",
+      "dica": "Conjunto dos animais de uma região"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 1,
+      "col": 2,
+      "resposta": "LOGICA",
+      "exibir": "Lógica",
+      "dica": "Raciocínio ordenado"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 2,
+      "col": 10,
+      "resposta": "PROGRAMADOR",
+      "exibir": "Programador",
+      "dica": "Escreve códigos"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 3,
+      "col": 3,
+      "resposta": "INVENTOR",
+      "exibir": "Inventor",
+      "dica": "Quem cria uma novidade útil"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 5,
+      "col": 0,
+      "resposta": "REPRESA",
+      "exibir": "Represa",
+      "dica": "Acumula água de rio"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 5,
+      "col": 4,
+      "resposta": "MINUTO",
+      "exibir": "Minuto",
+      "dica": "Sessenta segundos"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 5,
+      "col": 6,
+      "resposta": "MEDULA",
+      "exibir": "Medula",
+      "dica": "Cordão nervoso dentro da coluna"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 6,
+      "col": 3,
+      "resposta": "HIBERNAR",
+      "exibir": "Hibernar",
+      "dica": "Dormir durante o inverno"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 8,
+      "col": 2,
+      "resposta": "FUNGO",
+      "exibir": "Fungo",
+      "dica": "Organismo dos cogumelos"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 8,
+      "col": 8,
+      "resposta": "LITRO",
+      "exibir": "Litro",
+      "dica": "Unidade de volume do dia a dia"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 9,
+      "col": 6,
+      "resposta": "LAIKA",
+      "exibir": "Laika",
+      "dica": "Cadela enviada ao espaço"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 10,
+      "col": 0,
+      "resposta": "SINTOMA",
+      "exibir": "Sintoma",
+      "dica": "Sinal da doença"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 1,
+      "resposta": "COGUMELO",
+      "exibir": "Cogumelo",
+      "dica": "Fungo comestível"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-20T08:42:52.209Z"
+}
