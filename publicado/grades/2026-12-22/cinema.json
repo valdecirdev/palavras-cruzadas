@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-22-cinema",
+  "origem": "diaria",
+  "data": "2026-12-22",
+  "tema": "cinema",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 3,
+      "resposta": "SIMBA",
+      "exibir": "Simba",
+      "dica": "Leãozinho de \"O Rei Leão\""
+    },
+    {
+      "num": 2,
+      "dir": "H",
+      "lin": 1,
+      "col": 0,
+      "resposta": "INDIO",
+      "exibir": "Índio",
+      "dica": "Personagem do faroeste e do Brasil colonial"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 1,
+      "col": 0,
+      "resposta": "ILHA",
+      "exibir": "Ilha",
+      "dica": "Cenário de \"Lost\" e de náufragos"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 7,
+      "resposta": "ZOOM",
+      "exibir": "Zoom",
+      "dica": "Aproximação rápida da imagem"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 2,
+      "col": 5,
+      "resposta": "SUPERPODER",
+      "exibir": "Superpoder",
+      "dica": "Habilidade especial do herói"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 2,
+      "col": 7,
+      "resposta": "OBRA",
+      "exibir": "Obra",
+      "dica": "Peça-prima de um grande diretor"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 2,
+      "col": 10,
+      "resposta": "AMOR",
+      "exibir": "Amor",
+      "dica": "Tema dos romances"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 3,
+      "col": 3,
+      "resposta": "BRUNO",
+      "exibir": "Bruno",
+      "dica": "Tio tema de \"Não falamos sobre...\""
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 4,
+      "col": 7,
+      "resposta": "MEDO",
+      "exibir": "Medo",
+      "dica": "Sentimento explorado no terror"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 5,
+      "col": 1,
+      "resposta": "GODZILLA",
+      "exibir": "Godzilla",
+      "dica": "Monstro japonês que ataca cidades"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 6,
+      "col": 0,
+      "resposta": "FOTOGRAFOS",
+      "exibir": "Fotógrafos",
+      "dica": "Disparam flashes na estreia"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 6,
+      "col": 9,
+      "resposta": "SNOOPY",
+      "exibir": "Snoopy",
+      "dica": "Cachorro dos quadrinhos Peanuts"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 8,
+      "col": 3,
+      "resposta": "PRODUTOR",
+      "exibir": "Produtor",
+      "dica": "Quem cuida do dinheiro de um filme"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 10,
+      "col": 0,
+      "resposta": "GLAUBER",
+      "exibir": "Glauber",
+      "dica": "Cineasta do Cinema Novo brasileiro"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 0,
+      "resposta": "PANDA",
+      "exibir": "Panda",
+      "dica": "Urso gordinho de preto e branco"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-21T09:36:12.307Z"
+}

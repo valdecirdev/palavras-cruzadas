@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-22-esportes",
+  "origem": "diaria",
+  "data": "2026-12-22",
+  "tema": "esportes",
+  "linhas": 12,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 2,
+      "resposta": "FINTA",
+      "exibir": "Finta",
+      "dica": "Gingado para enganar o marcador"
+    },
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 2,
+      "resposta": "FISCAL",
+      "exibir": "Fiscal",
+      "dica": "Verifica as regras do jogo"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 6,
+      "resposta": "AQUECIMENTO",
+      "exibir": "Aquecimento",
+      "dica": "Preparação antes da partida"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 8,
+      "resposta": "KARATE",
+      "exibir": "Karatê",
+      "dica": "Arte marcial japonesa de golpes"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 0,
+      "col": 10,
+      "resposta": "JUDO",
+      "exibir": "Judô",
+      "dica": "Arte marcial de origem japonesa"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 3,
+      "col": 2,
+      "resposta": "CALDERANO",
+      "exibir": "Calderano",
+      "dica": "Hugo, mesa-tenista brasileiro de elite"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 4,
+      "col": 0,
+      "resposta": "APITO",
+      "exibir": "Apito",
+      "dica": "Instrumento do árbitro"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 5,
+      "col": 0,
+      "resposta": "PELE",
+      "exibir": "Pelé",
+      "dica": "Rei do futebol"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 5,
+      "col": 5,
+      "resposta": "TIME",
+      "exibir": "Time",
+      "dica": "Grupo que joga junto"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 5,
+      "col": 10,
+      "resposta": "CADARCO",
+      "exibir": "Cadarço",
+      "dica": "Amarra o calçado"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 7,
+      "col": 2,
+      "resposta": "MATE",
+      "exibir": "Mate",
+      "dica": "Fim da partida de xadrez"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 7,
+      "col": 8,
+      "resposta": "DISCO",
+      "exibir": "Disco",
+      "dica": "Peso circular lançado no atletismo"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 8,
+      "col": 2,
+      "resposta": "ARGENTINA",
+      "exibir": "Argentina",
+      "dica": "Tricampeã mundial de Messi"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 10,
+      "col": 0,
+      "resposta": "PRESSAO",
+      "exibir": "Pressão",
+      "dica": "Marcação alta sobre o rival"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 11,
+      "col": 7,
+      "resposta": "JOGO",
+      "exibir": "Jogo",
+      "dica": "Disputa com regras"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-21T09:36:13.384Z"
+}

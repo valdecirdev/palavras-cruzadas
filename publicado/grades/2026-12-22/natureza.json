@@ -1,0 +1,139 @@
+{
+  "schema": 3,
+  "id": "2026-12-22-natureza",
+  "origem": "diaria",
+  "data": "2026-12-22",
+  "tema": "natureza",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 0,
+      "resposta": "SUCULENTA",
+      "exibir": "Suculenta",
+      "dica": "Planta que guarda água nas folhas"
+    },
+    {
+      "num": 2,
+      "dir": "H",
+      "lin": 0,
+      "col": 3,
+      "resposta": "PEIXE",
+      "exibir": "Peixe",
+      "dica": "Vive na água e respira por guelras"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 4,
+      "resposta": "EROSAO",
+      "exibir": "Erosão",
+      "dica": "Desgaste do solo pela água e pelo vento"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 8,
+      "resposta": "BARATA",
+      "exibir": "Barata",
+      "dica": "Inseto doméstico noturno"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 2,
+      "col": 0,
+      "resposta": "CENTOPEIA",
+      "exibir": "Centopeia",
+      "dica": "Animal de muitas patas"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 4,
+      "col": 0,
+      "resposta": "LAMBARI",
+      "exibir": "Lambari",
+      "dica": "Peixinho prateado"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 4,
+      "col": 2,
+      "resposta": "MOSQUITO",
+      "exibir": "Mosquito",
+      "dica": "Inseto que zumbe e pica"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 5,
+      "col": 7,
+      "resposta": "ATUM",
+      "exibir": "Atum",
+      "dica": "Peixe grande do oceano"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 6,
+      "col": 5,
+      "resposta": "CRAVO",
+      "exibir": "Cravo",
+      "dica": "Flor perfumada"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 7,
+      "col": 9,
+      "resposta": "MICO",
+      "exibir": "Mico",
+      "dica": "Macaco pequeno"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 8,
+      "col": 4,
+      "resposta": "JABUTI",
+      "exibir": "Jabuti",
+      "dica": "Réptil de casco alto que vive em terra"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 8,
+      "col": 7,
+      "resposta": "URUBU",
+      "exibir": "Urubu",
+      "dica": "Ave escura que come carniça"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 10,
+      "col": 0,
+      "resposta": "CATETO",
+      "exibir": "Cateto",
+      "dica": "Porco-do-mato menor"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 3,
+      "resposta": "PERFUME",
+      "exibir": "Perfume",
+      "dica": "Cheiro da flor"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-21T09:36:12.141Z"
+}

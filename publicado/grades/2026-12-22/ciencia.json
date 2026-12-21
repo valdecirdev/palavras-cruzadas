@@ -1,0 +1,139 @@
+{
+  "schema": 3,
+  "id": "2026-12-22-ciencia",
+  "origem": "diaria",
+  "data": "2026-12-22",
+  "tema": "ciencia",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 0,
+      "resposta": "GEOGRAFIA",
+      "exibir": "Geografia",
+      "dica": "Ciência dos lugares"
+    },
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 0,
+      "resposta": "GENOMA",
+      "exibir": "Genoma",
+      "dica": "Conjunto de todos os genes"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 6,
+      "resposta": "FUMACA",
+      "exibir": "Fumaça",
+      "dica": "Resíduo visível da queima"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 10,
+      "resposta": "CALCIO",
+      "exibir": "Cálcio",
+      "dica": "Mineral dos ossos e dentes"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 2,
+      "col": 2,
+      "resposta": "SAMAMBAIA",
+      "exibir": "Samambaia",
+      "dica": "Planta de folhas recortadas sem flores"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 4,
+      "col": 2,
+      "resposta": "MULETA",
+      "exibir": "Muleta",
+      "dica": "Apoio para andar"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 4,
+      "col": 4,
+      "resposta": "COLUNA",
+      "exibir": "Coluna",
+      "dica": "Eixo ósseo das costas"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 5,
+      "col": 0,
+      "resposta": "AGUDO",
+      "exibir": "Agudo",
+      "dica": "Som fino"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 6,
+      "col": 7,
+      "resposta": "PROTESE",
+      "exibir": "Prótese",
+      "dica": "Peça que substitui parte do corpo"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 8,
+      "col": 0,
+      "resposta": "BOTANICO",
+      "exibir": "Botânico",
+      "dica": "Cientista das plantas"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 8,
+      "col": 0,
+      "resposta": "BALAO",
+      "exibir": "Balão",
+      "dica": "Veículo que sobe com ar quente"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 8,
+      "col": 9,
+      "resposta": "CURA",
+      "exibir": "Cura",
+      "dica": "Fim de uma doença"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 10,
+      "col": 5,
+      "resposta": "CHEIRO",
+      "exibir": "Cheiro",
+      "dica": "Percebido pelo nariz"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 12,
+      "col": 2,
+      "resposta": "VOLUME",
+      "exibir": "Volume",
+      "dica": "Espaço ocupado por um corpo"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-21T09:36:13.849Z"
+}

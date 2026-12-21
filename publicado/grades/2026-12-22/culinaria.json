@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-22-culinaria",
+  "origem": "diaria",
+  "data": "2026-12-22",
+  "tema": "culinaria",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 7,
+      "resposta": "TORRESMO",
+      "exibir": "Torresmo",
+      "dica": "Pele de porco frita e crocante"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 9,
+      "resposta": "ASSAR",
+      "exibir": "Assar",
+      "dica": "Cozinhar no forno"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 5,
+      "resposta": "CURCUMA",
+      "exibir": "Cúrcuma",
+      "dica": "Tempero amarelo em pó"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 2,
+      "col": 3,
+      "resposta": "CHURROS",
+      "exibir": "Churros",
+      "dica": "Massa frita com doce de leite"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 4,
+      "col": 2,
+      "resposta": "LANCHE",
+      "exibir": "Lanche",
+      "dica": "Refeição leve entre as principais"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 5,
+      "col": 10,
+      "resposta": "MERCADO",
+      "exibir": "Mercado",
+      "dica": "Lugar de compras de alimentos"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 6,
+      "col": 3,
+      "resposta": "BISTECA",
+      "exibir": "Bisteca",
+      "dica": "Corte de porco com osso"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 6,
+      "col": 7,
+      "resposta": "MATE",
+      "exibir": "Mate",
+      "dica": "Chá gelado da praia"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 7,
+      "col": 1,
+      "resposta": "GUISADO",
+      "exibir": "Guisado",
+      "dica": "Carne cozida com molho"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 7,
+      "col": 1,
+      "resposta": "GOMA",
+      "exibir": "Goma",
+      "dica": "Polvilho hidratado da tapioca"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 9,
+      "col": 3,
+      "resposta": "TAPAS",
+      "exibir": "Tapas",
+      "dica": "Petiscos espanhóis"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 9,
+      "col": 5,
+      "resposta": "PURE",
+      "exibir": "Purê",
+      "dica": "Batata amassada cremosa"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 10,
+      "col": 8,
+      "resposta": "MEL",
+      "exibir": "Mel",
+      "dica": "Doce natural das abelhas"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 11,
+      "col": 3,
+      "resposta": "CARAMELO",
+      "exibir": "Caramelo",
+      "dica": "Açúcar derretido e dourado"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 0,
+      "resposta": "FUBA",
+      "exibir": "Fubá",
+      "dica": "Farinha amarela de milho"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-21T09:36:12.798Z"
+}
