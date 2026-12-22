@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-23-esportes",
+  "origem": "diaria",
+  "data": "2026-12-23",
+  "tema": "esportes",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 1,
+      "resposta": "TREINADOR",
+      "exibir": "Treinador",
+      "dica": "Quem comanda o time"
+    },
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 1,
+      "resposta": "TECNICO",
+      "exibir": "Técnico",
+      "dica": "Comanda o time à beira do campo"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 7,
+      "resposta": "DARDO",
+      "exibir": "Dardo",
+      "dica": "Lança leve do atletismo"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 10,
+      "resposta": "HEXA",
+      "exibir": "Hexa",
+      "dica": "Sexto título, sonho do torcedor"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 2,
+      "col": 4,
+      "resposta": "FLORETE",
+      "exibir": "Florete",
+      "dica": "Espada leve da esgrima"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 2,
+      "col": 4,
+      "resposta": "FELIPAO",
+      "exibir": "Felipão",
+      "dica": "Técnico do penta em 2002"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 4,
+      "col": 0,
+      "resposta": "WIMBLEDON",
+      "exibir": "Wimbledon",
+      "dica": "Torneio inglês de grama"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 4,
+      "col": 6,
+      "resposta": "DUELO",
+      "exibir": "Duelo",
+      "dica": "Confronto direto"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 6,
+      "col": 4,
+      "resposta": "PREPARO",
+      "exibir": "Preparo",
+      "dica": "Condição física do atleta"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 6,
+      "col": 9,
+      "resposta": "RINGUE",
+      "exibir": "Ringue",
+      "dica": "Quadrilátero do boxe"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 8,
+      "col": 3,
+      "resposta": "SOCO",
+      "exibir": "Soco",
+      "dica": "Golpe do boxe"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 8,
+      "col": 3,
+      "resposta": "SURFE",
+      "exibir": "Surfe",
+      "dica": "Esporte sobre as ondas"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 10,
+      "col": 0,
+      "resposta": "TETRA",
+      "exibir": "Tetra",
+      "dica": "Quarto título do Brasil"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 11,
+      "col": 5,
+      "resposta": "LANCE",
+      "exibir": "Lance",
+      "dica": "Jogada importante da partida"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 12,
+      "col": 0,
+      "resposta": "BIKE",
+      "exibir": "Bike",
+      "dica": "Bicicleta em inglês"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-22T09:30:19.295Z"
+}

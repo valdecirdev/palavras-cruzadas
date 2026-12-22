@@ -1,0 +1,139 @@
+{
+  "schema": 3,
+  "id": "2026-12-23-culinaria",
+  "origem": "diaria",
+  "data": "2026-12-23",
+  "tema": "culinaria",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 5,
+      "resposta": "GRANOLA",
+      "exibir": "Granola",
+      "dica": "Mistura crocante de aveia e mel"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 7,
+      "resposta": "KIWI",
+      "exibir": "Kiwi",
+      "dica": "Fruta verde de pele peluda"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 1,
+      "resposta": "BALCAO",
+      "exibir": "Balcão",
+      "dica": "Local de atender e comer em pé"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 1,
+      "col": 3,
+      "resposta": "CARRINHO",
+      "exibir": "Carrinho",
+      "dica": "Veículo das compras"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 3,
+      "col": 10,
+      "resposta": "CROSTA",
+      "exibir": "Crosta",
+      "dica": "Parte dura do pão"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 4,
+      "col": 1,
+      "resposta": "COADOR",
+      "exibir": "Coador",
+      "dica": "Separa o café do pó"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 4,
+      "col": 8,
+      "resposta": "BAGUETE",
+      "exibir": "Baguete",
+      "dica": "Pão francês longo e fino"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 6,
+      "col": 0,
+      "resposta": "TONICA",
+      "exibir": "Tônica",
+      "dica": "Água com gás e quinino"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 6,
+      "col": 0,
+      "resposta": "TOMATE",
+      "exibir": "Tomate",
+      "dica": "Fruto vermelho do molho"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 6,
+      "col": 4,
+      "resposta": "CURRY",
+      "exibir": "Curry",
+      "dica": "Mistura indiana de especiarias"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 7,
+      "col": 6,
+      "resposta": "VATAPA",
+      "exibir": "Vatapá",
+      "dica": "Creme baiano de pão, camarão e dendê"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 8,
+      "col": 2,
+      "resposta": "MORTADELA",
+      "exibir": "Mortadela",
+      "dica": "Embutido de fatias grossas, o sanduíche de São Paulo"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 10,
+      "col": 6,
+      "resposta": "AVEIA",
+      "exibir": "Aveia",
+      "dica": "Cereal dos mingaus"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 12,
+      "col": 2,
+      "resposta": "DESCASCAR",
+      "exibir": "Descascar",
+      "dica": "Tirar a casca da fruta"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-22T09:30:19.061Z"
+}

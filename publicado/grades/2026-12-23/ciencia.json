@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-23-ciencia",
+  "origem": "diaria",
+  "data": "2026-12-23",
+  "tema": "ciencia",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 6,
+      "resposta": "LAVA",
+      "exibir": "Lava",
+      "dica": "Rocha derretida que escorre do vulcão"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 9,
+      "resposta": "REPOUSO",
+      "exibir": "Repouso",
+      "dica": "Sem se mover"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 1,
+      "col": 5,
+      "resposta": "CARIE",
+      "exibir": "Cárie",
+      "dica": "Buraco no dente"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 3,
+      "col": 1,
+      "resposta": "CRUSTACEO",
+      "exibir": "Crustáceo",
+      "dica": "Animal como caranguejo e camarão"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 3,
+      "col": 1,
+      "resposta": "CHUMBO",
+      "exibir": "Chumbo",
+      "dica": "Metal pesado e tóxico"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 3,
+      "col": 4,
+      "resposta": "SUPERNOVA",
+      "exibir": "Supernova",
+      "dica": "Explosão final de estrela gigante"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 3,
+      "col": 7,
+      "resposta": "CRISTALINO",
+      "exibir": "Cristalino",
+      "dica": "Lente natural do olho"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 6,
+      "col": 4,
+      "resposta": "EROSAO",
+      "exibir": "Erosão",
+      "dica": "Desgaste do solo pelo vento ou água"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 8,
+      "col": 4,
+      "resposta": "NASA",
+      "exibir": "Nasa",
+      "dica": "Agência espacial americana"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 8,
+      "col": 9,
+      "resposta": "TERRA",
+      "exibir": "Terra",
+      "dica": "Planeta onde vivemos"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 9,
+      "col": 2,
+      "resposta": "DNA",
+      "exibir": "DNA",
+      "dica": "Molécula que guarda o código genético"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 10,
+      "col": 0,
+      "resposta": "ECO",
+      "exibir": "Eco",
+      "dica": "Som que volta ao bater num obstáculo"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 10,
+      "col": 6,
+      "resposta": "VIDRO",
+      "exibir": "Vidro",
+      "dica": "Material transparente e frágil"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 11,
+      "col": 0,
+      "resposta": "CHAMA",
+      "exibir": "Chama",
+      "dica": "Parte visível do fogo"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 5,
+      "resposta": "FLORA",
+      "exibir": "Flora",
+      "dica": "Conjunto das plantas de uma região"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-22T09:30:19.685Z"
+}

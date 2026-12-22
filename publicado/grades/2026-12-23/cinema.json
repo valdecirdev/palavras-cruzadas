@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-23-cinema",
+  "origem": "diaria",
+  "data": "2026-12-23",
+  "tema": "cinema",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 1,
+      "resposta": "ESPECIARIA",
+      "exibir": "Especiaria",
+      "dica": "Riqueza de \"Duna\""
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 3,
+      "resposta": "PREDADOR",
+      "exibir": "Predador",
+      "dica": "Caçador alienígena do cinema"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 5,
+      "resposta": "CRIME",
+      "exibir": "Crime",
+      "dica": "Base do cinema policial"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 0,
+      "col": 7,
+      "resposta": "ANEL",
+      "exibir": "Anel",
+      "dica": "Joia poderosa de \"O Senhor dos Anéis\""
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 0,
+      "col": 9,
+      "resposta": "INDIANA",
+      "exibir": "Indiana",
+      "dica": "Aventureiro arqueólogo de chicote"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 2,
+      "col": 0,
+      "resposta": "DETETIVE",
+      "exibir": "Detetive",
+      "dica": "Investiga mistérios e crimes"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 2,
+      "col": 0,
+      "resposta": "DORY",
+      "exibir": "Dory",
+      "dica": "Peixe azul de memória curta"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 3,
+      "col": 7,
+      "resposta": "LEIA",
+      "exibir": "Leia",
+      "dica": "Princesa de \"Star Wars\""
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 4,
+      "col": 0,
+      "resposta": "REMAKE",
+      "exibir": "Remake",
+      "dica": "Nova versão de um filme antigo"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 7,
+      "col": 1,
+      "resposta": "PORTMAN",
+      "exibir": "Portman",
+      "dica": "Natalie, atriz de \"Cisne Negro\""
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 7,
+      "col": 1,
+      "resposta": "POSTER",
+      "exibir": "Pôster",
+      "dica": "Cartaz de divulgação do filme"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 7,
+      "col": 4,
+      "resposta": "TITULO",
+      "exibir": "Título",
+      "dica": "Nome do filme"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 7,
+      "col": 6,
+      "resposta": "ALFRED",
+      "exibir": "Alfred",
+      "dica": "Mordomo do Batman"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 9,
+      "col": 6,
+      "resposta": "FESTA",
+      "exibir": "Festa",
+      "dica": "Cena de comemoração animada"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 11,
+      "col": 0,
+      "resposta": "REVOLVER",
+      "exibir": "Revólver",
+      "dica": "Arma do pistoleiro"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-22T09:30:18.652Z"
+}

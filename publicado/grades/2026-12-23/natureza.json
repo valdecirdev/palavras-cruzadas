@@ -1,0 +1,139 @@
+{
+  "schema": 3,
+  "id": "2026-12-23-natureza",
+  "origem": "diaria",
+  "data": "2026-12-23",
+  "tema": "natureza",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 1,
+      "resposta": "MOSCA",
+      "exibir": "Mosca",
+      "dica": "Inseto de duas asas"
+    },
+    {
+      "num": 2,
+      "dir": "H",
+      "lin": 0,
+      "col": 4,
+      "resposta": "TULIPA",
+      "exibir": "Tulipa",
+      "dica": "Flor holandesa de bulbo"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 6,
+      "resposta": "LISTRAS",
+      "exibir": "Listras",
+      "dica": "Marcas da zebra e do tigre"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 10,
+      "resposta": "TRATOR",
+      "exibir": "Trator",
+      "dica": "Máquina do campo"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 2,
+      "col": 4,
+      "resposta": "POTRO",
+      "exibir": "Potro",
+      "dica": "Cavalo novo"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 3,
+      "col": 6,
+      "resposta": "TERRA",
+      "exibir": "Terra",
+      "dica": "Solo onde as plantas crescem"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 4,
+      "col": 0,
+      "resposta": "HAMSTER",
+      "exibir": "Hamster",
+      "dica": "Roedor de estimação que corre na roda"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 4,
+      "col": 0,
+      "resposta": "HABITAT",
+      "exibir": "Habitat",
+      "dica": "Lugar onde o animal vive"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 4,
+      "col": 2,
+      "resposta": "MOLHADO",
+      "exibir": "Molhado",
+      "dica": "Cheio de água"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 7,
+      "col": 5,
+      "resposta": "LIQUEN",
+      "exibir": "Líquen",
+      "dica": "União de alga e fungo"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 7,
+      "col": 7,
+      "resposta": "SEIVA",
+      "exibir": "Seiva",
+      "dica": "Líquido que circula na planta"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 7,
+      "col": 9,
+      "resposta": "ARADO",
+      "exibir": "Arado",
+      "dica": "Instrumento de revirar a terra"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 8,
+      "col": 2,
+      "resposta": "ACAIZEIRO",
+      "exibir": "Açaizeiro",
+      "dica": "Palmeira do açaí"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 12,
+      "col": 1,
+      "resposta": "GIRINO",
+      "exibir": "Girino",
+      "dica": "Filhote de sapo"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-22T09:30:18.519Z"
+}
