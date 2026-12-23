@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-24-esportes",
+  "origem": "diaria",
+  "data": "2026-12-24",
+  "tema": "esportes",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 5,
+      "resposta": "SHEILLA",
+      "exibir": "Sheilla",
+      "dica": "Ponteira campeã olímpica do vôlei"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 10,
+      "resposta": "MARTELO",
+      "exibir": "Martelo",
+      "dica": "Esfera presa a um cabo, lançada no atletismo"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 3,
+      "resposta": "SUOR",
+      "exibir": "Suor",
+      "dica": "Líquido do esforço"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 1,
+      "col": 7,
+      "resposta": "AREA",
+      "exibir": "Área",
+      "dica": "Região onde o goleiro pega com a mão"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 3,
+      "col": 2,
+      "resposta": "RODIZIO",
+      "exibir": "Rodízio",
+      "dica": "Troca de posições no vôlei"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 5,
+      "col": 0,
+      "resposta": "CASEMIRO",
+      "exibir": "Casemiro",
+      "dica": "Volante brasileiro do Real e do United"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 5,
+      "col": 2,
+      "resposta": "BOXE",
+      "exibir": "Boxe",
+      "dica": "Luta com luvas"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 5,
+      "col": 7,
+      "resposta": "VELA",
+      "exibir": "Vela",
+      "dica": "Esporte de barcos movidos pelo vento"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 6,
+      "col": 0,
+      "resposta": "ALONGAMENTO",
+      "exibir": "Alongamento",
+      "dica": "Exercício que estica os músculos"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 8,
+      "col": 2,
+      "resposta": "ESCALACAO",
+      "exibir": "Escalação",
+      "dica": "Lista dos titulares"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 8,
+      "col": 4,
+      "resposta": "CHORO",
+      "exibir": "Choro",
+      "dica": "Reação de emoção após a derrota ou a vitória"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 8,
+      "col": 6,
+      "resposta": "LACO",
+      "exibir": "Laço",
+      "dica": "Instrumento do vaqueiro"
+    },
+    {
+      "num": 13,
+      "dir": "V",
+      "lin": 8,
+      "col": 8,
+      "resposta": "CONE",
+      "exibir": "Cone",
+      "dica": "Marcador do treino de dribles"
+    },
+    {
+      "num": 14,
+      "dir": "V",
+      "lin": 8,
+      "col": 10,
+      "resposta": "ONDA",
+      "exibir": "Onda",
+      "dica": "Terreno do surfista"
+    },
+    {
+      "num": 15,
+      "dir": "H",
+      "lin": 11,
+      "col": 0,
+      "resposta": "RETORNO",
+      "exibir": "Retorno",
+      "dica": "Volta aos jogos após uma pausa"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-23T09:02:53.585Z"
+}

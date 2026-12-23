@@ -1,0 +1,139 @@
+{
+  "schema": 3,
+  "id": "2026-12-24-ciencia",
+  "origem": "diaria",
+  "data": "2026-12-24",
+  "tema": "ciencia",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 0,
+      "resposta": "UNIDADE",
+      "exibir": "Unidade",
+      "dica": "Padrão de medida, como o metro"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 3,
+      "resposta": "DODO",
+      "exibir": "Dodô",
+      "dica": "Ave extinta que não voava"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 6,
+      "resposta": "ESMALTE",
+      "exibir": "Esmalte",
+      "dica": "Cobertura dura do dente"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 9,
+      "resposta": "PLUTAO",
+      "exibir": "Plutão",
+      "dica": "Planeta anão distante"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 2,
+      "col": 0,
+      "resposta": "EPIDERME",
+      "exibir": "Epiderme",
+      "dica": "Camada externa da pele"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 4,
+      "col": 5,
+      "resposta": "OLFATO",
+      "exibir": "Olfato",
+      "dica": "Sentido do nariz"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 5,
+      "col": 0,
+      "resposta": "INFECCAO",
+      "exibir": "Infecção",
+      "dica": "Invasão por micróbios"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 5,
+      "col": 2,
+      "resposta": "EPIDEMIA",
+      "exibir": "Epidemia",
+      "dica": "Doença que se espalha numa região"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 6,
+      "col": 4,
+      "resposta": "OCEANO",
+      "exibir": "Oceano",
+      "dica": "Grande massa de água salgada"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 6,
+      "col": 4,
+      "resposta": "ORBITA",
+      "exibir": "Órbita",
+      "dica": "Trajetória ao redor de um astro"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 6,
+      "col": 7,
+      "resposta": "ARREPIO",
+      "exibir": "Arrepio",
+      "dica": "Reação da pele ao frio"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 8,
+      "col": 4,
+      "resposta": "BOHR",
+      "exibir": "Bohr",
+      "dica": "Físico do modelo atômico"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 10,
+      "col": 0,
+      "resposta": "COMETA",
+      "exibir": "Cometa",
+      "dica": "Corpo de gelo com cauda brilhante"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 12,
+      "col": 5,
+      "resposta": "CLORO",
+      "exibir": "Cloro",
+      "dica": "Elemento que desinfeta a piscina"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-23T09:02:54.057Z"
+}

@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-24-natureza",
+  "origem": "diaria",
+  "data": "2026-12-24",
+  "tema": "natureza",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 6,
+      "resposta": "BELUGA",
+      "exibir": "Beluga",
+      "dica": "Baleia branca"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 8,
+      "resposta": "LEAO",
+      "exibir": "Leão",
+      "dica": "Rei da selva"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 1,
+      "resposta": "CUPIM",
+      "exibir": "Cupim",
+      "dica": "Inseto que devora madeira"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 1,
+      "col": 5,
+      "resposta": "REDE",
+      "exibir": "Rede",
+      "dica": "Instrumento de pesca ou de dormir"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 2,
+      "col": 4,
+      "resposta": "POLINIZADOR",
+      "exibir": "Polinizador",
+      "dica": "Abelha ou beija-flor que leva pólen"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 3,
+      "col": 1,
+      "resposta": "PICO",
+      "exibir": "Pico",
+      "dica": "Cume da montanha"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 5,
+      "col": 1,
+      "resposta": "MARITACA",
+      "exibir": "Maritaca",
+      "dica": "Pequeno papagaio verde"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 5,
+      "col": 2,
+      "resposta": "AMOREIRA",
+      "exibir": "Amoreira",
+      "dica": "Árvore da amora"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 5,
+      "col": 8,
+      "resposta": "ASA",
+      "exibir": "Asa",
+      "dica": "Membro do voo"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 6,
+      "col": 10,
+      "resposta": "VULCAO",
+      "exibir": "Vulcão",
+      "dica": "Montanha que expele lava"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 7,
+      "col": 0,
+      "resposta": "RIO",
+      "exibir": "Rio",
+      "dica": "Curso de água que corre para o mar"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 7,
+      "col": 7,
+      "resposta": "TATU",
+      "exibir": "Tatu",
+      "dica": "Animal de carapaça que se enrola"
+    },
+    {
+      "num": 13,
+      "dir": "V",
+      "lin": 8,
+      "col": 6,
+      "resposta": "POLEN",
+      "exibir": "Pólen",
+      "dica": "Pó amarelo que as flores soltam"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 9,
+      "col": 0,
+      "resposta": "PREDADOR",
+      "exibir": "Predador",
+      "dica": "Caçador de outros animais"
+    },
+    {
+      "num": 15,
+      "dir": "H",
+      "lin": 11,
+      "col": 0,
+      "resposta": "BORBOLETA",
+      "exibir": "Borboleta",
+      "dica": "Inseto de asas coloridas"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-23T09:02:52.179Z"
+}

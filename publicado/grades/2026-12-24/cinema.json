@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-24-cinema",
+  "origem": "diaria",
+  "data": "2026-12-24",
+  "tema": "cinema",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 3,
+      "resposta": "GRU",
+      "exibir": "Gru",
+      "dica": "Vilão dos Minions"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 7,
+      "resposta": "SOM",
+      "exibir": "Som",
+      "dica": "Parte sonora do filme"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 1,
+      "col": 0,
+      "resposta": "INGRESSO",
+      "exibir": "Ingresso",
+      "dica": "Bilhete para entrar na sala"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 1,
+      "resposta": "NAVIO",
+      "exibir": "Navio",
+      "dica": "Veículo de Titanic e piratas"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 3,
+      "col": 5,
+      "resposta": "ELSA",
+      "exibir": "Elsa",
+      "dica": "Princesa de \"Frozen\" que congela tudo"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 3,
+      "col": 9,
+      "resposta": "HOLOCAUSTO",
+      "exibir": "Holocausto",
+      "dica": "Tema de \"A Lista de Schindler\""
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 4,
+      "col": 0,
+      "resposta": "PISTOLEIRO",
+      "exibir": "Pistoleiro",
+      "dica": "Atirador do Velho Oeste"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 6,
+      "col": 4,
+      "resposta": "CASCAO",
+      "exibir": "Cascão",
+      "dica": "Menino que foge da água"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 6,
+      "col": 7,
+      "resposta": "CANNES",
+      "exibir": "Cannes",
+      "dica": "Cidade francesa de festival famoso"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 8,
+      "col": 2,
+      "resposta": "CORCUNDA",
+      "exibir": "Corcunda",
+      "dica": "Herói sineiro de Paris"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 8,
+      "col": 2,
+      "resposta": "CORTE",
+      "exibir": "Corte",
+      "dica": "Troca brusca entre cenas"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 8,
+      "col": 5,
+      "resposta": "CHICO",
+      "exibir": "Chicó",
+      "dica": "Amigo esperto de João Grilo"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 10,
+      "col": 0,
+      "resposta": "PIRAMIDE",
+      "exibir": "Pirâmide",
+      "dica": "Tumba monumental do Egito"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 12,
+      "col": 0,
+      "resposta": "PREMIO",
+      "exibir": "Prêmio",
+      "dica": "Troféu dado aos melhores"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 8,
+      "resposta": "VOZ",
+      "exibir": "Voz",
+      "dica": "Instrumento do dublador"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-23T09:02:52.511Z"
+}

@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-24-culinaria",
+  "origem": "diaria",
+  "data": "2026-12-24",
+  "tema": "culinaria",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 5,
+      "resposta": "PAVE",
+      "exibir": "Pavê",
+      "dica": "Sobremesa de camadas e biscoito"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 7,
+      "resposta": "JANTAR",
+      "exibir": "Jantar",
+      "dica": "Refeição da noite"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 10,
+      "resposta": "CONGELADO",
+      "exibir": "Congelado",
+      "dica": "Guardado no freezer"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 1,
+      "col": 5,
+      "resposta": "AMARGO",
+      "exibir": "Amargo",
+      "dica": "Sabor do jiló e do café sem açúcar"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 2,
+      "col": 1,
+      "resposta": "MOUSSAKA",
+      "exibir": "Moussaka",
+      "dica": "Prato grego de berinjela e carne"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 2,
+      "col": 3,
+      "resposta": "PITAYA",
+      "exibir": "Pitaya",
+      "dica": "Fruta rosa e escamosa de polpa branca"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 3,
+      "col": 0,
+      "resposta": "COZIMENTO",
+      "exibir": "Cozimento",
+      "dica": "Tempo no fogo"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 5,
+      "col": 0,
+      "resposta": "ASSADEIRA",
+      "exibir": "Assadeira",
+      "dica": "Bandeja de forno"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 5,
+      "col": 6,
+      "resposta": "INTEGRAL",
+      "exibir": "Integral",
+      "dica": "Pão ou arroz com fibras"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 7,
+      "col": 0,
+      "resposta": "PAPA",
+      "exibir": "Papa",
+      "dica": "Comida pastosa de bebê"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 8,
+      "col": 4,
+      "resposta": "COENTRO",
+      "exibir": "Coentro",
+      "dica": "Erva de sabor forte na moqueca"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 9,
+      "col": 0,
+      "resposta": "JACA",
+      "exibir": "Jaca",
+      "dica": "Fruta gigante de gomos amarelos"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 10,
+      "col": 4,
+      "resposta": "FARELO",
+      "exibir": "Farelo",
+      "dica": "Resto de biscoito"
+    },
+    {
+      "num": 14,
+      "dir": "V",
+      "lin": 10,
+      "col": 9,
+      "resposta": "OVO",
+      "exibir": "Ovo",
+      "dica": "Vem da galinha e vira omelete"
+    },
+    {
+      "num": 15,
+      "dir": "H",
+      "lin": 12,
+      "col": 0,
+      "resposta": "FALAFEL",
+      "exibir": "Falafel",
+      "dica": "Bolinho frito de grão-de-bico"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-23T09:02:53.004Z"
+}
