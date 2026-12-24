@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-25-cinema",
+  "origem": "diaria",
+  "data": "2026-12-25",
+  "tema": "cinema",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 3,
+      "resposta": "JOHANSSON",
+      "exibir": "Johansson",
+      "dica": "Scarlett, a Viúva Negra"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 6,
+      "resposta": "FERROVIA",
+      "exibir": "Ferrovia",
+      "dica": "Trilho do faroeste"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 8,
+      "resposta": "INDICADO",
+      "exibir": "Indicado",
+      "dica": "Quem concorre ao prêmio"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 1,
+      "col": 2,
+      "resposta": "CORLEONE",
+      "exibir": "Corleone",
+      "dica": "Família mafiosa de Vito"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 2,
+      "col": 1,
+      "resposta": "TARZAN",
+      "exibir": "Tarzan",
+      "dica": "Homem criado por macacos"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 2,
+      "col": 10,
+      "resposta": "MANGA",
+      "exibir": "Mangá",
+      "dica": "História em quadrinhos japonesa"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 3,
+      "col": 0,
+      "resposta": "FAMA",
+      "exibir": "Fama",
+      "dica": "Reconhecimento do grande público"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 3,
+      "col": 6,
+      "resposta": "RAIVA",
+      "exibir": "Raiva",
+      "dica": "Emoção vermelha de \"Divertida Mente\""
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 7,
+      "col": 0,
+      "resposta": "ANAO",
+      "exibir": "Anão",
+      "dica": "Pequeno mineiro dos filmes de fantasia"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 7,
+      "col": 5,
+      "resposta": "GATO",
+      "exibir": "Gato",
+      "dica": "De botas, herói de espada e laço"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 7,
+      "col": 7,
+      "resposta": "TEATRO",
+      "exibir": "Teatro",
+      "dica": "Arte que antecede o cinema"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 9,
+      "col": 2,
+      "resposta": "MAPA",
+      "exibir": "Mapa",
+      "dica": "Guia das buscas por tesouro"
+    },
+    {
+      "num": 13,
+      "dir": "V",
+      "lin": 9,
+      "col": 4,
+      "resposta": "YODA",
+      "exibir": "Yoda",
+      "dica": "Mestre verde e baixinho de \"Star Wars\""
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 10,
+      "col": 1,
+      "resposta": "FAROESTE",
+      "exibir": "Faroeste",
+      "dica": "Gênero de vaqueiros e duelos"
+    },
+    {
+      "num": 15,
+      "dir": "H",
+      "lin": 12,
+      "col": 0,
+      "resposta": "TRAPALHOES",
+      "exibir": "Trapalhões",
+      "dica": "Quarteto de Didi, Dedé, Mussum e Zacarias"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-24T09:16:44.866Z"
+}

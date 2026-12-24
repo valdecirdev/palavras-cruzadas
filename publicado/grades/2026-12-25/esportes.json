@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-25-esportes",
+  "origem": "diaria",
+  "data": "2026-12-25",
+  "tema": "esportes",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 2,
+      "resposta": "LOCUTOR",
+      "exibir": "Locutor",
+      "dica": "Quem narra o jogo"
+    },
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 2,
+      "resposta": "LINHA",
+      "exibir": "Linha",
+      "dica": "Marca o limite do campo"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 10,
+      "resposta": "CICLISTA",
+      "exibir": "Ciclista",
+      "dica": "Quem pedala"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 2,
+      "col": 0,
+      "resposta": "BANANA",
+      "exibir": "Banana",
+      "dica": "Fruta de energia do atleta"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 2,
+      "col": 8,
+      "resposta": "QUADRA",
+      "exibir": "Quadra",
+      "dica": "Piso de vôlei e basquete"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 4,
+      "col": 1,
+      "resposta": "BARREIRA",
+      "exibir": "Barreira",
+      "dica": "Obstáculo das provas de corrida"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 4,
+      "col": 1,
+      "resposta": "BOMBA",
+      "exibir": "Bomba",
+      "dica": "Aparelho de encher a bola"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 4,
+      "col": 3,
+      "resposta": "REBAIXADO",
+      "exibir": "Rebaixado",
+      "dica": "Time que caiu de divisão"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 4,
+      "col": 6,
+      "resposta": "ISOTONICO",
+      "exibir": "Isotônico",
+      "dica": "Bebida de reposição de sais"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 7,
+      "col": 6,
+      "resposta": "TRAVA",
+      "exibir": "Trava",
+      "dica": "Pino da chuteira"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 8,
+      "col": 0,
+      "resposta": "CAPITAO",
+      "exibir": "Capitão",
+      "dica": "Líder dentro de campo"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 9,
+      "col": 9,
+      "resposta": "KAKA",
+      "exibir": "Kaká",
+      "dica": "Meia brasileiro eleito melhor do mundo"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 10,
+      "col": 0,
+      "resposta": "MEDALHISTA",
+      "exibir": "Medalhista",
+      "dica": "Atleta que subiu ao pódio"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 12,
+      "col": 0,
+      "resposta": "PINO",
+      "exibir": "Pino",
+      "dica": "Alvo do boliche"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 12,
+      "col": 5,
+      "resposta": "PONTA",
+      "exibir": "Ponta",
+      "dica": "Atacante que joga pela beirada"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-24T09:16:45.899Z"
+}

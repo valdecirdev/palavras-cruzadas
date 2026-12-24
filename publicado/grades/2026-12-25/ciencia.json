@@ -1,0 +1,139 @@
+{
+  "schema": 3,
+  "id": "2026-12-25-ciencia",
+  "origem": "diaria",
+  "data": "2026-12-25",
+  "tema": "ciencia",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 0,
+      "resposta": "LASER",
+      "exibir": "Laser",
+      "dica": "Feixe de luz concentrada"
+    },
+    {
+      "num": 2,
+      "dir": "H",
+      "lin": 1,
+      "col": 0,
+      "resposta": "ANTICORPO",
+      "exibir": "Anticorpo",
+      "dica": "Proteína que combate invasores"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 2,
+      "resposta": "TESLA",
+      "exibir": "Tesla",
+      "dica": "Inventor sérvio da corrente alternada"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 8,
+      "resposta": "OVULO",
+      "exibir": "Óvulo",
+      "dica": "Célula reprodutora feminina"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 2,
+      "col": 10,
+      "resposta": "RECICLAGEM",
+      "exibir": "Reciclagem",
+      "dica": "Reaproveitamento de materiais"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 3,
+      "col": 5,
+      "resposta": "NERVOSO",
+      "exibir": "Nervoso",
+      "dica": "Tecido que conduz impulsos"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 5,
+      "col": 1,
+      "resposta": "CAMERA",
+      "exibir": "Câmera",
+      "dica": "Registra imagens com lente"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 5,
+      "col": 1,
+      "resposta": "CIENCIA",
+      "exibir": "Ciência",
+      "dica": "Busca organizada pelo conhecimento"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 5,
+      "col": 3,
+      "resposta": "MOSQUITO",
+      "exibir": "Mosquito",
+      "dica": "Transmissor da dengue"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 6,
+      "col": 7,
+      "resposta": "RELOGIO",
+      "exibir": "Relógio",
+      "dica": "Instrumento que mede as horas"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 7,
+      "col": 0,
+      "resposta": "TENSAO",
+      "exibir": "Tensão",
+      "dica": "Volts de uma tomada"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 8,
+      "col": 5,
+      "resposta": "SALIVA",
+      "exibir": "Saliva",
+      "dica": "Líquido que começa a digestão"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 10,
+      "col": 0,
+      "resposta": "CILIO",
+      "exibir": "Cílio",
+      "dica": "Pelinho da pálpebra"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 12,
+      "col": 2,
+      "resposta": "CONTROLE",
+      "exibir": "Controle",
+      "dica": "Grupo de comparação do experimento"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-24T09:16:46.379Z"
+}

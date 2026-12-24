@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-25-natureza",
+  "origem": "diaria",
+  "data": "2026-12-25",
+  "tema": "natureza",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 3,
+      "resposta": "NASCENTE",
+      "exibir": "Nascente",
+      "dica": "Lugar onde a água brota do chão"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 6,
+      "resposta": "SOL",
+      "exibir": "Sol",
+      "dica": "Estrela que ilumina a Terra"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 0,
+      "col": 8,
+      "resposta": "CAO",
+      "exibir": "Cão",
+      "dica": "Melhor amigo do homem"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 8,
+      "resposta": "CALOR",
+      "exibir": "Calor",
+      "dica": "Sensação do verão"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 1,
+      "col": 2,
+      "resposta": "GAIVOTA",
+      "exibir": "Gaivota",
+      "dica": "Ave do mar"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 3,
+      "col": 5,
+      "resposta": "MARRECO",
+      "exibir": "Marreco",
+      "dica": "Pato pequeno"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 4,
+      "col": 2,
+      "resposta": "REGADOR",
+      "exibir": "Regador",
+      "dica": "Recipiente de molhar plantas"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 4,
+      "col": 7,
+      "resposta": "OZONIO",
+      "exibir": "Ozônio",
+      "dica": "Camada que protege do Sol"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 5,
+      "col": 9,
+      "resposta": "MIGRAR",
+      "exibir": "Migrar",
+      "dica": "Viajar para outra região"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 6,
+      "col": 1,
+      "resposta": "SUBSOLO",
+      "exibir": "Subsolo",
+      "dica": "Camada abaixo do solo"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 6,
+      "col": 3,
+      "resposta": "TORDO",
+      "exibir": "Tordo",
+      "dica": "Ave canora"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 7,
+      "col": 0,
+      "resposta": "CUME",
+      "exibir": "Cume",
+      "dica": "Ponto mais alto"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 8,
+      "col": 5,
+      "resposta": "CHIFRE",
+      "exibir": "Chifre",
+      "dica": "Ponta dura na cabeça do boi"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 9,
+      "col": 1,
+      "resposta": "SITIO",
+      "exibir": "Sítio",
+      "dica": "Pequena propriedade rural"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 11,
+      "col": 1,
+      "resposta": "LAGO",
+      "exibir": "Lago",
+      "dica": "Água parada cercada de terra"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-24T09:16:44.539Z"
+}

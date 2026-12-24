@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-25-culinaria",
+  "origem": "diaria",
+  "data": "2026-12-25",
+  "tema": "culinaria",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 1,
+      "resposta": "MACARRAO",
+      "exibir": "Macarrão",
+      "dica": "Massa que enrola no garfo"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 10,
+      "resposta": "LATA",
+      "exibir": "Lata",
+      "dica": "Embalagem de milho e ervilha"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 1,
+      "col": 1,
+      "resposta": "ALCACHOFRA",
+      "exibir": "Alcachofra",
+      "dica": "Flor comestível de folhas grossas"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 3,
+      "resposta": "CARRETEIRO",
+      "exibir": "Carreteiro",
+      "dica": "Arroz com charque"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 3,
+      "col": 0,
+      "resposta": "JARRA",
+      "exibir": "Jarra",
+      "dica": "Recipiente com alça para sucos"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 3,
+      "col": 6,
+      "resposta": "MANGA",
+      "exibir": "Manga",
+      "dica": "Fruta tropical de caroço grande"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 3,
+      "col": 6,
+      "resposta": "MENU",
+      "exibir": "Menu",
+      "dica": "Cardápio em francês"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 3,
+      "col": 8,
+      "resposta": "NORI",
+      "exibir": "Nori",
+      "dica": "Alga do sushi"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 6,
+      "col": 3,
+      "resposta": "TUCUPI",
+      "exibir": "Tucupi",
+      "dica": "Caldo amarelo da culinária paraense"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 7,
+      "col": 0,
+      "resposta": "DOCE",
+      "exibir": "Doce",
+      "dica": "Sabor oposto ao salgado"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 7,
+      "col": 0,
+      "resposta": "DENDE",
+      "exibir": "Dendê",
+      "dica": "Óleo de palma baiano"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 8,
+      "col": 9,
+      "resposta": "CAQUI",
+      "exibir": "Caqui",
+      "dica": "Fruta alaranjada e macia"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 9,
+      "col": 2,
+      "resposta": "PRINCIPAL",
+      "exibir": "Principal",
+      "dica": "Prato maior do cardápio"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 9,
+      "col": 6,
+      "resposta": "CONE",
+      "exibir": "Cone",
+      "dica": "Casquinha do sorvete"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 12,
+      "col": 4,
+      "resposta": "ALECRIM",
+      "exibir": "Alecrim",
+      "dica": "Erva aromática de assados"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-24T09:16:45.345Z"
+}
