@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-26-ciencia",
+  "origem": "diaria",
+  "data": "2026-12-26",
+  "tema": "ciencia",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 1,
+      "resposta": "PROVA",
+      "exibir": "Prova",
+      "dica": "Evidência de uma teoria"
+    },
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 1,
+      "resposta": "PSICOLOGIA",
+      "exibir": "Psicologia",
+      "dica": "Estudo da mente"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 3,
+      "resposta": "OVO",
+      "exibir": "Ovo",
+      "dica": "Onde se desenvolve a ave"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 10,
+      "resposta": "HORMONIO",
+      "exibir": "Hormônio",
+      "dica": "Mensageiro químico do corpo"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 1,
+      "col": 6,
+      "resposta": "URANO",
+      "exibir": "Urano",
+      "dica": "Planeta que gira deitado"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 1,
+      "col": 7,
+      "resposta": "RECEITA",
+      "exibir": "Receita",
+      "dica": "Prescrição do médico"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 3,
+      "col": 0,
+      "resposta": "ACO",
+      "exibir": "Aço",
+      "dica": "Liga de ferro e carbono"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 3,
+      "col": 4,
+      "resposta": "ZINCO",
+      "exibir": "Zinco",
+      "dica": "Metal que protege o ferro da corrosão"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 5,
+      "col": 3,
+      "resposta": "VIRUS",
+      "exibir": "Vírus",
+      "dica": "Agente que causa gripe"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 5,
+      "col": 6,
+      "resposta": "BIT",
+      "exibir": "Bit",
+      "dica": "Menor unidade de informação"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 6,
+      "col": 5,
+      "resposta": "BIOLOGO",
+      "exibir": "Biólogo",
+      "dica": "Cientista da vida"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 7,
+      "col": 1,
+      "resposta": "GERMINACAO",
+      "exibir": "Germinação",
+      "dica": "Início do crescimento da semente"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 7,
+      "col": 8,
+      "resposta": "CONCHA",
+      "exibir": "Concha",
+      "dica": "Proteção do molusco"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 9,
+      "col": 3,
+      "resposta": "SOLVENTE",
+      "exibir": "Solvente",
+      "dica": "Líquido que dissolve outras substâncias"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 4,
+      "resposta": "TORNADO",
+      "exibir": "Tornado",
+      "dica": "Funil de vento destruidor"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-25T09:28:00.728Z"
+}

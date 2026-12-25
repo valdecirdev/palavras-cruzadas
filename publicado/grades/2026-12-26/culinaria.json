@@ -1,0 +1,139 @@
+{
+  "schema": 3,
+  "id": "2026-12-26-culinaria",
+  "origem": "diaria",
+  "data": "2026-12-26",
+  "tema": "culinaria",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 0,
+      "resposta": "CHUPETA",
+      "exibir": "Chupeta",
+      "dica": "Bico de acalmar o bebê"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 5,
+      "resposta": "PERNIL",
+      "exibir": "Pernil",
+      "dica": "Carne suculenta da perna do porco"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 7,
+      "resposta": "FAROFA",
+      "exibir": "Farofa",
+      "dica": "Farinha torrada que acompanha o prato"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 0,
+      "col": 9,
+      "resposta": "ROTULO",
+      "exibir": "Rótulo",
+      "dica": "Etiqueta com informações"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 1,
+      "col": 4,
+      "resposta": "VEGANO",
+      "exibir": "Vegano",
+      "dica": "Não come nada de origem animal"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 2,
+      "col": 2,
+      "resposta": "CONFEITEIRO",
+      "exibir": "Confeiteiro",
+      "dica": "Especialista em doces"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 3,
+      "col": 0,
+      "resposta": "PAOZINHO",
+      "exibir": "Pãozinho",
+      "dica": "Pão francês da padaria"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 6,
+      "col": 4,
+      "resposta": "GAVETA",
+      "exibir": "Gaveta",
+      "dica": "Guarda talheres"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 6,
+      "col": 6,
+      "resposta": "PIEROGI",
+      "exibir": "Pierogi",
+      "dica": "Pastel recheado do leste europeu"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 7,
+      "col": 1,
+      "resposta": "TIRAMISU",
+      "exibir": "Tiramisu",
+      "dica": "Sobremesa italiana de café e mascarpone"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 7,
+      "col": 10,
+      "resposta": "AZEITE",
+      "exibir": "Azeite",
+      "dica": "Óleo de oliva"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 9,
+      "col": 1,
+      "resposta": "PENEIRA",
+      "exibir": "Peneira",
+      "dica": "Utensílio que separa o fino do grosso"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 11,
+      "col": 0,
+      "resposta": "BORDA",
+      "exibir": "Borda",
+      "dica": "Parte recheada da pizza"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 5,
+      "resposta": "PICOLE",
+      "exibir": "Picolé",
+      "dica": "Gelado no palito"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-25T09:28:00.020Z"
+}

@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-26-cinema",
+  "origem": "diaria",
+  "data": "2026-12-26",
+  "tema": "cinema",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 5,
+      "resposta": "ENREDO",
+      "exibir": "Enredo",
+      "dica": "Sequência de fatos da história"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 7,
+      "resposta": "MATINE",
+      "exibir": "Matinê",
+      "dica": "Sessão da tarde"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 1,
+      "resposta": "PSICOSE",
+      "exibir": "Psicose",
+      "dica": "Clássico de Hitchcock no chuveiro"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 1,
+      "col": 3,
+      "resposta": "MONTADOR",
+      "exibir": "Montador",
+      "dica": "Quem junta as cenas"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 1,
+      "col": 10,
+      "resposta": "ROCKY",
+      "exibir": "Rocky",
+      "dica": "Boxeador vivido por Stallone"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 3,
+      "col": 4,
+      "resposta": "SERIE",
+      "exibir": "Série",
+      "dica": "Formato de TV e streaming"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 5,
+      "col": 0,
+      "resposta": "LOBISOMEM",
+      "exibir": "Lobisomem",
+      "dica": "Homem que vira fera na lua cheia"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 5,
+      "col": 3,
+      "resposta": "IDOLO",
+      "exibir": "Ídolo",
+      "dica": "Artista muito admirado"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 7,
+      "col": 0,
+      "resposta": "NEMO",
+      "exibir": "Nemo",
+      "dica": "Peixe-palhaço perdido no oceano"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 7,
+      "col": 5,
+      "resposta": "ESCUDO",
+      "exibir": "Escudo",
+      "dica": "Arma defensiva do Capitão América"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 7,
+      "col": 6,
+      "resposta": "SONIC",
+      "exibir": "Sonic",
+      "dica": "Ouriço azul veloz"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 9,
+      "col": 0,
+      "resposta": "PATOLINO",
+      "exibir": "Patolino",
+      "dica": "Pato maluco da Warner"
+    },
+    {
+      "num": 13,
+      "dir": "V",
+      "lin": 9,
+      "col": 2,
+      "resposta": "TREM",
+      "exibir": "Trem",
+      "dica": "Cena clássica de assalto no faroeste"
+    },
+    {
+      "num": 14,
+      "dir": "V",
+      "lin": 9,
+      "col": 9,
+      "resposta": "RISO",
+      "exibir": "Riso",
+      "dica": "O que a comédia busca"
+    },
+    {
+      "num": 15,
+      "dir": "H",
+      "lin": 11,
+      "col": 6,
+      "resposta": "CLOSE",
+      "exibir": "Close",
+      "dica": "Plano fechado no rosto, em inglês"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-25T09:27:59.533Z"
+}

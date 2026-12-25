@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-26-natureza",
+  "origem": "diaria",
+  "data": "2026-12-26",
+  "tema": "natureza",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 3,
+      "resposta": "BAIA",
+      "exibir": "Baía",
+      "dica": "Mar cercado de terra"
+    },
+    {
+      "num": 2,
+      "dir": "H",
+      "lin": 0,
+      "col": 6,
+      "resposta": "RAIZ",
+      "exibir": "Raiz",
+      "dica": "Parte da planta que fica sob a terra"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 6,
+      "resposta": "RAIA",
+      "exibir": "Raia",
+      "dica": "Peixe de nadadeiras largas"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 0,
+      "resposta": "MACACO",
+      "exibir": "Macaco",
+      "dica": "Primata que pula de galho em galho"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 1,
+      "col": 2,
+      "resposta": "GARRA",
+      "exibir": "Garra",
+      "dica": "Unha afiada de felinos e aves"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 2,
+      "col": 8,
+      "resposta": "CAMELO",
+      "exibir": "Camelo",
+      "dica": "Animal de uma ou duas corcovas"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 3,
+      "col": 2,
+      "resposta": "CAICARA",
+      "exibir": "Caiçara",
+      "dica": "Morador do litoral paulista"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 3,
+      "col": 2,
+      "resposta": "CRISANTEMO",
+      "exibir": "Crisântemo",
+      "dica": "Flor outonal japonesa"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 3,
+      "col": 5,
+      "resposta": "COALA",
+      "exibir": "Coala",
+      "dica": "Animal da Austrália que come eucalipto"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 5,
+      "col": 0,
+      "resposta": "CHIMPANZE",
+      "exibir": "Chimpanzé",
+      "dica": "Primata inteligente africano"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 7,
+      "col": 1,
+      "resposta": "CARVALHO",
+      "exibir": "Carvalho",
+      "dica": "Árvore de madeira nobre europeia"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 9,
+      "col": 7,
+      "resposta": "GELO",
+      "exibir": "Gelo",
+      "dica": "Água congelada"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 10,
+      "col": 1,
+      "resposta": "VESPA",
+      "exibir": "Vespa",
+      "dica": "Inseto que ferroa"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 10,
+      "col": 7,
+      "resposta": "ERVA",
+      "exibir": "Erva",
+      "dica": "Planta pequena sem tronco"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 12,
+      "col": 0,
+      "resposta": "LEOPARDO",
+      "exibir": "Leopardo",
+      "dica": "Felino de manchas"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-25T09:27:59.168Z"
+}
