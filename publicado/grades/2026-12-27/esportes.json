@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-27-esportes",
+  "origem": "diaria",
+  "data": "2026-12-27",
+  "tema": "esportes",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 3,
+      "resposta": "RECORDE",
+      "exibir": "Recorde",
+      "dica": "Marca nunca antes alcançada"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 5,
+      "resposta": "CAFU",
+      "exibir": "Cafu",
+      "dica": "Lateral capitão do penta"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 9,
+      "resposta": "ESCANTEIO",
+      "exibir": "Escanteio",
+      "dica": "Tiro de canto do campo"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 2,
+      "col": 2,
+      "resposta": "PROST",
+      "exibir": "Prost",
+      "dica": "Professor da Fórmula 1"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 3,
+      "col": 1,
+      "resposta": "URUGUAI",
+      "exibir": "Uruguai",
+      "dica": "Vencedor da Copa de 1950"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 3,
+      "col": 6,
+      "resposta": "ANCORA",
+      "exibir": "Âncora",
+      "dica": "Fixa o barco"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 5,
+      "col": 6,
+      "resposta": "CHUTE",
+      "exibir": "Chute",
+      "dica": "Pancada na bola com o pé"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 6,
+      "col": 0,
+      "resposta": "ESTEVAO",
+      "exibir": "Estêvão",
+      "dica": "Jovem talento do Palmeiras e do Chelsea"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 6,
+      "col": 1,
+      "resposta": "SHORT",
+      "exibir": "Short",
+      "dica": "Peça de roupa do jogador"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 8,
+      "col": 0,
+      "resposta": "BOLT",
+      "exibir": "Bolt",
+      "dica": "Homem mais rápido do mundo"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 8,
+      "col": 5,
+      "resposta": "CAMPO",
+      "exibir": "Campo",
+      "dica": "Gramado do futebol"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 8,
+      "col": 5,
+      "resposta": "CHAMA",
+      "exibir": "Chama",
+      "dica": "Fogo da tocha olímpica"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 8,
+      "col": 8,
+      "resposta": "PESO",
+      "exibir": "Peso",
+      "dica": "Arremesso de bola de ferro"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 10,
+      "col": 1,
+      "resposta": "TENDAO",
+      "exibir": "Tendão",
+      "dica": "Estrutura que liga músculo ao osso"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 0,
+      "resposta": "CAMPEAO",
+      "exibir": "Campeão",
+      "dica": "Quem fica em primeiro lugar"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-26T09:00:11.643Z"
+}

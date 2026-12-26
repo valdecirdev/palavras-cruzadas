@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-27-natureza",
+  "origem": "diaria",
+  "data": "2026-12-27",
+  "tema": "natureza",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 0,
+      "resposta": "EMA",
+      "exibir": "Ema",
+      "dica": "Ave corredora brasileira"
+    },
+    {
+      "num": 2,
+      "dir": "H",
+      "lin": 1,
+      "col": 0,
+      "resposta": "MUDA",
+      "exibir": "Muda",
+      "dica": "Plantinha para transplantar"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 3,
+      "resposta": "ALGA",
+      "exibir": "Alga",
+      "dica": "Planta aquática"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 2,
+      "col": 5,
+      "resposta": "PRIMAVERA",
+      "exibir": "Primavera",
+      "dica": "Estação das flores"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 2,
+      "col": 7,
+      "resposta": "GEADA",
+      "exibir": "Geada",
+      "dica": "Gelo fino da madrugada"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 2,
+      "col": 10,
+      "resposta": "SALAMANDRA",
+      "exibir": "Salamandra",
+      "dica": "Anfíbio de cauda comprida"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 3,
+      "col": 3,
+      "resposta": "GARDENIA",
+      "exibir": "Gardênia",
+      "dica": "Flor branca aromática"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 4,
+      "col": 0,
+      "resposta": "ILHA",
+      "exibir": "Ilha",
+      "dica": "Terra cercada de água"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 4,
+      "col": 1,
+      "resposta": "LITORAL",
+      "exibir": "Litoral",
+      "dica": "Faixa de terra junto ao mar"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 6,
+      "col": 1,
+      "resposta": "TRACAJA",
+      "exibir": "Tracajá",
+      "dica": "Tartaruga da Amazônia"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 6,
+      "col": 3,
+      "resposta": "ANDES",
+      "exibir": "Andes",
+      "dica": "Cordilheira sul-americana"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 8,
+      "col": 8,
+      "resposta": "GAROA",
+      "exibir": "Garoa",
+      "dica": "Chuva fina"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 9,
+      "col": 0,
+      "resposta": "VALE",
+      "exibir": "Vale",
+      "dica": "Terreno entre montanhas"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 9,
+      "col": 5,
+      "resposta": "ROSA",
+      "exibir": "Rosa",
+      "dica": "Flor com espinhos no caule"
+    },
+    {
+      "num": 15,
+      "dir": "H",
+      "lin": 11,
+      "col": 7,
+      "resposta": "POCA",
+      "exibir": "Poça",
+      "dica": "Água acumulada no chão"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-26T09:00:10.527Z"
+}

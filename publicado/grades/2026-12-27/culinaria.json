@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-27-culinaria",
+  "origem": "diaria",
+  "data": "2026-12-27",
+  "tema": "culinaria",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 3,
+      "resposta": "BOMBOM",
+      "exibir": "Bombom",
+      "dica": "Chocolate recheado em porção"
+    },
+    {
+      "num": 2,
+      "dir": "H",
+      "lin": 1,
+      "col": 0,
+      "resposta": "GOMO",
+      "exibir": "Gomo",
+      "dica": "Parte da laranja"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 1,
+      "col": 0,
+      "resposta": "GELADEIRA",
+      "exibir": "Geladeira",
+      "dica": "Eletrodoméstico que conserva o frio"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 5,
+      "resposta": "PANELA",
+      "exibir": "Panela",
+      "dica": "Utensílio que vai ao fogão"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 1,
+      "col": 7,
+      "resposta": "UVA",
+      "exibir": "Uva",
+      "dica": "Fruta dos cachos e do vinho"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 1,
+      "col": 8,
+      "resposta": "VIEIRA",
+      "exibir": "Vieira",
+      "dica": "Molusco de concha em leque"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 3,
+      "col": 3,
+      "resposta": "BANQUETE",
+      "exibir": "Banquete",
+      "dica": "Refeição farta e festiva"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 4,
+      "col": 0,
+      "resposta": "ALHO",
+      "exibir": "Alho",
+      "dica": "Dente de sabor forte"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 6,
+      "col": 4,
+      "resposta": "MASCAVO",
+      "exibir": "Mascavo",
+      "dica": "Açúcar escuro e úmido"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 6,
+      "col": 4,
+      "resposta": "MUSCULO",
+      "exibir": "Músculo",
+      "dica": "Carne bovina de caldos"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 6,
+      "col": 7,
+      "resposta": "COALHO",
+      "exibir": "Coalho",
+      "dica": "Queijo que vai na brasa"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 6,
+      "col": 10,
+      "resposta": "OREGANO",
+      "exibir": "Orégano",
+      "dica": "Erva que enfeita a pizza"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 8,
+      "col": 6,
+      "resposta": "CARNE",
+      "exibir": "Carne",
+      "dica": "Alimento tirado do boi"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 9,
+      "col": 0,
+      "resposta": "ALFACE",
+      "exibir": "Alface",
+      "dica": "Folha verde da salada"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 11,
+      "col": 2,
+      "resposta": "RALADOR",
+      "exibir": "Ralador",
+      "dica": "Utensílio que transforma o queijo em lascas"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-26T09:00:11.190Z"
+}

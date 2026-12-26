@@ -1,0 +1,139 @@
+{
+  "schema": 3,
+  "id": "2026-12-27-ciencia",
+  "origem": "diaria",
+  "data": "2026-12-27",
+  "tema": "ciencia",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 5,
+      "resposta": "ATERRO",
+      "exibir": "Aterro",
+      "dica": "Local de despejo do lixo"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 6,
+      "resposta": "TOSSIR",
+      "exibir": "Tossir",
+      "dica": "Reflexo para limpar a garganta"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 4,
+      "resposta": "FIGADO",
+      "exibir": "Fígado",
+      "dica": "Órgão que filtra o sangue"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 2,
+      "col": 8,
+      "resposta": "CRATERA",
+      "exibir": "Cratera",
+      "dica": "Buraco de vulcão ou de meteoro"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 3,
+      "col": 2,
+      "resposta": "NIQUEL",
+      "exibir": "Níquel",
+      "dica": "Metal das moedas"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 3,
+      "col": 10,
+      "resposta": "PEDIATRA",
+      "exibir": "Pediatra",
+      "dica": "Médico de crianças"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 4,
+      "col": 1,
+      "resposta": "VITAMINA",
+      "exibir": "Vitamina",
+      "dica": "Nutriente em pequenas doses"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 5,
+      "col": 0,
+      "resposta": "KOCH",
+      "exibir": "Koch",
+      "dica": "Descobridor do bacilo da tuberculose"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 6,
+      "col": 0,
+      "resposta": "OCULOS",
+      "exibir": "Óculos",
+      "dica": "Ajudam a enxergar"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 7,
+      "col": 6,
+      "resposta": "FASE",
+      "exibir": "Fase",
+      "dica": "Aspecto da Lua em cada dia"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 8,
+      "col": 0,
+      "resposta": "HOLOGRAMA",
+      "exibir": "Holograma",
+      "dica": "Imagem em três dimensões criada por laser"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 8,
+      "col": 4,
+      "resposta": "GLOBO",
+      "exibir": "Globo",
+      "dica": "Modelo esférico da Terra"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 10,
+      "col": 3,
+      "resposta": "POTENCIA",
+      "exibir": "Potência",
+      "dica": "Energia por tempo"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 0,
+      "resposta": "METEORO",
+      "exibir": "Meteoro",
+      "dica": "Rastro luminoso no céu"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-26T09:00:12.023Z"
+}
