@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-28-natureza",
+  "origem": "diaria",
+  "data": "2026-12-28",
+  "tema": "natureza",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 0,
+      "resposta": "QUEIXADA",
+      "exibir": "Queixada",
+      "dica": "Porco-do-mato de manada"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 4,
+      "resposta": "PREGUICA",
+      "exibir": "Preguiça",
+      "dica": "Mamífero lento que vive pendurado"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 6,
+      "resposta": "CHUVISCO",
+      "exibir": "Chuvisco",
+      "dica": "Chuva muito fina"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 0,
+      "col": 8,
+      "resposta": "GRUTA",
+      "exibir": "Gruta",
+      "dica": "Cavidade natural em rocha"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 0,
+      "col": 10,
+      "resposta": "PINHEIRO",
+      "exibir": "Pinheiro",
+      "dica": "Conífera de pinhas"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 2,
+      "col": 3,
+      "resposta": "PERU",
+      "exibir": "Peru",
+      "dica": "Ave grande de papo"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 3,
+      "col": 2,
+      "resposta": "SANHACO",
+      "exibir": "Sanhaço",
+      "dica": "Pássaro azulado das frutas"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 4,
+      "col": 4,
+      "resposta": "UMIDADE",
+      "exibir": "Umidade",
+      "dica": "Água presente no ar"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 7,
+      "col": 0,
+      "resposta": "ALAGADO",
+      "exibir": "Alagado",
+      "dica": "Terreno coberto de água"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 8,
+      "col": 7,
+      "resposta": "TOCA",
+      "exibir": "Toca",
+      "dica": "Casa de coelhos e raposas"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 9,
+      "col": 1,
+      "resposta": "ROCHEDO",
+      "exibir": "Rochedo",
+      "dica": "Grande pedra"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 9,
+      "col": 1,
+      "resposta": "RATO",
+      "exibir": "Rato",
+      "dica": "Roedor de cauda longa"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 9,
+      "col": 3,
+      "resposta": "CIPO",
+      "exibir": "Cipó",
+      "dica": "Trepadeira que pende das árvores"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 11,
+      "col": 3,
+      "resposta": "PINHA",
+      "exibir": "Pinha",
+      "dica": "Fruto do pinheiro"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 0,
+      "resposta": "LOBO",
+      "exibir": "Lobo",
+      "dica": "Canídeo que uiva em matilha"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-27T09:23:25.486Z"
+}

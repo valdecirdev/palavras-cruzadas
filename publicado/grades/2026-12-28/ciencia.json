@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-28-ciencia",
+  "origem": "diaria",
+  "data": "2026-12-28",
+  "tema": "ciencia",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 6,
+      "resposta": "EIXO",
+      "exibir": "Eixo",
+      "dica": "Linha imaginária da rotação"
+    },
+    {
+      "num": 2,
+      "dir": "H",
+      "lin": 1,
+      "col": 0,
+      "resposta": "BACTERIAS",
+      "exibir": "Bactérias",
+      "dica": "Seres de uma só célula, no plural"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 1,
+      "resposta": "ANTIDOTO",
+      "exibir": "Antídoto",
+      "dica": "Contraveneno"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 3,
+      "resposta": "TEMPESTADE",
+      "exibir": "Tempestade",
+      "dica": "Chuva forte com trovões"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 2,
+      "col": 9,
+      "resposta": "LACTEA",
+      "exibir": "Láctea",
+      "dica": "Galáxia da Terra"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 3,
+      "col": 3,
+      "resposta": "MEMORIA",
+      "exibir": "Memória",
+      "dica": "Capacidade de lembrar"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 5,
+      "col": 6,
+      "resposta": "GOLFINHO",
+      "exibir": "Golfinho",
+      "dica": "Mamífero marinho inteligente"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 6,
+      "col": 3,
+      "resposta": "SORO",
+      "exibir": "Soro",
+      "dica": "Antídoto contra veneno"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 7,
+      "col": 6,
+      "resposta": "LUVAS",
+      "exibir": "Luvas",
+      "dica": "Protegem as mãos no laboratório"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 8,
+      "col": 0,
+      "resposta": "SONAR",
+      "exibir": "Sonar",
+      "dica": "Detecta objetos por ondas sonoras"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 9,
+      "col": 5,
+      "resposta": "PILULA",
+      "exibir": "Pílula",
+      "dica": "Remédio em forma de comprimido"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 9,
+      "col": 10,
+      "resposta": "AREA",
+      "exibir": "Área",
+      "dica": "Medida de superfície"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 10,
+      "col": 0,
+      "resposta": "NOBEL",
+      "exibir": "Nobel",
+      "dica": "Prêmio mais importante da ciência"
+    },
+    {
+      "num": 14,
+      "dir": "V",
+      "lin": 10,
+      "col": 1,
+      "resposta": "OHM",
+      "exibir": "Ohm",
+      "dica": "Unidade de resistência"
+    },
+    {
+      "num": 15,
+      "dir": "H",
+      "lin": 12,
+      "col": 4,
+      "resposta": "VIOLETA",
+      "exibir": "Violeta",
+      "dica": "Cor de maior frequência do arco-íris"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-27T09:23:26.957Z"
+}

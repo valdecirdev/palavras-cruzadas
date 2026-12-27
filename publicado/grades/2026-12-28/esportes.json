@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-28-esportes",
+  "origem": "diaria",
+  "data": "2026-12-28",
+  "tema": "esportes",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 0,
+      "resposta": "POPOV",
+      "exibir": "Popov",
+      "dica": "Nadador russo rival de Gustavo Borges"
+    },
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 0,
+      "resposta": "PASSE",
+      "exibir": "Passe",
+      "dica": "Entrega da bola ao companheiro"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 4,
+      "resposta": "VARA",
+      "exibir": "Vara",
+      "dica": "Instrumento do salto de altura máxima"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 6,
+      "resposta": "MESSI",
+      "exibir": "Messi",
+      "dica": "Craque argentino de canhota mágica"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 2,
+      "col": 2,
+      "resposta": "TORCER",
+      "exibir": "Torcer",
+      "dica": "Apoiar seu time na arquibancada"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 2,
+      "col": 2,
+      "resposta": "TABELINHA",
+      "exibir": "Tabelinha",
+      "dica": "Passe e volta entre dois jogadores"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 4,
+      "col": 8,
+      "resposta": "PATINADOR",
+      "exibir": "Patinador",
+      "dica": "Quem desliza no gelo"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 5,
+      "col": 1,
+      "resposta": "VELOCIDADE",
+      "exibir": "Velocidade",
+      "dica": "Rapidez do corredor"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 5,
+      "col": 5,
+      "resposta": "CAPACETE",
+      "exibir": "Capacete",
+      "dica": "Protege a cabeça do ciclista"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 5,
+      "col": 10,
+      "resposta": "ESTADIO",
+      "exibir": "Estádio",
+      "dica": "Casa dos grandes jogos"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 7,
+      "col": 0,
+      "resposta": "MEIO",
+      "exibir": "Meio",
+      "dica": "Campo, setor entre defesa e ataque"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 8,
+      "col": 4,
+      "resposta": "BALANCA",
+      "exibir": "Balança",
+      "dica": "Instrumento de pesar"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 10,
+      "col": 1,
+      "resposta": "SABRE",
+      "exibir": "Sabre",
+      "dica": "Espada de esgrima"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 11,
+      "col": 7,
+      "resposta": "SOLO",
+      "exibir": "Solo",
+      "dica": "Prova de coreografia da ginástica"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 12,
+      "col": 0,
+      "resposta": "BOBSLED",
+      "exibir": "Bobsled",
+      "dica": "Trenó em pista de gelo"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-27T09:23:26.581Z"
+}

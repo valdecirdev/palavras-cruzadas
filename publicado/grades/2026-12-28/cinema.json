@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-28-cinema",
+  "origem": "diaria",
+  "data": "2026-12-28",
+  "tema": "cinema",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 2,
+      "resposta": "LEGENDA",
+      "exibir": "Legenda",
+      "dica": "Texto que traduz a fala na tela"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 3,
+      "resposta": "EXORCISTA",
+      "exibir": "Exorcista",
+      "dica": "Filme de possessão demoníaca"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 7,
+      "resposta": "DIDI",
+      "exibir": "Didi",
+      "dica": "Trapalhão de gravata"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 1,
+      "resposta": "RAYA",
+      "exibir": "Raya",
+      "dica": "Princesa do último dragão"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 2,
+      "col": 0,
+      "resposta": "BALOO",
+      "exibir": "Baloo",
+      "dica": "Urso bonachão de \"Mogli\""
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 2,
+      "col": 9,
+      "resposta": "POTTER",
+      "exibir": "Potter",
+      "dica": "Sobrenome do bruxo de Hogwarts"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 3,
+      "col": 5,
+      "resposta": "GRILO",
+      "exibir": "Grilo",
+      "dica": "João, o amarelo do Nordeste"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 3,
+      "col": 5,
+      "resposta": "GRAVACAO",
+      "exibir": "Gravação",
+      "dica": "Registro das cenas no set"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 5,
+      "col": 0,
+      "resposta": "BOND",
+      "exibir": "Bond",
+      "dica": "Espião 007 dos cinemas"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 5,
+      "col": 5,
+      "resposta": "AGENTE",
+      "exibir": "Agente",
+      "dica": "Espião 007"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 7,
+      "col": 3,
+      "resposta": "TRAILER",
+      "exibir": "Trailer",
+      "dica": "Prévia curta de um lançamento"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 7,
+      "col": 8,
+      "resposta": "ESPADA",
+      "exibir": "Espada",
+      "dica": "Arma dos filmes de cavaleiros"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 8,
+      "col": 0,
+      "resposta": "DIVA",
+      "exibir": "Diva",
+      "dica": "Grande estrela feminina"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 10,
+      "col": 2,
+      "resposta": "CENOGRAFO",
+      "exibir": "Cenógrafo",
+      "dica": "Quem projeta o cenário"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 4,
+      "resposta": "ILUSAO",
+      "exibir": "Ilusão",
+      "dica": "Truque visual"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-27T09:23:25.778Z"
+}
