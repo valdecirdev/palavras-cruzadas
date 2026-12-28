@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-29-natureza",
+  "origem": "diaria",
+  "data": "2026-12-29",
+  "tema": "natureza",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 1,
+      "resposta": "BICO",
+      "exibir": "Bico",
+      "dica": "Boca das aves"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 2,
+      "resposta": "IPE",
+      "exibir": "Ipê",
+      "dica": "Árvore de flores amarelas no inverno"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 0,
+      "col": 6,
+      "resposta": "QUATI",
+      "exibir": "Quati",
+      "dica": "Mamífero de focinho comprido e cauda listrada"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 6,
+      "resposta": "QUENTE",
+      "exibir": "Quente",
+      "dica": "Alta temperatura"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 2,
+      "col": 2,
+      "resposta": "ESTRELA",
+      "exibir": "Estrela",
+      "dica": "Astro que brilha de noite"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 2,
+      "col": 8,
+      "resposta": "AREIA",
+      "exibir": "Areia",
+      "dica": "Grãos finos da praia"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 2,
+      "col": 10,
+      "resposta": "RINOCERONTE",
+      "exibir": "Rinoceronte",
+      "dica": "Animal de um ou dois chifres no nariz"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 4,
+      "col": 3,
+      "resposta": "RESERVA",
+      "exibir": "Reserva",
+      "dica": "Área de proteção"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 5,
+      "col": 3,
+      "resposta": "ENDEMICO",
+      "exibir": "Endêmico",
+      "dica": "Que só existe em certo lugar"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 6,
+      "col": 1,
+      "resposta": "DELTA",
+      "exibir": "Delta",
+      "dica": "Foz de rio em forma de leque"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 7,
+      "col": 5,
+      "resposta": "JIBOIA",
+      "exibir": "Jiboia",
+      "dica": "Serpente que sufoca a presa"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 7,
+      "col": 7,
+      "resposta": "GAVIAO",
+      "exibir": "Gavião",
+      "dica": "Ave de rapina de garras fortes"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 8,
+      "col": 0,
+      "resposta": "CLAREIRA",
+      "exibir": "Clareira",
+      "dica": "Espaço sem árvores na mata"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 10,
+      "col": 1,
+      "resposta": "AMAZONIA",
+      "exibir": "Amazônia",
+      "dica": "Maior floresta tropical do mundo"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 2,
+      "resposta": "CAVALO",
+      "exibir": "Cavalo",
+      "dica": "Animal de crina que galopa"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-28T10:18:43.066Z"
+}

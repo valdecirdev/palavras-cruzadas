@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-29-ciencia",
+  "origem": "diaria",
+  "data": "2026-12-29",
+  "tema": "ciencia",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 1,
+      "resposta": "COBRE",
+      "exibir": "Cobre",
+      "dica": "Metal avermelhado dos fios"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 3,
+      "resposta": "BIODIESEL",
+      "exibir": "Biodiesel",
+      "dica": "Combustível de origem vegetal"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 8,
+      "resposta": "DETERGENTE",
+      "exibir": "Detergente",
+      "dica": "Remove gordura da louça"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 1,
+      "col": 7,
+      "resposta": "SECA",
+      "exibir": "Seca",
+      "dica": "Falta prolongada de chuva"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 1,
+      "col": 10,
+      "resposta": "AUDICAO",
+      "exibir": "Audição",
+      "dica": "Sentido do ouvido"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 2,
+      "col": 1,
+      "resposta": "SUOR",
+      "exibir": "Suor",
+      "dica": "Líquido que esfria o corpo"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 3,
+      "col": 5,
+      "resposta": "TERREMOTO",
+      "exibir": "Terremoto",
+      "dica": "Abalo súbito do solo"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 4,
+      "col": 0,
+      "resposta": "GALILEU",
+      "exibir": "Galileu",
+      "dica": "Italiano que apontou o telescópio ao céu"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 4,
+      "col": 1,
+      "resposta": "AMOSTRA",
+      "exibir": "Amostra",
+      "dica": "Pedaço para análise"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 7,
+      "col": 3,
+      "resposta": "ELEMENTO",
+      "exibir": "Elemento",
+      "dica": "Substância formada por um só tipo de átomo"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 9,
+      "col": 4,
+      "resposta": "JOULE",
+      "exibir": "Joule",
+      "dica": "Unidade de energia"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 9,
+      "col": 7,
+      "resposta": "LUA",
+      "exibir": "Lua",
+      "dica": "Satélite natural da Terra"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 10,
+      "col": 0,
+      "resposta": "VALE",
+      "exibir": "Vale",
+      "dica": "Depressão entre montanhas"
+    },
+    {
+      "num": 14,
+      "dir": "V",
+      "lin": 10,
+      "col": 10,
+      "resposta": "COR",
+      "exibir": "Cor",
+      "dica": "Percepção da luz refletida"
+    },
+    {
+      "num": 15,
+      "dir": "H",
+      "lin": 11,
+      "col": 4,
+      "resposta": "ROTACAO",
+      "exibir": "Rotação",
+      "dica": "Giro da Terra em torno do próprio eixo"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-28T10:18:44.635Z"
+}

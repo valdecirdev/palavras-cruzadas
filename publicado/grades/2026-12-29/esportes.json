@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-29-esportes",
+  "origem": "diaria",
+  "data": "2026-12-29",
+  "tema": "esportes",
+  "linhas": 13,
+  "colunas": 10,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 0,
+      "resposta": "MASCOTE",
+      "exibir": "Mascote",
+      "dica": "Símbolo animado de um evento"
+    },
+    {
+      "num": 2,
+      "dir": "H",
+      "lin": 1,
+      "col": 0,
+      "resposta": "ANTONY",
+      "exibir": "Antony",
+      "dica": "Ponta brasileiro de giros"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 2,
+      "resposta": "TENIS",
+      "exibir": "Tênis",
+      "dica": "Esporte de raquete e saibro"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 8,
+      "resposta": "JOGADOR",
+      "exibir": "Jogador",
+      "dica": "Quem joga uma partida"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 3,
+      "col": 6,
+      "resposta": "GAUCHO",
+      "exibir": "Gaúcho",
+      "dica": "Apelido de Ronaldinho"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 4,
+      "col": 0,
+      "resposta": "OLIMPIADA",
+      "exibir": "Olimpíada",
+      "dica": "Maior competição esportiva do mundo"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 6,
+      "col": 3,
+      "resposta": "CALCAO",
+      "exibir": "Calção",
+      "dica": "Peça de baixo do uniforme"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 6,
+      "col": 3,
+      "resposta": "CORRIDA",
+      "exibir": "Corrida",
+      "dica": "Prova de velocidade a pé"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 8,
+      "col": 0,
+      "resposta": "CORREDOR",
+      "exibir": "Corredor",
+      "dica": "Quem pratica corrida"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 8,
+      "col": 0,
+      "resposta": "CESTA",
+      "exibir": "Cesta",
+      "dica": "Alvo do basquete"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 8,
+      "col": 7,
+      "resposta": "RAIA",
+      "exibir": "Raia",
+      "dica": "Corredor da piscina"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 8,
+      "col": 9,
+      "resposta": "TIRO",
+      "exibir": "Tiro",
+      "dica": "Esporte de precisão com arma"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 10,
+      "col": 2,
+      "resposta": "PIVO",
+      "exibir": "Pivô",
+      "dica": "Jogador alto perto do garrafão"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 11,
+      "col": 6,
+      "resposta": "TACO",
+      "exibir": "Taco",
+      "dica": "Instrumento de golfe e sinuca"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 12,
+      "col": 0,
+      "resposta": "ABRACO",
+      "exibir": "Abraço",
+      "dica": "Gesto de alegria entre companheiros"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-28T10:18:44.168Z"
+}

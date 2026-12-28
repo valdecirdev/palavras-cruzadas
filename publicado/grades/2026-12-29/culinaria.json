@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-29-culinaria",
+  "origem": "diaria",
+  "data": "2026-12-29",
+  "tema": "culinaria",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 10,
+      "resposta": "BOLINHO",
+      "exibir": "Bolinho",
+      "dica": "Pequeno bolo frito ou assado"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 1,
+      "col": 1,
+      "resposta": "PIMENTAO",
+      "exibir": "Pimentão",
+      "dica": "Hortaliça de várias cores, oca por dentro"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 4,
+      "resposta": "CUPIM",
+      "exibir": "Cupim",
+      "dica": "Corte de carne bovina da corcova"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 6,
+      "resposta": "BACABA",
+      "exibir": "Bacaba",
+      "dica": "Fruto de palmeira da Amazônia"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 2,
+      "col": 0,
+      "resposta": "MISTURAR",
+      "exibir": "Misturar",
+      "dica": "Juntar ingredientes"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 4,
+      "col": 0,
+      "resposta": "RECEITA",
+      "exibir": "Receita",
+      "dica": "Passo a passo do prato"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 5,
+      "col": 8,
+      "resposta": "QUINOA",
+      "exibir": "Quinoa",
+      "dica": "Grão andino altamente nutritivo"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 6,
+      "col": 3,
+      "resposta": "CABRITO",
+      "exibir": "Cabrito",
+      "dica": "Carne de cabra nova"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 6,
+      "col": 5,
+      "resposta": "MADURO",
+      "exibir": "Maduro",
+      "dica": "No ponto de comer"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 6,
+      "col": 5,
+      "resposta": "MAMAO",
+      "exibir": "Mamão",
+      "dica": "Fruta alaranjada do café da manhã"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 7,
+      "col": 0,
+      "resposta": "CAJA",
+      "exibir": "Cajá",
+      "dica": "Fruta amarela de suco azedinho"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 8,
+      "col": 3,
+      "resposta": "BOMBONS",
+      "exibir": "Bombons",
+      "dica": "Chocolates individuais"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 10,
+      "col": 1,
+      "resposta": "ACIDO",
+      "exibir": "Ácido",
+      "dica": "Sabor do limão"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 10,
+      "col": 7,
+      "resposta": "SAKE",
+      "exibir": "Sakê",
+      "dica": "Bebida japonesa de arroz"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 1,
+      "resposta": "ADOCANTE",
+      "exibir": "Adoçante",
+      "dica": "Substituto do açúcar"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-28T10:18:43.632Z"
+}

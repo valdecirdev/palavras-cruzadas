@@ -1,0 +1,139 @@
+{
+  "schema": 3,
+  "id": "2026-12-29-cinema",
+  "origem": "diaria",
+  "data": "2026-12-29",
+  "tema": "cinema",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 0,
+      "resposta": "FERNANDA",
+      "exibir": "Fernanda",
+      "dica": "Montenegro, grande dama do cinema nacional"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 2,
+      "resposta": "VERSAO",
+      "exibir": "Versão",
+      "dica": "Cada edição de um filme"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 0,
+      "col": 5,
+      "resposta": "ENIGMA",
+      "exibir": "Enigma",
+      "dica": "Charada a ser resolvida"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 0,
+      "col": 7,
+      "resposta": "INFANTIL",
+      "exibir": "Infantil",
+      "dica": "Para crianças"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 0,
+      "col": 9,
+      "resposta": "MORCEGO",
+      "exibir": "Morcego",
+      "dica": "Símbolo do Batman"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 1,
+      "col": 4,
+      "resposta": "TOMADA",
+      "exibir": "Tomada",
+      "dica": "Registro contínuo de uma cena"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 4,
+      "col": 0,
+      "resposta": "AVATAR",
+      "exibir": "Avatar",
+      "dica": "Filme de Pandora e seres azuis"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 6,
+      "col": 3,
+      "resposta": "BANDIDO",
+      "exibir": "Bandido",
+      "dica": "Lado oposto ao do mocinho"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 6,
+      "col": 3,
+      "resposta": "BOGART",
+      "exibir": "Bogart",
+      "dica": "Humphrey, astro de \"Casablanca\""
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 7,
+      "col": 10,
+      "resposta": "SCOOBY",
+      "exibir": "Scooby",
+      "dica": "Cão medroso que resolve mistérios"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 8,
+      "col": 1,
+      "resposta": "AUTO",
+      "exibir": "Auto",
+      "dica": "Da Compadecida, comédia nordestina"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 8,
+      "col": 6,
+      "resposta": "MOGLI",
+      "exibir": "Mogli",
+      "dica": "Menino criado por lobos"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 9,
+      "col": 0,
+      "resposta": "FURACAO",
+      "exibir": "Furacão",
+      "dica": "Tempestade devastadora nas telas"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 12,
+      "col": 5,
+      "resposta": "MICKEY",
+      "exibir": "Mickey",
+      "dica": "Camundongo mais famoso do cinema"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-28T10:18:43.446Z"
+}
