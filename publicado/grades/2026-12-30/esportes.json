@@ -1,0 +1,139 @@
+{
+  "schema": 3,
+  "id": "2026-12-30-esportes",
+  "origem": "diaria",
+  "data": "2026-12-30",
+  "tema": "esportes",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 1,
+      "resposta": "JOELHO",
+      "exibir": "Joelho",
+      "dica": "Articulação que sofre ligamentos rompidos"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 4,
+      "resposta": "LUTADOR",
+      "exibir": "Lutador",
+      "dica": "Quem sobe no ringue ou tatame"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 8,
+      "resposta": "GANCHO",
+      "exibir": "Gancho",
+      "dica": "Golpe curvo do boxe"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 2,
+      "col": 1,
+      "resposta": "PONTOS",
+      "exibir": "Pontos",
+      "dica": "Quantidade que define a classificação"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 2,
+      "col": 1,
+      "resposta": "PENTA",
+      "exibir": "Penta",
+      "dica": "Quinto título do Brasil"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 4,
+      "col": 6,
+      "resposta": "DISPUTA",
+      "exibir": "Disputa",
+      "dica": "Briga pela vitória"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 5,
+      "col": 3,
+      "resposta": "ROBINHO",
+      "exibir": "Robinho",
+      "dica": "Atacante das pedaladas"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 7,
+      "col": 0,
+      "resposta": "FRANCA",
+      "exibir": "França",
+      "dica": "Bicampeã mundial de Mbappé"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 7,
+      "col": 3,
+      "resposta": "BIATLO",
+      "exibir": "Biatlo",
+      "dica": "Esqui com tiro"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 7,
+      "col": 9,
+      "resposta": "COBRAR",
+      "exibir": "Cobrar",
+      "dica": "Bater uma falta"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 8,
+      "col": 2,
+      "resposta": "CINTURAO",
+      "exibir": "Cinturão",
+      "dica": "Prêmio do campeão de luta"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 10,
+      "col": 5,
+      "resposta": "SAIBRO",
+      "exibir": "Saibro",
+      "dica": "Piso de terra de Roland Garros"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 11,
+      "col": 0,
+      "resposta": "CIELO",
+      "exibir": "Cielo",
+      "dica": "Cesar, ouro dos 50 metros livres em Pequim"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 12,
+      "col": 5,
+      "resposta": "ALTURA",
+      "exibir": "Altura",
+      "dica": "Medida do salto da barra"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-29T09:58:17.081Z"
+}

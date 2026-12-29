@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-30-natureza",
+  "origem": "diaria",
+  "data": "2026-12-30",
+  "tema": "natureza",
+  "linhas": 13,
+  "colunas": 10,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 1,
+      "resposta": "GALO",
+      "exibir": "Galo",
+      "dica": "Macho que canta de manhã"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 3,
+      "resposta": "CAMOMILA",
+      "exibir": "Camomila",
+      "dica": "Flor do chá calmante"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 5,
+      "resposta": "CASTOR",
+      "exibir": "Castor",
+      "dica": "Roedor que constrói represas"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 1,
+      "col": 0,
+      "resposta": "CATARATA",
+      "exibir": "Catarata",
+      "dica": "Grande queda d'água"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 2,
+      "col": 9,
+      "resposta": "FENO",
+      "exibir": "Feno",
+      "dica": "Capim seco para alimentar animais"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 3,
+      "col": 0,
+      "resposta": "POCO",
+      "exibir": "Poço",
+      "dica": "Furo que dá água"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 3,
+      "col": 7,
+      "resposta": "SUCURI",
+      "exibir": "Sucuri",
+      "dica": "Cobra gigante que vive na água"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 5,
+      "col": 2,
+      "resposta": "MIGRACAO",
+      "exibir": "Migração",
+      "dica": "Viagem sazonal das aves"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 7,
+      "col": 0,
+      "resposta": "BANANEIRA",
+      "exibir": "Bananeira",
+      "dica": "Planta de cachos amarelos"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 7,
+      "col": 0,
+      "resposta": "BICHO",
+      "exibir": "Bicho",
+      "dica": "Palavra popular para animal"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 7,
+      "col": 2,
+      "resposta": "NUVEM",
+      "exibir": "Nuvem",
+      "dica": "Algodão branco no céu"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 9,
+      "col": 0,
+      "resposta": "COVIL",
+      "exibir": "Covil",
+      "dica": "Abrigo de feras"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 9,
+      "col": 8,
+      "resposta": "LUA",
+      "exibir": "Lua",
+      "dica": "Astro que brilha à noite"
+    },
+    {
+      "num": 13,
+      "dir": "V",
+      "lin": 10,
+      "col": 6,
+      "resposta": "FOZ",
+      "exibir": "Foz",
+      "dica": "Onde o rio encontra o mar"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 11,
+      "col": 2,
+      "resposta": "MINHOCA",
+      "exibir": "Minhoca",
+      "dica": "Anelídeo que aduba o solo"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-29T09:58:16.393Z"
+}

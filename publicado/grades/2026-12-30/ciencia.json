@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-30-ciencia",
+  "origem": "diaria",
+  "data": "2026-12-30",
+  "tema": "ciencia",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 1,
+      "resposta": "PANDEMIA",
+      "exibir": "Pandemia",
+      "dica": "Doença espalhada pelo mundo"
+    },
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 1,
+      "resposta": "POLIA",
+      "exibir": "Polia",
+      "dica": "Roldana que ajuda a levantar peso"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 4,
+      "resposta": "DRONE",
+      "exibir": "Drone",
+      "dica": "Aeronave sem piloto"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 2,
+      "col": 0,
+      "resposta": "GLICOSE",
+      "exibir": "Glicose",
+      "dica": "Açúcar usado pelas células"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 2,
+      "col": 6,
+      "resposta": "ESTATISTICA",
+      "exibir": "Estatística",
+      "dica": "Ciência dos dados e probabilidades"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 3,
+      "col": 6,
+      "resposta": "SITE",
+      "exibir": "Site",
+      "dica": "Página da internet"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 4,
+      "col": 0,
+      "resposta": "MARTE",
+      "exibir": "Marte",
+      "dica": "Planeta vermelho"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 4,
+      "col": 0,
+      "resposta": "MANTO",
+      "exibir": "Manto",
+      "dica": "Camada abaixo da crosta"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 5,
+      "col": 5,
+      "resposta": "XAROPE",
+      "exibir": "Xarope",
+      "dica": "Remédio líquido contra a tosse"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 5,
+      "col": 9,
+      "resposta": "PANCREAS",
+      "exibir": "Pâncreas",
+      "dica": "Produz insulina"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 6,
+      "col": 4,
+      "resposta": "BATERIA",
+      "exibir": "Bateria",
+      "dica": "Armazena energia para aparelhos"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 7,
+      "col": 3,
+      "resposta": "NARIZ",
+      "exibir": "Nariz",
+      "dica": "Órgão do olfato"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 9,
+      "col": 1,
+      "resposta": "PELE",
+      "exibir": "Pele",
+      "dica": "Maior órgão do corpo"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 10,
+      "col": 4,
+      "resposta": "RAIO",
+      "exibir": "Raio",
+      "dica": "Descarga elétrica do temporal"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 12,
+      "col": 3,
+      "resposta": "PARAFUSO",
+      "exibir": "Parafuso",
+      "dica": "Fixa peças em espiral"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-29T09:58:17.193Z"
+}

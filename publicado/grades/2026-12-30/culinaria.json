@@ -1,0 +1,139 @@
+{
+  "schema": 3,
+  "id": "2026-12-30-culinaria",
+  "origem": "diaria",
+  "data": "2026-12-30",
+  "tema": "culinaria",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 0,
+      "resposta": "SALGAR",
+      "exibir": "Salgar",
+      "dica": "Pôr sal na comida"
+    },
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 0,
+      "resposta": "SALAME",
+      "exibir": "Salame",
+      "dica": "Embutido curado"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 7,
+      "resposta": "TRUTA",
+      "exibir": "Truta",
+      "dica": "Peixe de água doce e fria"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 10,
+      "resposta": "SEMENTE",
+      "exibir": "Semente",
+      "dica": "Parte dura de frutas"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 2,
+      "col": 6,
+      "resposta": "PUDIM",
+      "exibir": "Pudim",
+      "dica": "Sobremesa de calda de caramelo"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 3,
+      "col": 3,
+      "resposta": "BARISTA",
+      "exibir": "Barista",
+      "dica": "Profissional do café"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 3,
+      "col": 5,
+      "resposta": "REQUEIJAO",
+      "exibir": "Requeijão",
+      "dica": "Creme de queijo de pote"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 4,
+      "col": 0,
+      "resposta": "MILANESA",
+      "exibir": "Milanesa",
+      "dica": "Bife empanado à moda"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 6,
+      "col": 7,
+      "resposta": "GOIABA",
+      "exibir": "Goiaba",
+      "dica": "Fruta de polpa rosada e doce"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 7,
+      "col": 1,
+      "resposta": "PESSEGO",
+      "exibir": "Pêssego",
+      "dica": "Fruta de pele aveludada e caroço grande"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 7,
+      "col": 1,
+      "resposta": "PITADA",
+      "exibir": "Pitada",
+      "dica": "Pouquinho de sal entre dois dedos"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 7,
+      "col": 9,
+      "resposta": "CUSCUZ",
+      "exibir": "Cuscuz",
+      "dica": "Massa de milho cozida no vapor"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 10,
+      "col": 4,
+      "resposta": "CAMBUCI",
+      "exibir": "Cambuci",
+      "dica": "Fruta paulista rara e ácida"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 12,
+      "col": 0,
+      "resposta": "CASCA",
+      "exibir": "Casca",
+      "dica": "Cobertura externa do ovo"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-29T09:58:16.911Z"
+}

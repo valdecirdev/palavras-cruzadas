@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-30-cinema",
+  "origem": "diaria",
+  "data": "2026-12-30",
+  "tema": "cinema",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 3,
+      "resposta": "LAGRIMA",
+      "exibir": "Lágrima",
+      "dica": "Cai nos dramas emocionantes"
+    },
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 3,
+      "resposta": "LOTADO",
+      "exibir": "Lotado",
+      "dica": "Sem nenhum assento livre na sala"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 9,
+      "resposta": "ANCORA",
+      "exibir": "Âncora",
+      "dica": "Peça que prende o navio ao fundo"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 2,
+      "col": 7,
+      "resposta": "SACI",
+      "exibir": "Saci",
+      "dica": "Moleque de uma perna só do folclore"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 3,
+      "col": 0,
+      "resposta": "BELA",
+      "exibir": "Bela",
+      "dica": "Moça apaixonada pela Fera"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 3,
+      "col": 6,
+      "resposta": "LENDARIO",
+      "exibir": "Lendário",
+      "dica": "Filme famoso para sempre"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 4,
+      "col": 3,
+      "resposta": "DIRETOR",
+      "exibir": "Diretor",
+      "dica": "Quem comanda as filmagens"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 5,
+      "col": 0,
+      "resposta": "JURASSIC",
+      "exibir": "Jurassic",
+      "dica": "Parque famoso de dinossauros"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 7,
+      "col": 4,
+      "resposta": "TOTORO",
+      "exibir": "Totoro",
+      "dica": "Criatura gigante e fofa de Miyazaki"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 7,
+      "col": 6,
+      "resposta": "AVIAO",
+      "exibir": "Avião",
+      "dica": "Cena de combate aéreo"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 7,
+      "col": 9,
+      "resposta": "ASTRO",
+      "exibir": "Astro",
+      "dica": "Estrela masculina do cinema"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 8,
+      "col": 0,
+      "resposta": "AUDIO",
+      "exibir": "Áudio",
+      "dica": "Parte sonora do filme"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 8,
+      "col": 2,
+      "resposta": "DUNA",
+      "exibir": "Duna",
+      "dica": "Planeta de areia e especiaria"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 10,
+      "col": 0,
+      "resposta": "SANTORO",
+      "exibir": "Santoro",
+      "dica": "Rodrigo, ator brasileiro em Hollywood"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 3,
+      "resposta": "LONGA",
+      "exibir": "Longa",
+      "dica": "Filme de duração completa"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-29T09:58:16.627Z"
+}
