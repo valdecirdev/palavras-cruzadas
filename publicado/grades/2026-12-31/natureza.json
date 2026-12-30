@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-31-natureza",
+  "origem": "diaria",
+  "data": "2026-12-31",
+  "tema": "natureza",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 5,
+      "resposta": "CAMALEAO",
+      "exibir": "Camaleão",
+      "dica": "Réptil que muda de cor"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 7,
+      "resposta": "UIVO",
+      "exibir": "Uivo",
+      "dica": "Som do lobo"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 1,
+      "col": 1,
+      "resposta": "ESTUARIO",
+      "exibir": "Estuário",
+      "dica": "Foz larga de um rio no mar"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 3,
+      "col": 1,
+      "resposta": "LAVRADOR",
+      "exibir": "Lavrador",
+      "dica": "Quem trabalha a terra"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 4,
+      "col": 0,
+      "resposta": "GAZELA",
+      "exibir": "Gazela",
+      "dica": "Antílope ágil"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 5,
+      "col": 4,
+      "resposta": "MEL",
+      "exibir": "Mel",
+      "dica": "Alimento das abelhas"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 5,
+      "col": 9,
+      "resposta": "POLUICAO",
+      "exibir": "Poluição",
+      "dica": "Sujeira no ambiente"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 6,
+      "col": 3,
+      "resposta": "NATIVO",
+      "exibir": "Nativo",
+      "dica": "Originário do lugar"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 6,
+      "col": 7,
+      "resposta": "CIGARRA",
+      "exibir": "Cigarra",
+      "dica": "Inseto que zune no verão"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 7,
+      "col": 0,
+      "resposta": "EQUATORIAL",
+      "exibir": "Equatorial",
+      "dica": "Clima quente e úmido da Amazônia"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 9,
+      "col": 0,
+      "resposta": "AGUIA",
+      "exibir": "Águia",
+      "dica": "Ave de rapina de visão aguçada"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 9,
+      "col": 1,
+      "resposta": "GRAO",
+      "exibir": "Grão",
+      "dica": "Semente de cereal"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 10,
+      "col": 5,
+      "resposta": "OURICO",
+      "exibir": "Ouriço",
+      "dica": "Animal coberto de espinhos"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 11,
+      "col": 0,
+      "resposta": "RARO",
+      "exibir": "Raro",
+      "dica": "Difícil de encontrar"
+    },
+    {
+      "num": 15,
+      "dir": "H",
+      "lin": 12,
+      "col": 4,
+      "resposta": "TUCANO",
+      "exibir": "Tucano",
+      "dica": "Ave de bico grande e colorido"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-30T09:50:37.051Z"
+}

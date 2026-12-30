@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-31-cinema",
+  "origem": "diaria",
+  "data": "2026-12-31",
+  "tema": "cinema",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 2,
+      "resposta": "GENIAL",
+      "exibir": "Genial",
+      "dica": "Palavra para elogiar um filme"
+    },
+    {
+      "num": 2,
+      "dir": "H",
+      "lin": 0,
+      "col": 4,
+      "resposta": "VILA",
+      "exibir": "Vilã",
+      "dica": "Mulher má da trama"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 4,
+      "resposta": "VIKING",
+      "exibir": "Viking",
+      "dica": "Guerreiro nórdico"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 1,
+      "col": 1,
+      "resposta": "JEDI",
+      "exibir": "Jedi",
+      "dica": "Cavaleiro com sabre de luz"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 8,
+      "resposta": "NINJA",
+      "exibir": "Ninja",
+      "dica": "Guerreiro furtivo de roupa preta"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 2,
+      "col": 4,
+      "resposta": "KUBRICK",
+      "exibir": "Kubrick",
+      "dica": "Diretor de 2001 e O Iluminado"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 2,
+      "col": 10,
+      "resposta": "KIKO",
+      "exibir": "Kiko",
+      "dica": "Garoto de bochechas inchadas do seriado"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 4,
+      "col": 0,
+      "resposta": "CRITICO",
+      "exibir": "Crítico",
+      "dica": "Quem avalia e dá estrelas"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 5,
+      "col": 2,
+      "resposta": "LEGENDADO",
+      "exibir": "Legendado",
+      "dica": "Filme com texto traduzido na tela"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 5,
+      "col": 3,
+      "resposta": "EVA",
+      "exibir": "Eva",
+      "dica": "Robô branco de \"Wall-E\""
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 5,
+      "col": 9,
+      "resposta": "DISCURSO",
+      "exibir": "Discurso",
+      "dica": "Fala emocionada ao receber o prêmio"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 7,
+      "col": 0,
+      "resposta": "TITANIC",
+      "exibir": "Titanic",
+      "dica": "Navio de grande romance no cinema"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 7,
+      "col": 6,
+      "resposta": "CARTAZ",
+      "exibir": "Cartaz",
+      "dica": "Imagem que anuncia o filme"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 9,
+      "col": 2,
+      "resposta": "GENERO",
+      "exibir": "Gênero",
+      "dica": "Categoria como comédia ou terror"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 11,
+      "col": 2,
+      "resposta": "CANCAO",
+      "exibir": "Canção",
+      "dica": "Música cantada no filme"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-30T09:50:37.409Z"
+}

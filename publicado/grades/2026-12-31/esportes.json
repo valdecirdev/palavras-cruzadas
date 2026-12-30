@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-31-esportes",
+  "origem": "diaria",
+  "data": "2026-12-31",
+  "tema": "esportes",
+  "linhas": 12,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 0,
+      "resposta": "DOPING",
+      "exibir": "Doping",
+      "dica": "Uso proibido de substâncias"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 5,
+      "resposta": "VAGA",
+      "exibir": "Vaga",
+      "dica": "Lugar na próxima fase"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 2,
+      "resposta": "REVEZAMENTO",
+      "exibir": "Revezamento",
+      "dica": "Corrida em que o bastão passa de mão em mão"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 1,
+      "col": 4,
+      "resposta": "CAMPEA",
+      "exibir": "Campeã",
+      "dica": "Vencedora do torneio"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 1,
+      "col": 7,
+      "resposta": "PATINACAO",
+      "exibir": "Patinação",
+      "dica": "Esporte de deslizar sobre lâminas ou rodas"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 2,
+      "col": 0,
+      "resposta": "PNEU",
+      "exibir": "Pneu",
+      "dica": "Parte que encosta no asfalto"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 2,
+      "col": 10,
+      "resposta": "PEITO",
+      "exibir": "Peito",
+      "dica": "Nado do sapinho"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 3,
+      "col": 4,
+      "resposta": "HALTERE",
+      "exibir": "Haltere",
+      "dica": "Peso levantado na musculação"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 5,
+      "col": 5,
+      "resposta": "HIPISMO",
+      "exibir": "Hipismo",
+      "dica": "Esporte com cavalos e obstáculos"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 6,
+      "col": 1,
+      "resposta": "PARTIDA",
+      "exibir": "Partida",
+      "dica": "Disputa entre dois times"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 7,
+      "col": 0,
+      "resposta": "PISTA",
+      "exibir": "Pista",
+      "dica": "Circuito das corridas"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 8,
+      "col": 5,
+      "resposta": "ITALIA",
+      "exibir": "Itália",
+      "dica": "Tetracampeã mundial, casa de Pirlo"
+    },
+    {
+      "num": 13,
+      "dir": "V",
+      "lin": 8,
+      "col": 10,
+      "resposta": "ALVO",
+      "exibir": "Alvo",
+      "dica": "Mira do arqueiro"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 9,
+      "col": 0,
+      "resposta": "SANTOS",
+      "exibir": "Santos",
+      "dica": "Time do Peixe, de Pelé"
+    },
+    {
+      "num": 15,
+      "dir": "H",
+      "lin": 11,
+      "col": 4,
+      "resposta": "POLE",
+      "exibir": "Pole",
+      "dica": "Largada em primeiro lugar"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-30T09:50:38.334Z"
+}

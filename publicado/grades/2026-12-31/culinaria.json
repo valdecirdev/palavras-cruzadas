@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-31-culinaria",
+  "origem": "diaria",
+  "data": "2026-12-31",
+  "tema": "culinaria",
+  "linhas": 12,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 1,
+      "resposta": "CRAVO",
+      "exibir": "Cravo",
+      "dica": "Botão seco aromático usado em doces"
+    },
+    {
+      "num": 2,
+      "dir": "H",
+      "lin": 0,
+      "col": 3,
+      "resposta": "CHEF",
+      "exibir": "Chef",
+      "dica": "Comanda a cozinha de um restaurante"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 3,
+      "resposta": "CHOCOLATE",
+      "exibir": "Chocolate",
+      "dica": "Doce derivado do cacau"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 2,
+      "col": 0,
+      "resposta": "PAMONHA",
+      "exibir": "Pamonha",
+      "dica": "Iguaria de milho cozida na palha"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 2,
+      "col": 8,
+      "resposta": "SORVETERIA",
+      "exibir": "Sorveteria",
+      "dica": "Loja de gelados"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 3,
+      "col": 7,
+      "resposta": "NOZ",
+      "exibir": "Noz",
+      "dica": "Fruto seco de casca dura"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 4,
+      "col": 0,
+      "resposta": "COPO",
+      "exibir": "Copo",
+      "dica": "Recipiente para beber"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 5,
+      "col": 10,
+      "resposta": "RECREIO",
+      "exibir": "Recreio",
+      "dica": "Hora do lanche na escola"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 6,
+      "col": 0,
+      "resposta": "CEREJA",
+      "exibir": "Cereja",
+      "dica": "Frutinha vermelha do topo do bolo"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 6,
+      "col": 2,
+      "resposta": "FATUCHE",
+      "exibir": "Fatuche",
+      "dica": "Salada árabe com pão torrado"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 6,
+      "col": 6,
+      "resposta": "CARURU",
+      "exibir": "Caruru",
+      "dica": "Quiabo cozido da culinária baiana"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 8,
+      "col": 0,
+      "resposta": "REPETIR",
+      "exibir": "Repetir",
+      "dica": "Servir-se pela segunda vez"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 8,
+      "col": 2,
+      "resposta": "PERU",
+      "exibir": "Peru",
+      "dica": "Ave tradicional da ceia natalina"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 11,
+      "col": 0,
+      "resposta": "AGUA",
+      "exibir": "Água",
+      "dica": "Ingrediente de quase toda receita"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 11,
+      "col": 5,
+      "resposta": "QUIABO",
+      "exibir": "Quiabo",
+      "dica": "Legume baboso do caruru"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-30T09:50:37.829Z"
+}

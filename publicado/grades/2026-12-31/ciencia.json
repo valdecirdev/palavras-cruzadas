@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2026-12-31-ciencia",
+  "origem": "diaria",
+  "data": "2026-12-31",
+  "tema": "ciencia",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 3,
+      "resposta": "PRISMA",
+      "exibir": "Prisma",
+      "dica": "Separa a luz em cores"
+    },
+    {
+      "num": 2,
+      "dir": "H",
+      "lin": 0,
+      "col": 5,
+      "resposta": "ESFERA",
+      "exibir": "Esfera",
+      "dica": "Sólido redondo"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 5,
+      "resposta": "EMPUXO",
+      "exibir": "Empuxo",
+      "dica": "Força que faz o barco flutuar"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 7,
+      "resposta": "FURACAO",
+      "exibir": "Furacão",
+      "dica": "Ciclone tropical violento"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 1,
+      "resposta": "FOGO",
+      "exibir": "Fogo",
+      "dica": "Fenômeno de calor e chama"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 2,
+      "col": 9,
+      "resposta": "CIRCULACAO",
+      "exibir": "Circulação",
+      "dica": "Trajeto do sangue pelo corpo"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 3,
+      "col": 1,
+      "resposta": "GAS",
+      "exibir": "Gás",
+      "dica": "Estado da matéria sem forma fixa"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 3,
+      "col": 5,
+      "resposta": "URANIO",
+      "exibir": "Urânio",
+      "dica": "Combustível nuclear"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 5,
+      "col": 2,
+      "resposta": "CABO",
+      "exibir": "Cabo",
+      "dica": "Fio de conexão"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 6,
+      "col": 6,
+      "resposta": "TOQUE",
+      "exibir": "Toque",
+      "dica": "Gesto na tela do celular"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 7,
+      "col": 2,
+      "resposta": "POMADA",
+      "exibir": "Pomada",
+      "dica": "Remédio de passar na pele"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 7,
+      "col": 4,
+      "resposta": "GENE",
+      "exibir": "Gene",
+      "dica": "Trecho de DNA com instruções"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 8,
+      "col": 0,
+      "resposta": "GEOTERMICA",
+      "exibir": "Geotérmica",
+      "dica": "Energia do calor da Terra"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 10,
+      "col": 0,
+      "resposta": "QUARENTENA",
+      "exibir": "Quarentena",
+      "dica": "Isolamento para conter doenças"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 1,
+      "resposta": "BAMBU",
+      "exibir": "Bambu",
+      "dica": "Planta de caule oco que cresce rápido"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-30T09:50:38.770Z"
+}
