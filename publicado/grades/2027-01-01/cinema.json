@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2027-01-01-cinema",
+  "origem": "diaria",
+  "data": "2027-01-01",
+  "tema": "cinema",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 7,
+      "resposta": "JUMANJI",
+      "exibir": "Jumanji",
+      "dica": "Jogo de tabuleiro que invade a vida real"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 1,
+      "col": 3,
+      "resposta": "FALA",
+      "exibir": "Fala",
+      "dica": "O que o ator diz"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 1,
+      "col": 6,
+      "resposta": "SUSTO",
+      "exibir": "Susto",
+      "dica": "Reação típica dos filmes de terror"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 2,
+      "col": 0,
+      "resposta": "CACA",
+      "exibir": "Caça",
+      "dica": "Avião de combate"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 3,
+      "col": 3,
+      "resposta": "LADRAO",
+      "exibir": "Ladrão",
+      "dica": "Quem rouba no filme de assalto"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 3,
+      "col": 10,
+      "resposta": "FOTOGRAFIA",
+      "exibir": "Fotografia",
+      "dica": "Arte de iluminar e enquadrar"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 4,
+      "col": 0,
+      "resposta": "FLASHBACK",
+      "exibir": "Flashback",
+      "dica": "Cena que volta ao passado"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 5,
+      "col": 4,
+      "resposta": "WAYNE",
+      "exibir": "Wayne",
+      "dica": "John, astro do faroeste"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 6,
+      "col": 2,
+      "resposta": "CHAPLIN",
+      "exibir": "Chaplin",
+      "dica": "Ator do vagabundo Carlitos"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 6,
+      "col": 2,
+      "resposta": "CURTA",
+      "exibir": "Curta",
+      "dica": "Filme de poucos minutos"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 6,
+      "col": 6,
+      "resposta": "LLOYD",
+      "exibir": "Lloyd",
+      "dica": "Harold, comediante que pendurou no relógio"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 8,
+      "col": 6,
+      "resposta": "OSCAR",
+      "exibir": "Oscar",
+      "dica": "Estatueta mais famosa do cinema"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 8,
+      "col": 8,
+      "resposta": "COPIA",
+      "exibir": "Cópia",
+      "dica": "Reprodução do filme"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 10,
+      "col": 0,
+      "resposta": "ACAO",
+      "exibir": "Ação",
+      "dica": "Gênero de lutas e perseguições"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 6,
+      "resposta": "TRAMA",
+      "exibir": "Trama",
+      "dica": "Enredo de uma história"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-31T09:49:33.429Z"
+}

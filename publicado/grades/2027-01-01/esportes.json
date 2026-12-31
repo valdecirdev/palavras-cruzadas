@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2027-01-01-esportes",
+  "origem": "diaria",
+  "data": "2027-01-01",
+  "tema": "esportes",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 0,
+      "resposta": "KART",
+      "exibir": "Kart",
+      "dica": "Veículo pequeno de corrida"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 2,
+      "resposta": "REDE",
+      "exibir": "Rede",
+      "dica": "Malha que segura a bola no gol"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 10,
+      "resposta": "TEMPORADA",
+      "exibir": "Temporada",
+      "dica": "Período de uma competição"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 4,
+      "resposta": "DOJO",
+      "exibir": "Dojo",
+      "dica": "Local de treino das artes marciais"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 1,
+      "col": 7,
+      "resposta": "GAME",
+      "exibir": "Game",
+      "dica": "Parte de um set no tênis"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 2,
+      "col": 0,
+      "resposta": "PODIO",
+      "exibir": "Pódio",
+      "dica": "Lugar dos três primeiros"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 2,
+      "col": 6,
+      "resposta": "FUTVOLEI",
+      "exibir": "Futvôlei",
+      "dica": "Futebol sobre a rede"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 3,
+      "col": 8,
+      "resposta": "MARCHA",
+      "exibir": "Marcha",
+      "dica": "Corrida sem correr de verdade"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 4,
+      "col": 3,
+      "resposta": "CONTRATO",
+      "exibir": "Contrato",
+      "dica": "Documento que vincula o atleta ao clube"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 5,
+      "col": 2,
+      "resposta": "MARATONA",
+      "exibir": "Maratona",
+      "dica": "Corrida de longa distância"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 6,
+      "col": 1,
+      "resposta": "BASTAO",
+      "exibir": "Bastão",
+      "dica": "Objeto passado no revezamento"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 8,
+      "col": 5,
+      "resposta": "PELADA",
+      "exibir": "Pelada",
+      "dica": "Futebol entre amigos"
+    },
+    {
+      "num": 13,
+      "dir": "V",
+      "lin": 8,
+      "col": 9,
+      "resposta": "DUPLA",
+      "exibir": "Dupla",
+      "dica": "Formato do vôlei de praia"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 9,
+      "col": 0,
+      "resposta": "LUTA",
+      "exibir": "Luta",
+      "dica": "Combate corpo a corpo"
+    },
+    {
+      "num": 15,
+      "dir": "H",
+      "lin": 12,
+      "col": 0,
+      "resposta": "QUARTAS",
+      "exibir": "Quartas",
+      "dica": "Fase com oito times"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-31T09:49:34.204Z"
+}

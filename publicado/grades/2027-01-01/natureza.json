@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2027-01-01-natureza",
+  "origem": "diaria",
+  "data": "2027-01-01",
+  "tema": "natureza",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 3,
+      "resposta": "ECLIPSE",
+      "exibir": "Eclipse",
+      "dica": "Sombra de um astro sobre outro"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 7,
+      "resposta": "PETALA",
+      "exibir": "Pétala",
+      "dica": "Parte colorida da flor"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 9,
+      "resposta": "ENXAME",
+      "exibir": "Enxame",
+      "dica": "Grupo de abelhas em voo"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 2,
+      "col": 3,
+      "resposta": "CAFEEIRO",
+      "exibir": "Cafeeiro",
+      "dica": "Planta do café"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 2,
+      "col": 5,
+      "resposta": "PATO",
+      "exibir": "Pato",
+      "dica": "Ave que nada e grasna"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 3,
+      "col": 0,
+      "resposta": "HIMALAIA",
+      "exibir": "Himalaia",
+      "dica": "Teto do mundo"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 3,
+      "col": 0,
+      "resposta": "HIPOPOTAMO",
+      "exibir": "Hipopótamo",
+      "dica": "Animal enorme de rios africanos"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 4,
+      "col": 7,
+      "resposta": "LAMA",
+      "exibir": "Lama",
+      "dica": "Terra mole e molhada"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 5,
+      "col": 2,
+      "resposta": "PEROBA",
+      "exibir": "Peroba",
+      "dica": "Árvore de madeira dura"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 7,
+      "col": 0,
+      "resposta": "POEIRA",
+      "exibir": "Poeira",
+      "dica": "Pó do chão seco"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 7,
+      "col": 9,
+      "resposta": "BABOSA",
+      "exibir": "Babosa",
+      "dica": "Planta de gel calmante"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 8,
+      "col": 6,
+      "resposta": "BAGRE",
+      "exibir": "Bagre",
+      "dica": "Peixe de bigodes"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 9,
+      "col": 2,
+      "resposta": "COSTA",
+      "exibir": "Costa",
+      "dica": "Litoral"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 10,
+      "col": 6,
+      "resposta": "GATO",
+      "exibir": "Gato",
+      "dica": "Felino doméstico"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 0,
+      "resposta": "ORQUIDEA",
+      "exibir": "Orquídea",
+      "dica": "Flor que cresce presa aos troncos"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-31T09:49:33.137Z"
+}

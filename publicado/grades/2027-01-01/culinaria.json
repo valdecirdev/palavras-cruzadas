@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2027-01-01-culinaria",
+  "origem": "diaria",
+  "data": "2027-01-01",
+  "tema": "culinaria",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 10,
+      "resposta": "PAPRICA",
+      "exibir": "Páprica",
+      "dica": "Tempero avermelhado e defumado"
+    },
+    {
+      "num": 2,
+      "dir": "H",
+      "lin": 1,
+      "col": 3,
+      "resposta": "CAPIXABA",
+      "exibir": "Capixaba",
+      "dica": "Moqueca do Espírito Santo, sem dendê"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 1,
+      "col": 3,
+      "resposta": "CALABRESA",
+      "exibir": "Calabresa",
+      "dica": "Linguiça defumada da pizza"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 5,
+      "resposta": "PRETZEL",
+      "exibir": "Pretzel",
+      "dica": "Pão trançado alemão salgado"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 8,
+      "resposta": "ARMARIO",
+      "exibir": "Armário",
+      "dica": "Guarda panelas e mantimentos"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 2,
+      "col": 0,
+      "resposta": "BROA",
+      "exibir": "Broa",
+      "dica": "Pão de milho"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 2,
+      "col": 0,
+      "resposta": "BUFE",
+      "exibir": "Bufê",
+      "dica": "Mesa de comidas variadas"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 4,
+      "col": 2,
+      "resposta": "CANTINA",
+      "exibir": "Cantina",
+      "dica": "Lanchonete da escola"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 6,
+      "col": 1,
+      "resposta": "PIMENTA",
+      "exibir": "Pimenta",
+      "dica": "Dá ardência ao prato"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 6,
+      "col": 5,
+      "resposta": "ESFIHA",
+      "exibir": "Esfiha",
+      "dica": "Pãozinho árabe com recheio"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 7,
+      "col": 0,
+      "resposta": "BIFE",
+      "exibir": "Bife",
+      "dica": "Fatia de carne frita"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 8,
+      "col": 7,
+      "resposta": "CAFE",
+      "exibir": "Café",
+      "dica": "Bebida quente matinal"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 9,
+      "col": 0,
+      "resposta": "GELATINA",
+      "exibir": "Gelatina",
+      "dica": "Sobremesa que balança no prato"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 9,
+      "col": 9,
+      "resposta": "FILE",
+      "exibir": "Filé",
+      "dica": "Corte macio de carne ou peixe"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 11,
+      "col": 4,
+      "resposta": "CEREAL",
+      "exibir": "Cereal",
+      "dica": "Alimento matinal com leite"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-31T09:49:33.779Z"
+}

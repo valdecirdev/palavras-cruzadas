@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2027-01-01-ciencia",
+  "origem": "diaria",
+  "data": "2027-01-01",
+  "tema": "ciencia",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 0,
+      "resposta": "DIMENSAO",
+      "exibir": "Dimensão",
+      "dica": "Direção do espaço"
+    },
+    {
+      "num": 2,
+      "dir": "H",
+      "lin": 0,
+      "col": 4,
+      "resposta": "ELIPSE",
+      "exibir": "Elipse",
+      "dica": "Formato da órbita dos planetas"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 4,
+      "resposta": "EBULICAO",
+      "exibir": "Ebulição",
+      "dica": "Fervura de um líquido"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 9,
+      "resposta": "ENGENHEIRO",
+      "exibir": "Engenheiro",
+      "dica": "Projeta pontes e prédios"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 2,
+      "resposta": "ESCAMA",
+      "exibir": "Escama",
+      "dica": "Cobertura do peixe"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 2,
+      "col": 0,
+      "resposta": "MISTURA",
+      "exibir": "Mistura",
+      "dica": "Junção de substâncias sem reação"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 2,
+      "col": 6,
+      "resposta": "ACUCAR",
+      "exibir": "Açúcar",
+      "dica": "Sacarose do dia a dia"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 3,
+      "col": 8,
+      "resposta": "LEI",
+      "exibir": "Lei",
+      "dica": "Regra científica"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 5,
+      "col": 0,
+      "resposta": "SOM",
+      "exibir": "Som",
+      "dica": "Vibração que o ouvido capta"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 6,
+      "col": 2,
+      "resposta": "ASA",
+      "exibir": "Asa",
+      "dica": "Permite o voo"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 7,
+      "col": 6,
+      "resposta": "RUBI",
+      "exibir": "Rubi",
+      "dica": "Pedra preciosa vermelha"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 8,
+      "col": 5,
+      "resposta": "BIOMA",
+      "exibir": "Bioma",
+      "dica": "Grande região de clima e vida característicos"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 9,
+      "col": 4,
+      "resposta": "FILTRO",
+      "exibir": "Filtro",
+      "dica": "Separa sólidos de líquidos"
+    },
+    {
+      "num": 13,
+      "dir": "V",
+      "lin": 9,
+      "col": 7,
+      "resposta": "TATO",
+      "exibir": "Tato",
+      "dica": "Sentido da pele"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 4,
+      "resposta": "VAPOR",
+      "exibir": "Vapor",
+      "dica": "Água em estado gasoso"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2026-12-31T09:49:34.530Z"
+}
