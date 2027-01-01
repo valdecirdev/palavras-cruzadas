@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2027-01-02-esportes",
+  "origem": "diaria",
+  "data": "2027-01-02",
+  "tema": "esportes",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 0,
+      "resposta": "VARZEA",
+      "exibir": "Várzea",
+      "dica": "Futebol amador"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 10,
+      "resposta": "TORRE",
+      "exibir": "Torre",
+      "dica": "Peça que anda em linha reta"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 3,
+      "resposta": "GOLFE",
+      "exibir": "Golfe",
+      "dica": "Esporte de tacos e buracos"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 1,
+      "col": 6,
+      "resposta": "BISPO",
+      "exibir": "Bispo",
+      "dica": "Peça que anda na diagonal"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 1,
+      "col": 8,
+      "resposta": "SINUCA",
+      "exibir": "Sinuca",
+      "dica": "Esporte de mesa e tacos"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 2,
+      "col": 0,
+      "resposta": "REBOTE",
+      "exibir": "Rebote",
+      "dica": "Bola que volta da tabela"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 3,
+      "col": 6,
+      "resposta": "MURCHA",
+      "exibir": "Murcha",
+      "dica": "Bola sem ar"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 5,
+      "col": 3,
+      "resposta": "ENDRICK",
+      "exibir": "Endrick",
+      "dica": "Jovem atacante do Real Madrid"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 6,
+      "col": 10,
+      "resposta": "GOLEADA",
+      "exibir": "Goleada",
+      "dica": "Vitória com muitos gols de diferença"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 7,
+      "col": 1,
+      "resposta": "PORTAO",
+      "exibir": "Portão",
+      "dica": "Entrada do estádio"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 7,
+      "col": 4,
+      "resposta": "HULK",
+      "exibir": "Hulk",
+      "dica": "Atacante brasileiro do Atlético Mineiro"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 8,
+      "col": 0,
+      "resposta": "COSTURA",
+      "exibir": "Costura",
+      "dica": "Une as partes da bola"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 10,
+      "col": 3,
+      "resposta": "SKATISTA",
+      "exibir": "Skatista",
+      "dica": "Quem anda de skate"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 0,
+      "resposta": "GONGO",
+      "exibir": "Gongo",
+      "dica": "Soa para marcar o fim do round"
+    },
+    {
+      "num": 15,
+      "dir": "H",
+      "lin": 12,
+      "col": 6,
+      "resposta": "BARRA",
+      "exibir": "Barra",
+      "dica": "Instrumento do exercício de puxar o corpo"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2027-01-01T10:10:08.037Z"
+}

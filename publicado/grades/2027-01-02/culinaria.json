@@ -1,0 +1,139 @@
+{
+  "schema": 3,
+  "id": "2027-01-02-culinaria",
+  "origem": "diaria",
+  "data": "2027-01-02",
+  "tema": "culinaria",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 0,
+      "resposta": "CONCHA",
+      "exibir": "Concha",
+      "dica": "Utensílio que serve a sopa"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 2,
+      "resposta": "SALEIRO",
+      "exibir": "Saleiro",
+      "dica": "Recipiente do sal"
+    },
+    {
+      "num": 3,
+      "dir": "H",
+      "lin": 1,
+      "col": 2,
+      "resposta": "ALCATRA",
+      "exibir": "Alcatra",
+      "dica": "Corte de carne bovina macio"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 4,
+      "resposta": "CUCA",
+      "exibir": "Cuca",
+      "dica": "Bolo alemão com farofa doce"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 1,
+      "col": 6,
+      "resposta": "TORTILHA",
+      "exibir": "Tortilha",
+      "dica": "Panqueca de milho mexicana"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 1,
+      "col": 8,
+      "resposta": "ASSADO",
+      "exibir": "Assado",
+      "dica": "Preparado no forno"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 1,
+      "col": 10,
+      "resposta": "BORBULHA",
+      "exibir": "Borbulha",
+      "dica": "Bolinha do refrigerante"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 3,
+      "col": 0,
+      "resposta": "CRESCER",
+      "exibir": "Crescer",
+      "dica": "Aumentar de volume"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 6,
+      "col": 1,
+      "resposta": "POLVILHO",
+      "exibir": "Polvilho",
+      "dica": "Amido para pão de queijo"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 6,
+      "col": 1,
+      "resposta": "PREPARO",
+      "exibir": "Preparo",
+      "dica": "Modo de fazer um prato"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 8,
+      "col": 3,
+      "resposta": "MARACUJA",
+      "exibir": "Maracujá",
+      "dica": "Fruta de suco azedinho e calmante"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 8,
+      "col": 4,
+      "resposta": "AZEDO",
+      "exibir": "Azedo",
+      "dica": "Sabor do limão"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 8,
+      "col": 9,
+      "resposta": "JEJUM",
+      "exibir": "Jejum",
+      "dica": "Ficar sem comer"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 11,
+      "col": 4,
+      "resposta": "DRINQUE",
+      "exibir": "Drinque",
+      "dica": "Bebida de bar"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2027-01-01T10:10:07.869Z"
+}

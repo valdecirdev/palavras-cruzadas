@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2027-01-02-cinema",
+  "origem": "diaria",
+  "data": "2027-01-02",
+  "tema": "cinema",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 2,
+      "resposta": "OPPENHEIMER",
+      "exibir": "Oppenheimer",
+      "dica": "Filme sobre o pai da bomba atômica"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 4,
+      "resposta": "DUMBLEDORE",
+      "exibir": "Dumbledore",
+      "dica": "Diretor sábio de Hogwarts"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 10,
+      "resposta": "CHEFAO",
+      "exibir": "Chefão",
+      "dica": "Poderoso da máfia no clássico"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 1,
+      "col": 0,
+      "resposta": "HEPBURN",
+      "exibir": "Hepburn",
+      "dica": "Audrey, a eterna Bonequinha de Luxo"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 0,
+      "resposta": "HEROI",
+      "exibir": "Herói",
+      "dica": "Protagonista que salva o dia"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 2,
+      "col": 8,
+      "resposta": "NOVELA",
+      "exibir": "Novela",
+      "dica": "Folhetim da televisão"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 3,
+      "col": 4,
+      "resposta": "BRUXO",
+      "exibir": "Bruxo",
+      "dica": "Personagem que lança feitiços"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 5,
+      "col": 6,
+      "resposta": "DUELO",
+      "exibir": "Duelo",
+      "dica": "Combate entre dois personagens"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 6,
+      "col": 1,
+      "resposta": "LENDA",
+      "exibir": "Lenda",
+      "dica": "Filme ou ator que virou mito"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 7,
+      "col": 6,
+      "resposta": "PILOTO",
+      "exibir": "Piloto",
+      "dica": "Herói de \"Top Gun\""
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 7,
+      "col": 10,
+      "resposta": "XUXA",
+      "exibir": "Xuxa",
+      "dica": "Rainha dos baixinhos nos filmes"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 8,
+      "col": 0,
+      "resposta": "SAMURAI",
+      "exibir": "Samurai",
+      "dica": "Guerreiro japonês de espada"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 8,
+      "col": 0,
+      "resposta": "SHREK",
+      "exibir": "Shrek",
+      "dica": "Ogro verde de animação"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 10,
+      "col": 5,
+      "resposta": "GORILA",
+      "exibir": "Gorila",
+      "dica": "Grande macaco de \"King Kong\""
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 12,
+      "col": 5,
+      "resposta": "ZORRO",
+      "exibir": "Zorro",
+      "dica": "Justiceiro mascarado e espadachim"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2027-01-01T10:10:07.551Z"
+}

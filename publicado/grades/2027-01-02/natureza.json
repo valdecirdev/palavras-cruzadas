@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2027-01-02-natureza",
+  "origem": "diaria",
+  "data": "2027-01-02",
+  "tema": "natureza",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 0,
+      "resposta": "BOI",
+      "exibir": "Boi",
+      "dica": "Animal do campo que muge"
+    },
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 0,
+      "resposta": "BREJO",
+      "exibir": "Brejo",
+      "dica": "Terra alagada"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 4,
+      "resposta": "SERINGUEIRA",
+      "exibir": "Seringueira",
+      "dica": "Árvore da qual se extrai o látex"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 7,
+      "resposta": "CARAPACA",
+      "exibir": "Carapaça",
+      "dica": "Casco duro de tartaruga ou tatu"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 0,
+      "col": 10,
+      "resposta": "TAMBAQUI",
+      "exibir": "Tambaqui",
+      "dica": "Peixe de dentes fortes da Amazônia"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 1,
+      "col": 3,
+      "resposta": "VENTANIA",
+      "exibir": "Ventania",
+      "dica": "Vento forte"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 3,
+      "col": 0,
+      "resposta": "JOANINHA",
+      "exibir": "Joaninha",
+      "dica": "Besouro vermelho de pintas pretas"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 4,
+      "col": 7,
+      "resposta": "PENA",
+      "exibir": "Pena",
+      "dica": "Cobertura da ave"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 6,
+      "col": 2,
+      "resposta": "EGUA",
+      "exibir": "Égua",
+      "dica": "Fêmea do cavalo"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 6,
+      "col": 2,
+      "resposta": "ERUPCAO",
+      "exibir": "Erupção",
+      "dica": "Explosão do vulcão"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 7,
+      "col": 6,
+      "resposta": "SAGUI",
+      "exibir": "Sagui",
+      "dica": "Macaquinho pequeno"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 9,
+      "col": 2,
+      "resposta": "PEROLA",
+      "exibir": "Pérola",
+      "dica": "Joia formada na ostra"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 9,
+      "col": 6,
+      "resposta": "LAVA",
+      "exibir": "Lava",
+      "dica": "Rocha derretida"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 11,
+      "col": 6,
+      "resposta": "VACA",
+      "exibir": "Vaca",
+      "dica": "Dá leite no pasto"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 12,
+      "col": 1,
+      "resposta": "COMETA",
+      "exibir": "Cometa",
+      "dica": "Astro de cauda luminosa"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2027-01-01T10:10:07.279Z"
+}

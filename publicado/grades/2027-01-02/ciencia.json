@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2027-01-02-ciencia",
+  "origem": "diaria",
+  "data": "2027-01-02",
+  "tema": "ciencia",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 6,
+      "resposta": "OURO",
+      "exibir": "Ouro",
+      "dica": "Metal precioso e amarelo"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 10,
+      "resposta": "FRACAO",
+      "exibir": "Fração",
+      "dica": "Parte de um inteiro"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 8,
+      "resposta": "LUNAR",
+      "exibir": "Lunar",
+      "dica": "Relativo à Lua"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 2,
+      "col": 1,
+      "resposta": "ASTEROIDE",
+      "exibir": "Asteroide",
+      "dica": "Rocha que vaga pelo espaço"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 2,
+      "col": 4,
+      "resposta": "FERVURA",
+      "exibir": "Fervura",
+      "dica": "Quando a água borbulha a 100 graus"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 4,
+      "col": 3,
+      "resposta": "FUSAO",
+      "exibir": "Fusão",
+      "dica": "Passagem de sólido para líquido"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 4,
+      "col": 5,
+      "resposta": "CLONE",
+      "exibir": "Clone",
+      "dica": "Cópia genética de um ser"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 5,
+      "col": 1,
+      "resposta": "EQUILIBRIO",
+      "exibir": "Equilíbrio",
+      "dica": "Estado em que as forças se anulam"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 5,
+      "col": 7,
+      "resposta": "BROMELIA",
+      "exibir": "Bromélia",
+      "dica": "Planta que acumula água"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 5,
+      "col": 9,
+      "resposta": "INVENCAO",
+      "exibir": "Invenção",
+      "dica": "Criação nova e útil"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 8,
+      "col": 0,
+      "resposta": "MITOSE",
+      "exibir": "Mitose",
+      "dica": "Divisão celular que gera cópias"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 8,
+      "col": 4,
+      "resposta": "SUAR",
+      "exibir": "Suar",
+      "dica": "Liberar suor"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 10,
+      "col": 0,
+      "resposta": "REGUA",
+      "exibir": "Régua",
+      "dica": "Instrumento de medir comprimento"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 10,
+      "col": 6,
+      "resposta": "PLACA",
+      "exibir": "Placa",
+      "dica": "Pedaço móvel da crosta terrestre"
+    },
+    {
+      "num": 15,
+      "dir": "H",
+      "lin": 12,
+      "col": 6,
+      "resposta": "FATO",
+      "exibir": "Fato",
+      "dica": "Algo comprovado"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2027-01-01T10:10:08.373Z"
+}
