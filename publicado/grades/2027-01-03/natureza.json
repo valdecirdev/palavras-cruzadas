@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2027-01-03-natureza",
+  "origem": "diaria",
+  "data": "2027-01-03",
+  "tema": "natureza",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 8,
+      "resposta": "COELHO",
+      "exibir": "Coelho",
+      "dica": "Orelhas longas e salta"
+    },
+    {
+      "num": 2,
+      "dir": "H",
+      "lin": 1,
+      "col": 5,
+      "resposta": "BOLOR",
+      "exibir": "Bolor",
+      "dica": "Fungo do pão velho"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 2,
+      "col": 1,
+      "resposta": "ASAS",
+      "exibir": "Asas",
+      "dica": "Membros que permitem voar"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 2,
+      "col": 10,
+      "resposta": "RAPOSA",
+      "exibir": "Raposa",
+      "dica": "Animal esperto de cauda felpuda"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 3,
+      "col": 4,
+      "resposta": "MATILHA",
+      "exibir": "Matilha",
+      "dica": "Grupo de lobos"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 4,
+      "col": 3,
+      "resposta": "DONINHA",
+      "exibir": "Doninha",
+      "dica": "Pequeno mamífero ágil"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 5,
+      "col": 0,
+      "resposta": "ESCORPIAO",
+      "exibir": "Escorpião",
+      "dica": "Aracnídeo de ferrão na cauda"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 5,
+      "col": 0,
+      "resposta": "ENGUIA",
+      "exibir": "Enguia",
+      "dica": "Peixe elétrico e alongado"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 5,
+      "col": 7,
+      "resposta": "AURORA",
+      "exibir": "Aurora",
+      "dica": "Luz rosada antes do nascer do sol"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 7,
+      "col": 7,
+      "resposta": "ROCA",
+      "exibir": "Roça",
+      "dica": "Plantação no campo"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 7,
+      "col": 9,
+      "resposta": "CONCHA",
+      "exibir": "Concha",
+      "dica": "Casa do molusco"
+    },
+    {
+      "num": 11,
+      "dir": "V",
+      "lin": 8,
+      "col": 5,
+      "resposta": "PRAIA",
+      "exibir": "Praia",
+      "dica": "Faixa de areia à beira-mar"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 9,
+      "col": 7,
+      "resposta": "RENA",
+      "exibir": "Rena",
+      "dica": "Veado que puxa o trenó"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 10,
+      "col": 0,
+      "resposta": "AMEACADA",
+      "exibir": "Ameaçada",
+      "dica": "Espécie em risco"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 1,
+      "resposta": "CINZAS",
+      "exibir": "Cinzas",
+      "dica": "Resíduos da erupção"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2027-01-02T09:33:32.670Z"
+}

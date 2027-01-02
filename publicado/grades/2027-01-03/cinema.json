@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2027-01-03-cinema",
+  "origem": "diaria",
+  "data": "2027-01-03",
+  "tema": "cinema",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 0,
+      "resposta": "NAVE",
+      "exibir": "Nave",
+      "dica": "Veículo de ficção científica"
+    },
+    {
+      "num": 1,
+      "dir": "V",
+      "lin": 0,
+      "col": 0,
+      "resposta": "NAUFRAGO",
+      "exibir": "Náufrago",
+      "dica": "Sobrevivente de ilha deserta"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 3,
+      "resposta": "EPISODIO",
+      "exibir": "Episódio",
+      "dica": "Capítulo de uma série"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 8,
+      "resposta": "RAMBO",
+      "exibir": "Rambo",
+      "dica": "Soldado que enfrenta exércitos sozinho"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 1,
+      "col": 3,
+      "resposta": "PERUCA",
+      "exibir": "Peruca",
+      "dica": "Cabelo falso do ator"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 1,
+      "col": 10,
+      "resposta": "ESTREIA",
+      "exibir": "Estreia",
+      "dica": "Primeira exibição ao público"
+    },
+    {
+      "num": 6,
+      "dir": "V",
+      "lin": 3,
+      "col": 5,
+      "resposta": "PRETO",
+      "exibir": "Preto",
+      "dica": "Cor do cinema antigo, junto com o branco"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 4,
+      "col": 2,
+      "resposta": "COFRE",
+      "exibir": "Cofre",
+      "dica": "Guarda o tesouro no filme de roubo"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 6,
+      "col": 8,
+      "resposta": "CAMARIM",
+      "exibir": "Camarim",
+      "dica": "Sala de espera do artista"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 7,
+      "col": 2,
+      "resposta": "FOTOGRAMA",
+      "exibir": "Fotograma",
+      "dica": "Uma imagem do filme"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 7,
+      "col": 4,
+      "resposta": "TEASER",
+      "exibir": "Teaser",
+      "dica": "Prévia curtinha de um lançamento"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 9,
+      "col": 2,
+      "resposta": "MOANA",
+      "exibir": "Moana",
+      "dica": "Heroína polinésia da Disney"
+    },
+    {
+      "num": 12,
+      "dir": "V",
+      "lin": 9,
+      "col": 10,
+      "resposta": "THOR",
+      "exibir": "Thor",
+      "dica": "Deus do trovão, de martelo"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 11,
+      "col": 0,
+      "resposta": "JOLIE",
+      "exibir": "Jolie",
+      "dica": "Angelina, atriz de \"Malévola\""
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 11,
+      "col": 6,
+      "resposta": "BEIJO",
+      "exibir": "Beijo",
+      "dica": "Cena clássica dos romances"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2027-01-02T09:33:32.936Z"
+}

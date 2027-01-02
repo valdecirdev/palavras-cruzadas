@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2027-01-03-ciencia",
+  "origem": "diaria",
+  "data": "2027-01-03",
+  "tema": "ciencia",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 2,
+      "resposta": "ESPACO",
+      "exibir": "Espaço",
+      "dica": "Vastidão além da atmosfera"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 4,
+      "resposta": "PESO",
+      "exibir": "Peso",
+      "dica": "Força que a gravidade exerce"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 6,
+      "resposta": "COSTELA",
+      "exibir": "Costela",
+      "dica": "Osso que protege o peito"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 1,
+      "col": 1,
+      "resposta": "PRESERVACAO",
+      "exibir": "Preservação",
+      "dica": "Cuidado com a natureza"
+    },
+    {
+      "num": 5,
+      "dir": "V",
+      "lin": 1,
+      "col": 8,
+      "resposta": "COLETA",
+      "exibir": "Coleta",
+      "dica": "Seleção do lixo"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 2,
+      "col": 0,
+      "resposta": "TRANSISTOR",
+      "exibir": "Transistor",
+      "dica": "Peça básica dos chips"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 3,
+      "col": 10,
+      "resposta": "ROBOTICA",
+      "exibir": "Robótica",
+      "dica": "Ciência dos robôs"
+    },
+    {
+      "num": 8,
+      "dir": "H",
+      "lin": 4,
+      "col": 1,
+      "resposta": "SAL",
+      "exibir": "Sal",
+      "dica": "Cloreto de sódio"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 4,
+      "col": 5,
+      "resposta": "GENERO",
+      "exibir": "Gênero",
+      "dica": "Categoria acima da espécie"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 5,
+      "col": 4,
+      "resposta": "PETROLEO",
+      "exibir": "Petróleo",
+      "dica": "Óleo bruto que origina a gasolina"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 6,
+      "col": 3,
+      "resposta": "TEIA",
+      "exibir": "Teia",
+      "dica": "Armadilha da aranha"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 8,
+      "col": 0,
+      "resposta": "MALARIA",
+      "exibir": "Malária",
+      "dica": "Doença transmitida por mosquito"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 10,
+      "col": 1,
+      "resposta": "APOLO",
+      "exibir": "Apolo",
+      "dica": "Programa espacial que levou à Lua"
+    },
+    {
+      "num": 14,
+      "dir": "V",
+      "lin": 10,
+      "col": 8,
+      "resposta": "IMA",
+      "exibir": "Ímã",
+      "dica": "Atrai objetos de ferro"
+    },
+    {
+      "num": 15,
+      "dir": "H",
+      "lin": 12,
+      "col": 2,
+      "resposta": "EVOLUCAO",
+      "exibir": "Evolução",
+      "dica": "Mudança das espécies ao longo do tempo"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2027-01-02T09:33:33.998Z"
+}

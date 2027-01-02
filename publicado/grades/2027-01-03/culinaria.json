@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2027-01-03-culinaria",
+  "origem": "diaria",
+  "data": "2027-01-03",
+  "tema": "culinaria",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 0,
+      "resposta": "ACAI",
+      "exibir": "Açaí",
+      "dica": "Fruta roxa da Amazônia em tigela"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 1,
+      "resposta": "CAIXA",
+      "exibir": "Caixa",
+      "dica": "Embalagem de papelão"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 0,
+      "col": 3,
+      "resposta": "INHAME",
+      "exibir": "Inhame",
+      "dica": "Tubérculo marrom e cozido"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 0,
+      "col": 7,
+      "resposta": "ESTRAGAR",
+      "exibir": "Estragar",
+      "dica": "Perder a qualidade"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 1,
+      "col": 5,
+      "resposta": "HASHI",
+      "exibir": "Hashi",
+      "dica": "Par de palitos japoneses"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 2,
+      "col": 0,
+      "resposta": "VINHO",
+      "exibir": "Vinho",
+      "dica": "Bebida feita de uvas"
+    },
+    {
+      "num": 7,
+      "dir": "H",
+      "lin": 4,
+      "col": 0,
+      "resposta": "PARMEGIANA",
+      "exibir": "Parmegiana",
+      "dica": "Empanado com molho e queijo"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 4,
+      "col": 0,
+      "resposta": "PAPOULA",
+      "exibir": "Papoula",
+      "dica": "Semente dos pães de hambúrguer"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 4,
+      "col": 5,
+      "resposta": "GUACAMOLE",
+      "exibir": "Guacamole",
+      "dica": "Pasta mexicana de abacate"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 4,
+      "col": 9,
+      "resposta": "AMASSAR",
+      "exibir": "Amassar",
+      "dica": "Esmagar um alimento"
+    },
+    {
+      "num": 10,
+      "dir": "H",
+      "lin": 6,
+      "col": 0,
+      "resposta": "PAO",
+      "exibir": "Pão",
+      "dica": "Alimento assado de farinha e fermento"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 6,
+      "col": 4,
+      "resposta": "SALADA",
+      "exibir": "Salada",
+      "dica": "Mistura de folhas e legumes"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 8,
+      "col": 4,
+      "resposta": "SAL",
+      "exibir": "Sal",
+      "dica": "Tempero básico de todo prato"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 10,
+      "col": 2,
+      "resposta": "GULOSO",
+      "exibir": "Guloso",
+      "dica": "Quem adora comer"
+    },
+    {
+      "num": 14,
+      "dir": "H",
+      "lin": 12,
+      "col": 3,
+      "resposta": "QUEIMADO",
+      "exibir": "Queimado",
+      "dica": "Passou do ponto"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2027-01-02T09:33:33.260Z"
+}

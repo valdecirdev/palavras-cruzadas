@@ -1,0 +1,148 @@
+{
+  "schema": 3,
+  "id": "2027-01-03-esportes",
+  "origem": "diaria",
+  "data": "2027-01-03",
+  "tema": "esportes",
+  "linhas": 13,
+  "colunas": 11,
+  "palavras": [
+    {
+      "num": 1,
+      "dir": "H",
+      "lin": 0,
+      "col": 4,
+      "resposta": "VIRADA",
+      "exibir": "Virada",
+      "dica": "Quando o time perde e depois vence"
+    },
+    {
+      "num": 2,
+      "dir": "V",
+      "lin": 0,
+      "col": 8,
+      "resposta": "DERROTA",
+      "exibir": "Derrota",
+      "dica": "Quando o time perde"
+    },
+    {
+      "num": 3,
+      "dir": "V",
+      "lin": 1,
+      "col": 10,
+      "resposta": "JOGADA",
+      "exibir": "Jogada",
+      "dica": "Sequência de ações com a bola"
+    },
+    {
+      "num": 4,
+      "dir": "H",
+      "lin": 2,
+      "col": 0,
+      "resposta": "GRUPO",
+      "exibir": "Grupo",
+      "dica": "Divisão inicial de uma copa"
+    },
+    {
+      "num": 4,
+      "dir": "V",
+      "lin": 2,
+      "col": 0,
+      "resposta": "GREMIO",
+      "exibir": "Grêmio",
+      "dica": "Tricolor gaúcho"
+    },
+    {
+      "num": 5,
+      "dir": "H",
+      "lin": 2,
+      "col": 6,
+      "resposta": "TURNO",
+      "exibir": "Turno",
+      "dica": "Primeira ou segunda metade do campeonato"
+    },
+    {
+      "num": 6,
+      "dir": "H",
+      "lin": 4,
+      "col": 0,
+      "resposta": "ESQUEMA",
+      "exibir": "Esquema",
+      "dica": "Formação do time em campo"
+    },
+    {
+      "num": 7,
+      "dir": "V",
+      "lin": 4,
+      "col": 6,
+      "resposta": "ACRESCIMO",
+      "exibir": "Acréscimo",
+      "dica": "Minutos extras dados pelo árbitro"
+    },
+    {
+      "num": 8,
+      "dir": "V",
+      "lin": 6,
+      "col": 2,
+      "resposta": "APLAUSO",
+      "exibir": "Aplauso",
+      "dica": "Palmas da plateia"
+    },
+    {
+      "num": 9,
+      "dir": "H",
+      "lin": 6,
+      "col": 4,
+      "resposta": "CORTADA",
+      "exibir": "Cortada",
+      "dica": "Ataque forte do vôlei"
+    },
+    {
+      "num": 9,
+      "dir": "V",
+      "lin": 6,
+      "col": 4,
+      "resposta": "CASSIO",
+      "exibir": "Cássio",
+      "dica": "Goleiro corintiano do Mundial de 2012"
+    },
+    {
+      "num": 10,
+      "dir": "V",
+      "lin": 6,
+      "col": 9,
+      "resposta": "DIEGO",
+      "exibir": "Diego",
+      "dica": "Hypolito, ginasta do solo"
+    },
+    {
+      "num": 11,
+      "dir": "H",
+      "lin": 9,
+      "col": 0,
+      "resposta": "CLASSICO",
+      "exibir": "Clássico",
+      "dica": "Jogo entre grandes rivais"
+    },
+    {
+      "num": 12,
+      "dir": "H",
+      "lin": 11,
+      "col": 0,
+      "resposta": "LESAO",
+      "exibir": "Lesão",
+      "dica": "Machucado do atleta"
+    },
+    {
+      "num": 13,
+      "dir": "H",
+      "lin": 12,
+      "col": 5,
+      "resposta": "COSTAS",
+      "exibir": "Costas",
+      "dica": "Nado de barriga para cima"
+    }
+  ],
+  "versaoGerador": "2.0.0",
+  "geradoEm": "2027-01-02T09:33:33.670Z"
+}
